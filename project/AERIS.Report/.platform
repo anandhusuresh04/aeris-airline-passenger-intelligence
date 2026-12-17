@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "AERIS"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "65f3a10a-182b-466d-96d0-46f6daa0cb5c"
+  }
+}

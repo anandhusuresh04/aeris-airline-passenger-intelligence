@@ -1,0 +1,219 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "773301e3b9fad914f943",
+  "position": {
+    "x": 184,
+    "y": 322,
+    "z": 6000,
+    "height": 352,
+    "width": 392,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Satisfaction rate"
+                }
+              },
+              "queryRef": "Passengers.Satisfaction rate",
+              "nativeQueryRef": "Satisfaction rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Passengers"
+                }
+              },
+              "queryRef": "Passengers.Passengers",
+              "nativeQueryRef": "Passengers"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Satisfied passengers"
+                }
+              },
+              "queryRef": "Passengers.Satisfied passengers",
+              "nativeQueryRef": "Satisfied passengers"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\":\"https://vega.github.io/schema/vega/v5.json\",\"autosize\":{\"type\":\"fit\",\"contains\":\"padding\",\"resize\":true},\"padding\":0,\"data\":[{\"name\":\"dataset\"}],\"marks\":[{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.051020408\"},\"y\":{\"signal\":\"height*0.065340909\"},\"text\":{\"value\":\"Experience instrument\"},\"fontSize\":{\"signal\":\"27*min(width/392,height/352)\"},\"font\":{\"value\":\"Georgia\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F6EFE4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.051020408\"},\"y\":{\"signal\":\"height*0.136363636\"},\"text\":{\"value\":\"Share of survey records\"},\"fontSize\":{\"signal\":\"16*min(width/392,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"arc\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.500000000\"},\"y\":{\"signal\":\"height*0.525568182\"},\"innerRadius\":{\"signal\":\"119*min(width/392,height/352)\"},\"outerRadius\":{\"signal\":\"121*min(width/392,height/352)\"},\"startAngle\":{\"value\":0},\"endAngle\":{\"value\":6.283185307179586},\"fill\":{\"value\":\"#67747C\"}}}},{\"type\":\"arc\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.500000000\"},\"y\":{\"signal\":\"height*0.525568182\"},\"innerRadius\":{\"signal\":\"108*min(width/392,height/352)\"},\"outerRadius\":{\"signal\":\"109*min(width/392,height/352)\"},\"startAngle\":{\"value\":0},\"endAngle\":{\"value\":6.283185307179586},\"fill\":{\"value\":\"#435E72\"}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.500000000\"},\"y\":{\"signal\":\"height*0.184659091\"},\"x2\":{\"signal\":\"width*0.500000000\"},\"y2\":{\"signal\":\"height*0.210227273\"},\"stroke\":{\"value\":\"#C7B58E\"},\"strokeWidth\":{\"value\":1.5}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.531998509\"},\"y\":{\"signal\":\"height*0.186526627\"},\"x2\":{\"signal\":\"width*0.530931892\"},\"y2\":{\"signal\":\"height*0.197828012\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.563646436\"},\"y\":{\"signal\":\"height*0.192108772\"},\"x2\":{\"signal\":\"width*0.561524888\"},\"y2\":{\"signal\":\"height*0.203224086\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.594597039\"},\"y\":{\"signal\":\"height*0.201344369\"},\"x2\":{\"signal\":\"width*0.591443804\"},\"y2\":{\"signal\":\"height*0.212151830\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.624511217\"},\"y\":{\"signal\":\"height*0.214132230\"},\"x2\":{\"signal\":\"width*0.620360843\"},\"y2\":{\"signal\":\"height*0.224513429\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.653061224\"},\"y\":{\"signal\":\"height*0.230332249\"},\"x2\":{\"signal\":\"width*0.641581633\"},\"y2\":{\"signal\":\"height*0.252474944\"},\"stroke\":{\"value\":\"#C7B58E\"},\"strokeWidth\":{\"value\":1.5}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.679934261\"},\"y\":{\"signal\":\"height*0.249766934\"},\"x2\":{\"signal\":\"width*0.673936452\"},\"y2\":{\"signal\":\"height*0.258960309\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.704835900\"},\"y\":{\"signal\":\"height*0.272223355\"},\"x2\":{\"signal\":\"width*0.698008037\"},\"y2\":{\"signal\":\"height*0.280668183\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.727493314\"},\"y\":{\"signal\":\"height*0.297455475\"},\"x2\":{\"signal\":\"width*0.719910203\"},\"y2\":{\"signal\":\"height*0.305059232\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.747658264\"},\"y\":{\"signal\":\"height*0.325186846\"},\"x2\":{\"signal\":\"width*0.739402988\"},\"y2\":{\"signal\":\"height*0.331866224\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.765109817\"},\"y\":{\"signal\":\"height*0.355113636\"},\"x2\":{\"signal\":\"width*0.745226581\"},\"y2\":{\"signal\":\"height*0.367897727\"},\"stroke\":{\"value\":\"#C7B58E\"},\"strokeWidth\":{\"value\":1.5}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.779656773\"},\"y\":{\"signal\":\"height*0.386907963\"},\"x2\":{\"signal\":\"width*0.770334880\"},\"y2\":{\"signal\":\"height*0.391529970\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.791139750\"},\"y\":{\"signal\":\"height*0.420221479\"},\"x2\":{\"signal\":\"width*0.781435092\"},\"y2\":{\"signal\":\"height*0.423733036\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.799432939\"},\"y\":{\"signal\":\"height*0.454689196\"},\"x2\":{\"signal\":\"width*0.789451841\"},\"y2\":{\"signal\":\"height*0.457051829\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.804445478\"},\"y\":{\"signal\":\"height*0.489933478\"},\"x2\":{\"signal\":\"width*0.794297296\"},\"y2\":{\"signal\":\"height*0.491121302\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.806122449\"},\"y\":{\"signal\":\"height*0.525568182\"},\"x2\":{\"signal\":\"width*0.783163265\"},\"y2\":{\"signal\":\"height*0.525568182\"},\"stroke\":{\"value\":\"#C7B58E\"},\"strokeWidth\":{\"value\":1.5}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.804445478\"},\"y\":{\"signal\":\"height*0.561202885\"},\"x2\":{\"signal\":\"width*0.794297296\"},\"y2\":{\"signal\":\"height*0.560015062\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.799432939\"},\"y\":{\"signal\":\"height*0.596447167\"},\"x2\":{\"signal\":\"width*0.789451841\"},\"y2\":{\"signal\":\"height*0.594084534\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.791139750\"},\"y\":{\"signal\":\"height*0.630914884\"},\"x2\":{\"signal\":\"width*0.781435092\"},\"y2\":{\"signal\":\"height*0.627403328\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.779656773\"},\"y\":{\"signal\":\"height*0.664228401\"},\"x2\":{\"signal\":\"width*0.770334880\"},\"y2\":{\"signal\":\"height*0.659606394\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.765109817\"},\"y\":{\"signal\":\"height*0.696022727\"},\"x2\":{\"signal\":\"width*0.745226581\"},\"y2\":{\"signal\":\"height*0.683238636\"},\"stroke\":{\"value\":\"#C7B58E\"},\"strokeWidth\":{\"value\":1.5}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.747658264\"},\"y\":{\"signal\":\"height*0.725949518\"},\"x2\":{\"signal\":\"width*0.739402988\"},\"y2\":{\"signal\":\"height*0.719270140\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.727493314\"},\"y\":{\"signal\":\"height*0.753680889\"},\"x2\":{\"signal\":\"width*0.719910203\"},\"y2\":{\"signal\":\"height*0.746077132\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.704835900\"},\"y\":{\"signal\":\"height*0.778913009\"},\"x2\":{\"signal\":\"width*0.698008037\"},\"y2\":{\"signal\":\"height*0.770468181\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.679934261\"},\"y\":{\"signal\":\"height*0.801369430\"},\"x2\":{\"signal\":\"width*0.673936452\"},\"y2\":{\"signal\":\"height*0.792176055\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.653061224\"},\"y\":{\"signal\":\"height*0.820804115\"},\"x2\":{\"signal\":\"width*0.641581633\"},\"y2\":{\"signal\":\"height*0.798661420\"},\"stroke\":{\"value\":\"#C7B58E\"},\"strokeWidth\":{\"value\":1.5}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.624511217\"},\"y\":{\"signal\":\"height*0.837004133\"},\"x2\":{\"signal\":\"width*0.620360843\"},\"y2\":{\"signal\":\"height*0.826622935\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.594597039\"},\"y\":{\"signal\":\"height*0.849791994\"},\"x2\":{\"signal\":\"width*0.591443804\"},\"y2\":{\"signal\":\"height*0.838984534\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.563646436\"},\"y\":{\"signal\":\"height*0.859027591\"},\"x2\":{\"signal\":\"width*0.561524888\"},\"y2\":{\"signal\":\"height*0.847912278\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.531998509\"},\"y\":{\"signal\":\"height*0.864609737\"},\"x2\":{\"signal\":\"width*0.530931892\"},\"y2\":{\"signal\":\"height*0.853308352\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.500000000\"},\"y\":{\"signal\":\"height*0.866477273\"},\"x2\":{\"signal\":\"width*0.500000000\"},\"y2\":{\"signal\":\"height*0.840909091\"},\"stroke\":{\"value\":\"#C7B58E\"},\"strokeWidth\":{\"value\":1.5}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.468001491\"},\"y\":{\"signal\":\"height*0.864609737\"},\"x2\":{\"signal\":\"width*0.469068108\"},\"y2\":{\"signal\":\"height*0.853308352\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.436353564\"},\"y\":{\"signal\":\"height*0.859027591\"},\"x2\":{\"signal\":\"width*0.438475112\"},\"y2\":{\"signal\":\"height*0.847912278\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.405402961\"},\"y\":{\"signal\":\"height*0.849791994\"},\"x2\":{\"signal\":\"width*0.408556196\"},\"y2\":{\"signal\":\"height*0.838984534\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.375488783\"},\"y\":{\"signal\":\"height*0.837004133\"},\"x2\":{\"signal\":\"width*0.379639157\"},\"y2\":{\"signal\":\"height*0.826622935\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.346938776\"},\"y\":{\"signal\":\"height*0.820804115\"},\"x2\":{\"signal\":\"width*0.358418367\"},\"y2\":{\"signal\":\"height*0.798661420\"},\"stroke\":{\"value\":\"#C7B58E\"},\"strokeWidth\":{\"value\":1.5}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.320065739\"},\"y\":{\"signal\":\"height*0.801369430\"},\"x2\":{\"signal\":\"width*0.326063548\"},\"y2\":{\"signal\":\"height*0.792176055\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.295164100\"},\"y\":{\"signal\":\"height*0.778913009\"},\"x2\":{\"signal\":\"width*0.301991963\"},\"y2\":{\"signal\":\"height*0.770468181\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.272506686\"},\"y\":{\"signal\":\"height*0.753680889\"},\"x2\":{\"signal\":\"width*0.280089797\"},\"y2\":{\"signal\":\"height*0.746077132\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.252341736\"},\"y\":{\"signal\":\"height*0.725949518\"},\"x2\":{\"signal\":\"width*0.260597012\"},\"y2\":{\"signal\":\"height*0.719270140\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.234890183\"},\"y\":{\"signal\":\"height*0.696022727\"},\"x2\":{\"signal\":\"width*0.254773419\"},\"y2\":{\"signal\":\"height*0.683238636\"},\"stroke\":{\"value\":\"#C7B58E\"},\"strokeWidth\":{\"value\":1.5}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.220343227\"},\"y\":{\"signal\":\"height*0.664228401\"},\"x2\":{\"signal\":\"width*0.229665120\"},\"y2\":{\"signal\":\"height*0.659606394\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.208860250\"},\"y\":{\"signal\":\"height*0.630914884\"},\"x2\":{\"signal\":\"width*0.218564908\"},\"y2\":{\"signal\":\"height*0.627403328\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.200567061\"},\"y\":{\"signal\":\"height*0.596447167\"},\"x2\":{\"signal\":\"width*0.210548159\"},\"y2\":{\"signal\":\"height*0.594084534\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.195554522\"},\"y\":{\"signal\":\"height*0.561202885\"},\"x2\":{\"signal\":\"width*0.205702704\"},\"y2\":{\"signal\":\"height*0.560015062\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.193877551\"},\"y\":{\"signal\":\"height*0.525568182\"},\"x2\":{\"signal\":\"width*0.216836735\"},\"y2\":{\"signal\":\"height*0.525568182\"},\"stroke\":{\"value\":\"#C7B58E\"},\"strokeWidth\":{\"value\":1.5}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.195554522\"},\"y\":{\"signal\":\"height*0.489933478\"},\"x2\":{\"signal\":\"width*0.205702704\"},\"y2\":{\"signal\":\"height*0.491121302\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.200567061\"},\"y\":{\"signal\":\"height*0.454689196\"},\"x2\":{\"signal\":\"width*0.210548159\"},\"y2\":{\"signal\":\"height*0.457051829\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.208860250\"},\"y\":{\"signal\":\"height*0.420221479\"},\"x2\":{\"signal\":\"width*0.218564908\"},\"y2\":{\"signal\":\"height*0.423733036\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.220343227\"},\"y\":{\"signal\":\"height*0.386907963\"},\"x2\":{\"signal\":\"width*0.229665120\"},\"y2\":{\"signal\":\"height*0.391529970\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.234890183\"},\"y\":{\"signal\":\"height*0.355113636\"},\"x2\":{\"signal\":\"width*0.254773419\"},\"y2\":{\"signal\":\"height*0.367897727\"},\"stroke\":{\"value\":\"#C7B58E\"},\"strokeWidth\":{\"value\":1.5}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.252341736\"},\"y\":{\"signal\":\"height*0.325186846\"},\"x2\":{\"signal\":\"width*0.260597012\"},\"y2\":{\"signal\":\"height*0.331866224\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.272506686\"},\"y\":{\"signal\":\"height*0.297455475\"},\"x2\":{\"signal\":\"width*0.280089797\"},\"y2\":{\"signal\":\"height*0.305059232\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.295164100\"},\"y\":{\"signal\":\"height*0.272223355\"},\"x2\":{\"signal\":\"width*0.301991963\"},\"y2\":{\"signal\":\"height*0.280668183\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.320065739\"},\"y\":{\"signal\":\"height*0.249766934\"},\"x2\":{\"signal\":\"width*0.326063548\"},\"y2\":{\"signal\":\"height*0.258960309\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.346938776\"},\"y\":{\"signal\":\"height*0.230332249\"},\"x2\":{\"signal\":\"width*0.358418367\"},\"y2\":{\"signal\":\"height*0.252474944\"},\"stroke\":{\"value\":\"#C7B58E\"},\"strokeWidth\":{\"value\":1.5}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.375488783\"},\"y\":{\"signal\":\"height*0.214132230\"},\"x2\":{\"signal\":\"width*0.379639157\"},\"y2\":{\"signal\":\"height*0.224513429\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.405402961\"},\"y\":{\"signal\":\"height*0.201344369\"},\"x2\":{\"signal\":\"width*0.408556196\"},\"y2\":{\"signal\":\"height*0.212151830\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.436353564\"},\"y\":{\"signal\":\"height*0.192108772\"},\"x2\":{\"signal\":\"width*0.438475112\"},\"y2\":{\"signal\":\"height*0.203224086\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.468001491\"},\"y\":{\"signal\":\"height*0.186526627\"},\"x2\":{\"signal\":\"width*0.469068108\"},\"y2\":{\"signal\":\"height*0.197828012\"},\"stroke\":{\"value\":\"#637D90\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"arc\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.500000000\"},\"y\":{\"signal\":\"height*0.525568182\"},\"innerRadius\":{\"signal\":\"96*min(width/392,height/352)\"},\"outerRadius\":{\"signal\":\"110*min(width/392,height/352)\"},\"startAngle\":{\"value\":0},\"endAngle\":{\"value\":6.283185307179586},\"fill\":{\"signal\":\"length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"Satisfaction rate\\\"]) ? ''#35536B'' : ''#24384A''\"}}}},{\"type\":\"arc\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.500000000\"},\"y\":{\"signal\":\"height*0.525568182\"},\"innerRadius\":{\"signal\":\"96*min(width/392,height/352)\"},\"outerRadius\":{\"signal\":\"110*min(width/392,height/352)\"},\"startAngle\":{\"value\":0},\"endAngle\":{\"signal\":\"length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"Satisfaction rate\\\"]) ? data(''dataset'')[0][\\\"Satisfaction rate\\\"]*2*PI : 0\"},\"fill\":{\"value\":\"#E0C38D\"}}}},{\"type\":\"arc\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.500000000\"},\"y\":{\"signal\":\"height*0.525568182\"},\"innerRadius\":{\"signal\":\"94*min(width/392,height/352)\"},\"outerRadius\":{\"signal\":\"95*min(width/392,height/352)\"},\"startAngle\":{\"value\":0},\"endAngle\":{\"value\":6.283185307179586},\"fill\":{\"value\":\"#7C8F9F\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.500000000\"},\"y\":{\"signal\":\"height*0.500000000\"},\"text\":{\"signal\":\"length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"Satisfaction rate\\\"]) ? format(data(''dataset'')[0][\\\"Satisfaction rate\\\"],\\\".2%\\\")+\\\"\\\" : ''—''\"},\"fontSize\":{\"signal\":\"48*min(width/392,height/352)\"},\"font\":{\"value\":\"Georgia\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F6EFE4\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.500000000\"},\"y\":{\"signal\":\"height*0.613636364\"},\"text\":{\"signal\":\"length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"Satisfaction rate\\\"]) ? ''SATISFIED'' : ''NO OBSERVATIONS''\"},\"fontSize\":{\"signal\":\"16*min(width/392,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#E0C38D\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.500000000\"},\"y\":{\"signal\":\"height*0.937500000\"},\"text\":{\"signal\":\"length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"Satisfaction rate\\\"]) ? format(1-data(''dataset'')[0][\\\"Satisfaction rate\\\"],''.2%'')+'' neutral / dissatisfied'' : ''No passenger records in selection''\"},\"fontSize\":{\"signal\":\"18*min(width/392,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}}]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "renderMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'svg'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "selectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'simple'"
+                }
+              }
+            },
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'6.4.0'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stateManagement": [
+        {
+          "properties": {
+            "viewportHeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "342D"
+                }
+              }
+            },
+            "viewportWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "382D"
+                }
+              }
+            },
+            "supportFieldConfiguration": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"Satisfaction rate\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Passengers\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Satisfied passengers\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false}}'"
+                }
+              }
+            },
+            "denebMetaVersion": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2'"
+                }
+              }
+            },
+            "consolidateFieldParameters": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "developer": [
+        {
+          "properties": {
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2.0.1.0'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

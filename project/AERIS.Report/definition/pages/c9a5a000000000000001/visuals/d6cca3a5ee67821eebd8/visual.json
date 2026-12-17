@@ -1,0 +1,247 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "d6cca3a5ee67821eebd8",
+  "position": {
+    "x": 182.52526073411892,
+    "y": 170.87471217662195,
+    "z": 5000,
+    "height": 124,
+    "width": 1716,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Passengers"
+                }
+              },
+              "queryRef": "Passengers.Passengers",
+              "nativeQueryRef": "Passengers"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V3 Display Passengers"
+                }
+              },
+              "queryRef": "Passengers.V3 Display Passengers",
+              "nativeQueryRef": "V3 Display Passengers"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Satisfaction rate"
+                }
+              },
+              "queryRef": "Passengers.Satisfaction rate",
+              "nativeQueryRef": "Satisfaction rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Average Arrival Delay"
+                }
+              },
+              "queryRef": "Passengers.Average Arrival Delay",
+              "nativeQueryRef": "Average Arrival Delay"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Average Service Score"
+                }
+              },
+              "queryRef": "Passengers.Average Service Score",
+              "nativeQueryRef": "Average Service Score"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\":\"https://vega.github.io/schema/vega/v5.json\",\"autosize\":{\"type\":\"fit\",\"contains\":\"padding\",\"resize\":true},\"padding\":0,\"data\":[{\"name\":\"dataset\"}],\"marks\":[{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.045454545\"},\"y\":{\"signal\":\"height*0.233870968\"},\"text\":{\"value\":\"Passenger records\"},\"fontSize\":{\"signal\":\"19*min(width/1716,height/124)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#E0C38D\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.045454545\"},\"y\":{\"signal\":\"height*0.564516129\"},\"text\":{\"signal\":\"length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"V3 Display Passengers\\\"]) ? data(''dataset'')[0][\\\"V3 Display Passengers\\\"] : \\\"\\\\u2014\\\"\"},\"fontSize\":{\"signal\":\"44*min(width/1716,height/124)\"},\"font\":{\"value\":\"Georgia\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F6EFE4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.045454545\"},\"y\":{\"signal\":\"height*0.822580645\"},\"text\":{\"value\":\"Survey records\"},\"fontSize\":{\"signal\":\"16*min(width/1716,height/124)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.250000000\"},\"y\":{\"signal\":\"height*0.145161290\"},\"x2\":{\"signal\":\"width*0.250000000\"},\"y2\":{\"signal\":\"height*0.854838710\"},\"stroke\":{\"value\":\"#3C5264\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.295454545\"},\"y\":{\"signal\":\"height*0.233870968\"},\"text\":{\"value\":\"Passenger satisfaction\"},\"fontSize\":{\"signal\":\"19*min(width/1716,height/124)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#E0C38D\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.295454545\"},\"y\":{\"signal\":\"height*0.564516129\"},\"text\":{\"signal\":\"length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"Satisfaction rate\\\"]) ? format(data(''dataset'')[0][\\\"Satisfaction rate\\\"],\\\".2%\\\")+\\\"\\\" : ''—''\"},\"fontSize\":{\"signal\":\"44*min(width/1716,height/124)\"},\"font\":{\"value\":\"Georgia\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F6EFE4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.295454545\"},\"y\":{\"signal\":\"height*0.822580645\"},\"text\":{\"value\":\"Satisfied share\"},\"fontSize\":{\"signal\":\"16*min(width/1716,height/124)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.500000000\"},\"y\":{\"signal\":\"height*0.145161290\"},\"x2\":{\"signal\":\"width*0.500000000\"},\"y2\":{\"signal\":\"height*0.854838710\"},\"stroke\":{\"value\":\"#3C5264\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.545454545\"},\"y\":{\"signal\":\"height*0.233870968\"},\"text\":{\"value\":\"Mean arrival delay\"},\"fontSize\":{\"signal\":\"19*min(width/1716,height/124)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#E0C38D\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.545454545\"},\"y\":{\"signal\":\"height*0.564516129\"},\"text\":{\"signal\":\"length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"Average Arrival Delay\\\"]) ? format(data(''dataset'')[0][\\\"Average Arrival Delay\\\"],\\\".2f\\\")+\\\" min\\\" : ''—''\"},\"fontSize\":{\"signal\":\"44*min(width/1716,height/124)\"},\"font\":{\"value\":\"Georgia\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F6EFE4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.545454545\"},\"y\":{\"signal\":\"height*0.822580645\"},\"text\":{\"value\":\"Known arrivals\"},\"fontSize\":{\"signal\":\"16*min(width/1716,height/124)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.750000000\"},\"y\":{\"signal\":\"height*0.145161290\"},\"x2\":{\"signal\":\"width*0.750000000\"},\"y2\":{\"signal\":\"height*0.854838710\"},\"stroke\":{\"value\":\"#3C5264\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.795454545\"},\"y\":{\"signal\":\"height*0.233870968\"},\"text\":{\"value\":\"Overall service rating\"},\"fontSize\":{\"signal\":\"19*min(width/1716,height/124)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#E0C38D\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.795454545\"},\"y\":{\"signal\":\"height*0.564516129\"},\"text\":{\"signal\":\"length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"Average Service Score\\\"]) ? format(data(''dataset'')[0][\\\"Average Service Score\\\"],\\\".2f\\\")+\\\" / 5\\\" : ''—''\"},\"fontSize\":{\"signal\":\"44*min(width/1716,height/124)\"},\"font\":{\"value\":\"Georgia\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F6EFE4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.795454545\"},\"y\":{\"signal\":\"height*0.822580645\"},\"text\":{\"value\":\"Ratings 1–5\"},\"fontSize\":{\"signal\":\"16*min(width/1716,height/124)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}}]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "renderMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'svg'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "selectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'simple'"
+                }
+              }
+            },
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'6.4.0'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stateManagement": [
+        {
+          "properties": {
+            "viewportHeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "114D"
+                }
+              }
+            },
+            "viewportWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "1706D"
+                }
+              }
+            },
+            "supportFieldConfiguration": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"Passengers\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V3 Display Passengers\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Satisfaction rate\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Average Arrival Delay\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Average Service Score\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false}}'"
+                }
+              }
+            },
+            "denebMetaVersion": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2'"
+                }
+              }
+            },
+            "consolidateFieldParameters": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "developer": [
+        {
+          "properties": {
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2.0.1.0'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

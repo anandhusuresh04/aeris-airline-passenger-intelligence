@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "AERIS"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "10af6b75-7a70-430d-9664-88af3bb87657"
+  }
+}

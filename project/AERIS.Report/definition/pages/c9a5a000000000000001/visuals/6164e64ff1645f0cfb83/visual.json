@@ -1,0 +1,381 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "6164e64ff1645f0cfb83",
+  "position": {
+    "x": 1297.094406067994,
+    "y": 322.33184342408231,
+    "z": 8000,
+    "height": 352,
+    "width": 602,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Services"
+                    }
+                  },
+                  "Property": "Service Label"
+                }
+              },
+              "queryRef": "Services.Service Label",
+              "nativeQueryRef": "Service Label"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Atlas Economy"
+                }
+              },
+              "queryRef": "Passengers.Atlas Economy",
+              "nativeQueryRef": "Atlas Economy"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Atlas Economy Plus"
+                }
+              },
+              "queryRef": "Passengers.Atlas Economy Plus",
+              "nativeQueryRef": "Atlas Economy Plus"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Atlas Business"
+                }
+              },
+              "queryRef": "Passengers.Atlas Business",
+              "nativeQueryRef": "Atlas Business"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Satisfied rating"
+                }
+              },
+              "queryRef": "Passengers.Satisfied rating",
+              "nativeQueryRef": "Satisfied rating"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Other outcome rating"
+                }
+              },
+              "queryRef": "Passengers.Other outcome rating",
+              "nativeQueryRef": "Other outcome rating"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Rating gap (pts)"
+                }
+              },
+              "queryRef": "Passengers.Rating gap (pts)",
+              "nativeQueryRef": "Rating gap (pts)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Passengers"
+                }
+              },
+              "queryRef": "Passengers.Passengers",
+              "nativeQueryRef": "Passengers"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\":\"https://vega.github.io/schema/vega/v5.json\",\"autosize\":{\"type\":\"fit\",\"contains\":\"padding\",\"resize\":true},\"padding\":0,\"data\":[{\"name\":\"dataset\"}],\"marks\":[{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.033222591\"},\"y\":{\"signal\":\"height*0.065340909\"},\"text\":{\"value\":\"Service quality by cabin\"},\"fontSize\":{\"signal\":\"27*min(width/602,height/352)\"},\"font\":{\"value\":\"Georgia\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F6EFE4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.033222591\"},\"y\":{\"signal\":\"height*0.136363636\"},\"text\":{\"value\":\"Mean service rating · fixed 1–5 scale\"},\"fontSize\":{\"signal\":\"16*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.423588040\"},\"y\":{\"signal\":\"height*0.215909091\"},\"text\":{\"value\":\"Economy\"},\"fontSize\":{\"signal\":\"17*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#E0C38D\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.647840532\"},\"y\":{\"signal\":\"height*0.215909091\"},\"text\":{\"value\":\"Eco Plus\"},\"fontSize\":{\"signal\":\"17*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#E0C38D\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.872093023\"},\"y\":{\"signal\":\"height*0.215909091\"},\"text\":{\"value\":\"Business\"},\"fontSize\":{\"signal\":\"17*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#E0C38D\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.033222591\"},\"y\":{\"signal\":\"height*0.299892558\"},\"text\":{\"value\":\"Seat comfort\"},\"fontSize\":{\"signal\":\"17*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F6EFE4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.320598007\"},\"y\":{\"signal\":\"height*0.255681818\"},\"width\":{\"signal\":\"width*0.205980066\"},\"height\":{\"signal\":\"height*0.088421481\"},\"fill\":{\"value\":\"#20384B\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.423588040\"},\"y\":{\"signal\":\"height*0.299892558\"},\"text\":{\"value\":\"—\"},\"fontSize\":{\"signal\":\"18*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.544850498\"},\"y\":{\"signal\":\"height*0.255681818\"},\"width\":{\"signal\":\"width*0.205980066\"},\"height\":{\"signal\":\"height*0.088421481\"},\"fill\":{\"value\":\"#20384B\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.647840532\"},\"y\":{\"signal\":\"height*0.299892558\"},\"text\":{\"value\":\"—\"},\"fontSize\":{\"signal\":\"18*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.769102990\"},\"y\":{\"signal\":\"height*0.255681818\"},\"width\":{\"signal\":\"width*0.205980066\"},\"height\":{\"signal\":\"height*0.088421481\"},\"fill\":{\"value\":\"#20384B\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.872093023\"},\"y\":{\"signal\":\"height*0.299892558\"},\"text\":{\"value\":\"—\"},\"fontSize\":{\"signal\":\"18*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.033222591\"},\"y\":{\"signal\":\"height*0.401526444\"},\"text\":{\"value\":\"Cleanliness\"},\"fontSize\":{\"signal\":\"17*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F6EFE4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.320598007\"},\"y\":{\"signal\":\"height*0.357315704\"},\"width\":{\"signal\":\"width*0.205980066\"},\"height\":{\"signal\":\"height*0.088421481\"},\"fill\":{\"value\":\"#20384B\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.423588040\"},\"y\":{\"signal\":\"height*0.401526444\"},\"text\":{\"value\":\"—\"},\"fontSize\":{\"signal\":\"18*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.544850498\"},\"y\":{\"signal\":\"height*0.357315704\"},\"width\":{\"signal\":\"width*0.205980066\"},\"height\":{\"signal\":\"height*0.088421481\"},\"fill\":{\"value\":\"#20384B\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.647840532\"},\"y\":{\"signal\":\"height*0.401526444\"},\"text\":{\"value\":\"—\"},\"fontSize\":{\"signal\":\"18*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.769102990\"},\"y\":{\"signal\":\"height*0.357315704\"},\"width\":{\"signal\":\"width*0.205980066\"},\"height\":{\"signal\":\"height*0.088421481\"},\"fill\":{\"value\":\"#20384B\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.872093023\"},\"y\":{\"signal\":\"height*0.401526444\"},\"text\":{\"value\":\"—\"},\"fontSize\":{\"signal\":\"18*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.033222591\"},\"y\":{\"signal\":\"height*0.503160330\"},\"text\":{\"value\":\"Food and drink\"},\"fontSize\":{\"signal\":\"17*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F6EFE4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.320598007\"},\"y\":{\"signal\":\"height*0.458949590\"},\"width\":{\"signal\":\"width*0.205980066\"},\"height\":{\"signal\":\"height*0.088421481\"},\"fill\":{\"value\":\"#20384B\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.423588040\"},\"y\":{\"signal\":\"height*0.503160330\"},\"text\":{\"value\":\"—\"},\"fontSize\":{\"signal\":\"18*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.544850498\"},\"y\":{\"signal\":\"height*0.458949590\"},\"width\":{\"signal\":\"width*0.205980066\"},\"height\":{\"signal\":\"height*0.088421481\"},\"fill\":{\"value\":\"#20384B\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.647840532\"},\"y\":{\"signal\":\"height*0.503160330\"},\"text\":{\"value\":\"—\"},\"fontSize\":{\"signal\":\"18*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.769102990\"},\"y\":{\"signal\":\"height*0.458949590\"},\"width\":{\"signal\":\"width*0.205980066\"},\"height\":{\"signal\":\"height*0.088421481\"},\"fill\":{\"value\":\"#20384B\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.872093023\"},\"y\":{\"signal\":\"height*0.503160330\"},\"text\":{\"value\":\"—\"},\"fontSize\":{\"signal\":\"18*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.033222591\"},\"y\":{\"signal\":\"height*0.604794216\"},\"text\":{\"value\":\"In-flight Wi-Fi\"},\"fontSize\":{\"signal\":\"17*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F6EFE4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.320598007\"},\"y\":{\"signal\":\"height*0.560583475\"},\"width\":{\"signal\":\"width*0.205980066\"},\"height\":{\"signal\":\"height*0.088421481\"},\"fill\":{\"value\":\"#20384B\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.423588040\"},\"y\":{\"signal\":\"height*0.604794216\"},\"text\":{\"value\":\"—\"},\"fontSize\":{\"signal\":\"18*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.544850498\"},\"y\":{\"signal\":\"height*0.560583475\"},\"width\":{\"signal\":\"width*0.205980066\"},\"height\":{\"signal\":\"height*0.088421481\"},\"fill\":{\"value\":\"#20384B\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.647840532\"},\"y\":{\"signal\":\"height*0.604794216\"},\"text\":{\"value\":\"—\"},\"fontSize\":{\"signal\":\"18*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.769102990\"},\"y\":{\"signal\":\"height*0.560583475\"},\"width\":{\"signal\":\"width*0.205980066\"},\"height\":{\"signal\":\"height*0.088421481\"},\"fill\":{\"value\":\"#20384B\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.872093023\"},\"y\":{\"signal\":\"height*0.604794216\"},\"text\":{\"value\":\"—\"},\"fontSize\":{\"signal\":\"18*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.033222591\"},\"y\":{\"signal\":\"height*0.706428101\"},\"text\":{\"value\":\"Entertainment\"},\"fontSize\":{\"signal\":\"17*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F6EFE4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.320598007\"},\"y\":{\"signal\":\"height*0.662217361\"},\"width\":{\"signal\":\"width*0.205980066\"},\"height\":{\"signal\":\"height*0.088421481\"},\"fill\":{\"value\":\"#20384B\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.423588040\"},\"y\":{\"signal\":\"height*0.706428101\"},\"text\":{\"value\":\"—\"},\"fontSize\":{\"signal\":\"18*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.544850498\"},\"y\":{\"signal\":\"height*0.662217361\"},\"width\":{\"signal\":\"width*0.205980066\"},\"height\":{\"signal\":\"height*0.088421481\"},\"fill\":{\"value\":\"#20384B\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.647840532\"},\"y\":{\"signal\":\"height*0.706428101\"},\"text\":{\"value\":\"—\"},\"fontSize\":{\"signal\":\"18*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.769102990\"},\"y\":{\"signal\":\"height*0.662217361\"},\"width\":{\"signal\":\"width*0.205980066\"},\"height\":{\"signal\":\"height*0.088421481\"},\"fill\":{\"value\":\"#20384B\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.872093023\"},\"y\":{\"signal\":\"height*0.706428101\"},\"text\":{\"value\":\"—\"},\"fontSize\":{\"signal\":\"18*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.033222591\"},\"y\":{\"signal\":\"height*0.808061987\"},\"text\":{\"value\":\"Baggage handling\"},\"fontSize\":{\"signal\":\"17*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F6EFE4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.320598007\"},\"y\":{\"signal\":\"height*0.763851247\"},\"width\":{\"signal\":\"width*0.205980066\"},\"height\":{\"signal\":\"height*0.088421481\"},\"fill\":{\"value\":\"#20384B\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.423588040\"},\"y\":{\"signal\":\"height*0.808061987\"},\"text\":{\"value\":\"—\"},\"fontSize\":{\"signal\":\"18*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.544850498\"},\"y\":{\"signal\":\"height*0.763851247\"},\"width\":{\"signal\":\"width*0.205980066\"},\"height\":{\"signal\":\"height*0.088421481\"},\"fill\":{\"value\":\"#20384B\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.647840532\"},\"y\":{\"signal\":\"height*0.808061987\"},\"text\":{\"value\":\"—\"},\"fontSize\":{\"signal\":\"18*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.769102990\"},\"y\":{\"signal\":\"height*0.763851247\"},\"width\":{\"signal\":\"width*0.205980066\"},\"height\":{\"signal\":\"height*0.088421481\"},\"fill\":{\"value\":\"#20384B\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.872093023\"},\"y\":{\"signal\":\"height*0.808061987\"},\"text\":{\"value\":\"—\"},\"fontSize\":{\"signal\":\"18*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.320598007\"},\"width\":{\"signal\":\"width*0.205980066\"},\"y\":{\"signal\":\"scale(''row'',datum[''Service Label''])\"},\"height\":{\"signal\":\"bandwidth(''row'')\"},\"cornerRadius\":{\"value\":4},\"fill\":{\"signal\":\"isValid(datum[''Atlas Economy'']) ? scale(''rating'',datum[''Atlas Economy'']) : ''#20384B''\"},\"stroke\":{\"signal\":\"datum.__selected__ === ''on'' ? ''#F1D9A5'' : ''#20384B''\"},\"strokeWidth\":{\"value\":2},\"tooltip\":{\"signal\":\"{''Service'':datum[''Service Label''],''Economy'':datum[''Atlas Economy''],''Economy Plus'':datum[''Atlas Economy Plus''],''Business'':datum[''Atlas Business''],''Satisfied'':datum[''Satisfied rating''],''Neutral / dissatisfied'':datum[''Other outcome rating''],''Gap (pts)'':datum[''Rating gap (pts)''],''Passenger records'':datum.Passengers}\"}}},\"from\":{\"data\":\"dataset\"},\"name\":\"cell0\"},{\"type\":\"text\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.423588040\"},\"y\":{\"signal\":\"scale(''row'',datum[''Service Label''])+bandwidth(''row'')/2\"},\"text\":{\"signal\":\"isValid(datum[''Atlas Economy'']) ? format(datum[''Atlas Economy''],''.2f'') : ''—''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"signal\":\"20*min(width/602,height/352)\"},\"fontWeight\":{\"value\":\"bold\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fill\":{\"signal\":\"isValid(datum[''Atlas Economy'']) && datum[''Atlas Economy'']>=2.5 ? ''#081521'' : ''#F6EFE4''\"},\"tooltip\":{\"signal\":\"{''Service'':datum[''Service Label''],''Economy'':datum[''Atlas Economy''],''Economy Plus'':datum[''Atlas Economy Plus''],''Business'':datum[''Atlas Business''],''Satisfied'':datum[''Satisfied rating''],''Neutral / dissatisfied'':datum[''Other outcome rating''],''Gap (pts)'':datum[''Rating gap (pts)''],''Passenger records'':datum.Passengers}\"}}},\"from\":{\"data\":\"dataset\"},\"name\":\"label0\"},{\"type\":\"rect\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.544850498\"},\"width\":{\"signal\":\"width*0.205980066\"},\"y\":{\"signal\":\"scale(''row'',datum[''Service Label''])\"},\"height\":{\"signal\":\"bandwidth(''row'')\"},\"cornerRadius\":{\"value\":4},\"fill\":{\"signal\":\"isValid(datum[''Atlas Economy Plus'']) ? scale(''rating'',datum[''Atlas Economy Plus'']) : ''#20384B''\"},\"stroke\":{\"signal\":\"datum.__selected__ === ''on'' ? ''#F1D9A5'' : ''#20384B''\"},\"strokeWidth\":{\"value\":2},\"tooltip\":{\"signal\":\"{''Service'':datum[''Service Label''],''Economy'':datum[''Atlas Economy''],''Economy Plus'':datum[''Atlas Economy Plus''],''Business'':datum[''Atlas Business''],''Satisfied'':datum[''Satisfied rating''],''Neutral / dissatisfied'':datum[''Other outcome rating''],''Gap (pts)'':datum[''Rating gap (pts)''],''Passenger records'':datum.Passengers}\"}}},\"from\":{\"data\":\"dataset\"},\"name\":\"cell1\"},{\"type\":\"text\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.647840532\"},\"y\":{\"signal\":\"scale(''row'',datum[''Service Label''])+bandwidth(''row'')/2\"},\"text\":{\"signal\":\"isValid(datum[''Atlas Economy Plus'']) ? format(datum[''Atlas Economy Plus''],''.2f'') : ''—''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"signal\":\"20*min(width/602,height/352)\"},\"fontWeight\":{\"value\":\"bold\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fill\":{\"signal\":\"isValid(datum[''Atlas Economy Plus'']) && datum[''Atlas Economy Plus'']>=2.5 ? ''#081521'' : ''#F6EFE4''\"},\"tooltip\":{\"signal\":\"{''Service'':datum[''Service Label''],''Economy'':datum[''Atlas Economy''],''Economy Plus'':datum[''Atlas Economy Plus''],''Business'':datum[''Atlas Business''],''Satisfied'':datum[''Satisfied rating''],''Neutral / dissatisfied'':datum[''Other outcome rating''],''Gap (pts)'':datum[''Rating gap (pts)''],''Passenger records'':datum.Passengers}\"}}},\"from\":{\"data\":\"dataset\"},\"name\":\"label1\"},{\"type\":\"rect\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.769102990\"},\"width\":{\"signal\":\"width*0.205980066\"},\"y\":{\"signal\":\"scale(''row'',datum[''Service Label''])\"},\"height\":{\"signal\":\"bandwidth(''row'')\"},\"cornerRadius\":{\"value\":4},\"fill\":{\"signal\":\"isValid(datum[''Atlas Business'']) ? scale(''rating'',datum[''Atlas Business'']) : ''#20384B''\"},\"stroke\":{\"signal\":\"datum.__selected__ === ''on'' ? ''#F1D9A5'' : ''#20384B''\"},\"strokeWidth\":{\"value\":2},\"tooltip\":{\"signal\":\"{''Service'':datum[''Service Label''],''Economy'':datum[''Atlas Economy''],''Economy Plus'':datum[''Atlas Economy Plus''],''Business'':datum[''Atlas Business''],''Satisfied'':datum[''Satisfied rating''],''Neutral / dissatisfied'':datum[''Other outcome rating''],''Gap (pts)'':datum[''Rating gap (pts)''],''Passenger records'':datum.Passengers}\"}}},\"from\":{\"data\":\"dataset\"},\"name\":\"cell2\"},{\"type\":\"text\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.872093023\"},\"y\":{\"signal\":\"scale(''row'',datum[''Service Label''])+bandwidth(''row'')/2\"},\"text\":{\"signal\":\"isValid(datum[''Atlas Business'']) ? format(datum[''Atlas Business''],''.2f'') : ''—''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"signal\":\"20*min(width/602,height/352)\"},\"fontWeight\":{\"value\":\"bold\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fill\":{\"signal\":\"isValid(datum[''Atlas Business'']) && datum[''Atlas Business'']>=2.5 ? ''#081521'' : ''#F6EFE4''\"},\"tooltip\":{\"signal\":\"{''Service'':datum[''Service Label''],''Economy'':datum[''Atlas Economy''],''Economy Plus'':datum[''Atlas Economy Plus''],''Business'':datum[''Atlas Business''],''Satisfied'':datum[''Satisfied rating''],''Neutral / dissatisfied'':datum[''Other outcome rating''],''Gap (pts)'':datum[''Rating gap (pts)''],''Passenger records'':datum.Passengers}\"}}},\"from\":{\"data\":\"dataset\"},\"name\":\"label2\"},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.033222591\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#203852\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.042192691\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#253f59\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.051162791\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#2b4661\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.060132890\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#304d68\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.069102990\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#365570\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.078073090\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#3b5c77\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.087043189\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#41637f\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.096013289\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#466a86\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.104983389\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#4b718e\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.113953488\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#517895\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.122923588\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#567f9d\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.131893688\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#5c87a4\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.140863787\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#638da9\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.149833887\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#6d92a8\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.158803987\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#7797a7\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.167774086\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#819ca7\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.176744186\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#8ca1a6\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.185714286\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#96a6a6\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.194684385\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#a0aba5\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.203654485\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#aab0a4\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.212624585\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#b2b4a4\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.221594684\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#b8b7a3\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.230564784\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#bebaa2\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.239534884\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#c4bea1\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.248504983\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#cac1a0\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.257475083\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#d0c4a0\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.266445183\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#d6c79f\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.275415282\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#dcca9e\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.284385382\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#e2cd9d\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.293355482\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#e8d19d\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.302325581\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#eed49c\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.311295681\"},\"y\":{\"signal\":\"height*0.889204545\"},\"width\":{\"signal\":\"width*0.009136213\"},\"height\":{\"signal\":\"height*0.028409091\"},\"fill\":{\"value\":\"#f4d79b\"},\"cornerRadius\":{\"value\":0}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.033222591\"},\"y\":{\"signal\":\"height*0.960227273\"},\"text\":{\"value\":\"1\"},\"fontSize\":{\"signal\":\"14*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.172757475\"},\"y\":{\"signal\":\"height*0.960227273\"},\"text\":{\"value\":\"3\"},\"fontSize\":{\"signal\":\"14*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.320598007\"},\"y\":{\"signal\":\"height*0.960227273\"},\"text\":{\"value\":\"5\"},\"fontSize\":{\"signal\":\"14*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.352159468\"},\"y\":{\"signal\":\"height*0.920454545\"},\"text\":{\"value\":\"— unavailable  ·  select a service\"},\"fontSize\":{\"signal\":\"15*min(width/602,height/352)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}}],\"scales\":[{\"name\":\"rating\",\"type\":\"linear\",\"domain\":[1,2.5,3.5,5],\"range\":[\"#203852\",\"#5F8BA9\",\"#AEB2A4\",\"#F4D79B\"],\"clamp\":true},{\"name\":\"row\",\"type\":\"band\",\"domain\":[\"Seat comfort\",\"Cleanliness\",\"Food and drink\",\"In-flight Wi-Fi\",\"Entertainment\",\"Baggage handling\"],\"range\":{\"signal\":\"[height*90/352,height*300/352]\"},\"paddingInner\":0.13,\"paddingOuter\":0}]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "renderMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'svg'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "selectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'simple'"
+                }
+              }
+            },
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'6.4.0'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stateManagement": [
+        {
+          "properties": {
+            "viewportHeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "342D"
+                }
+              }
+            },
+            "viewportWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "592D"
+                }
+              }
+            },
+            "supportFieldConfiguration": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"Service Label\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":false,\"formatted\":false,\"names\":false},\"Atlas Economy\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Atlas Economy Plus\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Atlas Business\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Satisfied rating\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Other outcome rating\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Rating gap (pts)\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Passengers\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false}}'"
+                }
+              }
+            },
+            "denebMetaVersion": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2'"
+                }
+              }
+            },
+            "consolidateFieldParameters": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "developer": [
+        {
+          "properties": {
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2.0.1.0'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f5c0a17d000000000001",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Services"
+              }
+            },
+            "Property": "Service Label"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "f",
+              "Entity": "Services",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "f"
+                          }
+                        },
+                        "Property": "Service Label"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Seat comfort'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Cleanliness'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Food and drink'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'In-flight Wi-Fi'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Entertainment'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Baggage handling'"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

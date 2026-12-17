@@ -1,0 +1,21 @@
+table MixGroups
+	lineageTag: 244a184f-6408-43f9-8e40-f81ea06ea9de
+
+	column 'Group Label'
+		dataType: string
+		lineageTag: 54cb33bb-350e-42f3-b41b-9c6060dcfb7b
+		summarizeBy: none
+		sourceColumn: Group Label
+		sortByColumn: Ordinal
+
+	column Ordinal
+		dataType: int64
+		isHidden
+		lineageTag: 61e5b659-6c17-48d5-8c27-b80d9e3a96a1
+		summarizeBy: none
+		sourceColumn: Ordinal
+
+	partition MixGroups = m
+		mode: import
+		source = #table(type table [#"Group Label"=text, Ordinal=Int64.Type], {{"Male / Female", 0}, {"Returning / First-time", 1}, {"Business / Personal", 2}})
+

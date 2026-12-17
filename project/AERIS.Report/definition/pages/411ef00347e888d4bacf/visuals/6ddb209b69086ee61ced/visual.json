@@ -1,0 +1,345 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "6ddb209b69086ee61ced",
+  "position": {
+    "x": 1510,
+    "y": 728,
+    "width": 390,
+    "height": 360,
+    "z": 10000,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Median arrival delay"
+                }
+              },
+              "queryRef": "Passengers.Median arrival delay",
+              "nativeQueryRef": "Median arrival delay"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Departure delay P90"
+                }
+              },
+              "queryRef": "Passengers.Departure delay P90",
+              "nativeQueryRef": "Departure delay P90"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Missing arrival records"
+                }
+              },
+              "queryRef": "Passengers.Missing arrival records",
+              "nativeQueryRef": "Missing arrival records"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5E departure median"
+                }
+              },
+              "queryRef": "Passengers.V5E departure median",
+              "nativeQueryRef": "V5E departure median"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Average Departure Delay"
+                }
+              },
+              "queryRef": "Passengers.Average Departure Delay",
+              "nativeQueryRef": "Average Departure Delay"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5E Economy arrival mean"
+                }
+              },
+              "queryRef": "Passengers.V5E Economy arrival mean",
+              "nativeQueryRef": "V5E Economy arrival mean"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5E Economy arrival P90"
+                }
+              },
+              "queryRef": "Passengers.V5E Economy arrival P90",
+              "nativeQueryRef": "V5E Economy arrival P90"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5E Economy Plus arrival mean"
+                }
+              },
+              "queryRef": "Passengers.V5E Economy Plus arrival mean",
+              "nativeQueryRef": "V5E Economy Plus arrival mean"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5E Economy Plus arrival P90"
+                }
+              },
+              "queryRef": "Passengers.V5E Economy Plus arrival P90",
+              "nativeQueryRef": "V5E Economy Plus arrival P90"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5E Business arrival mean"
+                }
+              },
+              "queryRef": "Passengers.V5E Business arrival mean",
+              "nativeQueryRef": "V5E Business arrival mean"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5E Business arrival P90"
+                }
+              },
+              "queryRef": "Passengers.V5E Business arrival P90",
+              "nativeQueryRef": "V5E Business arrival P90"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Passengers"
+                }
+              },
+              "queryRef": "Passengers.Passengers",
+              "nativeQueryRef": "Passengers"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\":\"https://vega.github.io/schema/vega/v5.json\",\"description\":\"AERIS V5E / delay_evidence\",\"autosize\":{\"type\":\"fit\",\"contains\":\"padding\",\"resize\":true},\"padding\":0,\"data\":[{\"name\":\"dataset\"},{\"name\":\"populated\",\"source\":\"dataset\",\"transform\":[{\"type\":\"filter\",\"expr\":\"isValid(datum.Passengers) && datum.Passengers > 0\"}]}],\"marks\":[{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(0)*width/390\"},\"y\":{\"signal\":\"(0)*height/360\"},\"width\":{\"signal\":\"(388)*width/390\"},\"height\":{\"signal\":\"(358)*height/360\"},\"fill\":{\"value\":\"#10263A\"},\"cornerRadius\":{\"value\":12},\"stroke\":{\"value\":\"#304B60\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/390\"},\"y\":{\"signal\":\"(25)*height/360\"},\"text\":{\"value\":\"Distribution facts\"},\"fontSize\":{\"signal\":\"29*min(width/390,height/360)\"},\"font\":{\"value\":\"Georgia\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/390\"},\"y\":{\"signal\":\"(53)*height/360\"},\"text\":{\"signal\":\"length(data(\\\"populated\\\"))===0 ? \\\"No observations for this selection\\\" : \\\"Known arrival and departure context\\\"\"},\"fontSize\":{\"signal\":\"17*min(width/390,height/360)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/390\"},\"y\":{\"signal\":\"(80)*height/360\"},\"text\":{\"value\":\"Arrival median\"},\"fontSize\":{\"signal\":\"17*min(width/390,height/360)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(366)*width/390\"},\"y\":{\"signal\":\"(80)*height/360\"},\"text\":{\"signal\":\"isValid((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"Median arrival delay\\\"]) ? data(\\\"dataset\\\")[0][\\\"Median arrival delay\\\"] : null)) ? format((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"Median arrival delay\\\"]) ? data(\\\"dataset\\\")[0][\\\"Median arrival delay\\\"] : null),\\\".0f\\\")+\\\" min\\\" : ''—''\"},\"fontSize\":{\"signal\":\"20*min(width/390,height/360)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/390\"},\"y\":{\"signal\":\"(109)*height/360\"},\"text\":{\"value\":\"Departure median\"},\"fontSize\":{\"signal\":\"17*min(width/390,height/360)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(366)*width/390\"},\"y\":{\"signal\":\"(109)*height/360\"},\"text\":{\"signal\":\"isValid((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V5E departure median\\\"]) ? data(\\\"dataset\\\")[0][\\\"V5E departure median\\\"] : null)) ? format((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V5E departure median\\\"]) ? data(\\\"dataset\\\")[0][\\\"V5E departure median\\\"] : null),\\\".0f\\\")+\\\" min\\\" : ''—''\"},\"fontSize\":{\"signal\":\"20*min(width/390,height/360)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/390\"},\"y\":{\"signal\":\"(138)*height/360\"},\"text\":{\"value\":\"Departure mean\"},\"fontSize\":{\"signal\":\"17*min(width/390,height/360)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(366)*width/390\"},\"y\":{\"signal\":\"(138)*height/360\"},\"text\":{\"signal\":\"isValid((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"Average Departure Delay\\\"]) ? data(\\\"dataset\\\")[0][\\\"Average Departure Delay\\\"] : null)) ? format((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"Average Departure Delay\\\"]) ? data(\\\"dataset\\\")[0][\\\"Average Departure Delay\\\"] : null),\\\".2f\\\")+\\\" min\\\" : ''—''\"},\"fontSize\":{\"signal\":\"20*min(width/390,height/360)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/390\"},\"y\":{\"signal\":\"(167)*height/360\"},\"text\":{\"value\":\"Departure P90\"},\"fontSize\":{\"signal\":\"17*min(width/390,height/360)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(366)*width/390\"},\"y\":{\"signal\":\"(167)*height/360\"},\"text\":{\"signal\":\"isValid((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"Departure delay P90\\\"]) ? data(\\\"dataset\\\")[0][\\\"Departure delay P90\\\"] : null)) ? format((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"Departure delay P90\\\"]) ? data(\\\"dataset\\\")[0][\\\"Departure delay P90\\\"] : null),\\\".0f\\\")+\\\" min\\\" : ''—''\"},\"fontSize\":{\"signal\":\"20*min(width/390,height/360)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/390\"},\"y\":{\"signal\":\"(196)*height/360\"},\"text\":{\"value\":\"Unknown arrival\"},\"fontSize\":{\"signal\":\"17*min(width/390,height/360)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(366)*width/390\"},\"y\":{\"signal\":\"(196)*height/360\"},\"text\":{\"signal\":\"isValid((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"Missing arrival records\\\"]) ? data(\\\"dataset\\\")[0][\\\"Missing arrival records\\\"] : null)) ? format((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"Missing arrival records\\\"]) ? data(\\\"dataset\\\")[0][\\\"Missing arrival records\\\"] : null),\\\",.0f\\\")+\\\"\\\" : ''—''\"},\"fontSize\":{\"signal\":\"20*min(width/390,height/360)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/390\"},\"y\":{\"signal\":\"(211)*height/360\"},\"x2\":{\"signal\":\"(366)*width/390\"},\"y2\":{\"signal\":\"(211)*height/360\"},\"stroke\":{\"value\":\"#304B60\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/390\"},\"y\":{\"signal\":\"(232)*height/360\"},\"text\":{\"value\":\"Arrival by cabin\"},\"fontSize\":{\"signal\":\"17*min(width/390,height/360)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#E0C38D\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(366)*width/390\"},\"y\":{\"signal\":\"(232)*height/360\"},\"text\":{\"value\":\"Mean / P90 (min)\"},\"fontSize\":{\"signal\":\"15*min(width/390,height/360)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/390\"},\"y\":{\"signal\":\"(261)*height/360\"},\"text\":{\"value\":\"Economy\"},\"fontSize\":{\"signal\":\"16*min(width/390,height/360)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(366)*width/390\"},\"y\":{\"signal\":\"(261)*height/360\"},\"text\":{\"signal\":\"isValid((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V5E Economy arrival mean\\\"]) ? data(\\\"dataset\\\")[0][\\\"V5E Economy arrival mean\\\"] : null)) && isValid((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V5E Economy arrival P90\\\"]) ? data(\\\"dataset\\\")[0][\\\"V5E Economy arrival P90\\\"] : null)) ? format((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V5E Economy arrival mean\\\"]) ? data(\\\"dataset\\\")[0][\\\"V5E Economy arrival mean\\\"] : null),\\\".1f\\\")+\\\" / \\\"+format((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V5E Economy arrival P90\\\"]) ? data(\\\"dataset\\\")[0][\\\"V5E Economy arrival P90\\\"] : null),\\\".0f\\\") : \\\"—\\\"\"},\"fontSize\":{\"signal\":\"19*min(width/390,height/360)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/390\"},\"y\":{\"signal\":\"(289)*height/360\"},\"text\":{\"value\":\"Economy Plus\"},\"fontSize\":{\"signal\":\"16*min(width/390,height/360)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(366)*width/390\"},\"y\":{\"signal\":\"(289)*height/360\"},\"text\":{\"signal\":\"isValid((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V5E Economy Plus arrival mean\\\"]) ? data(\\\"dataset\\\")[0][\\\"V5E Economy Plus arrival mean\\\"] : null)) && isValid((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V5E Economy Plus arrival P90\\\"]) ? data(\\\"dataset\\\")[0][\\\"V5E Economy Plus arrival P90\\\"] : null)) ? format((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V5E Economy Plus arrival mean\\\"]) ? data(\\\"dataset\\\")[0][\\\"V5E Economy Plus arrival mean\\\"] : null),\\\".1f\\\")+\\\" / \\\"+format((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V5E Economy Plus arrival P90\\\"]) ? data(\\\"dataset\\\")[0][\\\"V5E Economy Plus arrival P90\\\"] : null),\\\".0f\\\") : \\\"—\\\"\"},\"fontSize\":{\"signal\":\"19*min(width/390,height/360)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/390\"},\"y\":{\"signal\":\"(317)*height/360\"},\"text\":{\"value\":\"Business\"},\"fontSize\":{\"signal\":\"16*min(width/390,height/360)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(366)*width/390\"},\"y\":{\"signal\":\"(317)*height/360\"},\"text\":{\"signal\":\"isValid((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V5E Business arrival mean\\\"]) ? data(\\\"dataset\\\")[0][\\\"V5E Business arrival mean\\\"] : null)) && isValid((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V5E Business arrival P90\\\"]) ? data(\\\"dataset\\\")[0][\\\"V5E Business arrival P90\\\"] : null)) ? format((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V5E Business arrival mean\\\"]) ? data(\\\"dataset\\\")[0][\\\"V5E Business arrival mean\\\"] : null),\\\".1f\\\")+\\\" / \\\"+format((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V5E Business arrival P90\\\"]) ? data(\\\"dataset\\\")[0][\\\"V5E Business arrival P90\\\"] : null),\\\".0f\\\") : \\\"—\\\"\"},\"fontSize\":{\"signal\":\"19*min(width/390,height/360)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/390\"},\"y\":{\"signal\":\"(345)*height/360\"},\"text\":{\"value\":\"Passenger records, not flight counts.\"},\"fontSize\":{\"signal\":\"14*min(width/390,height/360)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}}]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "renderMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'svg'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "selectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'simple'"
+                }
+              }
+            },
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'6.4.0'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stateManagement": [
+        {
+          "properties": {
+            "viewportHeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "350D"
+                }
+              }
+            },
+            "viewportWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "380D"
+                }
+              }
+            },
+            "supportFieldConfiguration": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"Median arrival delay\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Departure delay P90\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Missing arrival records\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5E departure median\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Average Departure Delay\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5E Economy arrival mean\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5E Economy arrival P90\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5E Economy Plus arrival mean\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5E Economy Plus arrival P90\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5E Business arrival mean\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5E Business arrival P90\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Passengers\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false}}'"
+                }
+              }
+            },
+            "denebMetaVersion": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2'"
+                }
+              }
+            },
+            "consolidateFieldParameters": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "developer": [
+        {
+          "properties": {
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2.0.1.0'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

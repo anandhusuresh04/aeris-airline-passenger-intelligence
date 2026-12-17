@@ -1,0 +1,219 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "4e4353535054c1e413a1",
+  "position": {
+    "x": 1440,
+    "y": 322,
+    "width": 460,
+    "height": 366,
+    "z": 7000,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Services"
+                    }
+                  },
+                  "Property": "Service Label"
+                }
+              },
+              "queryRef": "Services.Service Label",
+              "nativeQueryRef": "Service Label"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Selected service rating"
+                }
+              },
+              "queryRef": "Passengers.Selected service rating",
+              "nativeQueryRef": "Selected service rating"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Passengers"
+                }
+              },
+              "queryRef": "Passengers.Passengers",
+              "nativeQueryRef": "Passengers"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\":\"https://vega.github.io/schema/vega/v5.json\",\"description\":\"AERIS V5E / service_rank\",\"autosize\":{\"type\":\"fit\",\"contains\":\"padding\",\"resize\":true},\"padding\":0,\"data\":[{\"name\":\"dataset\"},{\"name\":\"ranked\",\"source\":\"dataset\",\"transform\":[{\"type\":\"filter\",\"expr\":\"isValid(datum[\\\"Selected service rating\\\"])\"},{\"type\":\"collect\",\"sort\":{\"field\":[\"Selected service rating\",\"Service Label\"],\"order\":[\"descending\",\"ascending\"]}}]},{\"name\":\"populated\",\"source\":\"dataset\",\"transform\":[{\"type\":\"filter\",\"expr\":\"isValid(datum.Passengers) && datum.Passengers > 0\"}]}],\"marks\":[{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(0)*width/460\"},\"y\":{\"signal\":\"(0)*height/366\"},\"width\":{\"signal\":\"(458)*width/460\"},\"height\":{\"signal\":\"(364)*height/366\"},\"fill\":{\"value\":\"#10263A\"},\"cornerRadius\":{\"value\":12},\"stroke\":{\"value\":\"#304B60\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/460\"},\"y\":{\"signal\":\"(25)*height/366\"},\"text\":{\"value\":\"Service performance\"},\"fontSize\":{\"signal\":\"29*min(width/460,height/366)\"},\"font\":{\"value\":\"Georgia\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/460\"},\"y\":{\"signal\":\"(53)*height/366\"},\"text\":{\"signal\":\"length(data(\\\"populated\\\"))===0 ? \\\"No observations for this selection\\\" : \\\"Ranked mean ratings · current selection\\\"\"},\"fontSize\":{\"signal\":\"17*min(width/460,height/366)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/460\"},\"y\":{\"signal\":\"(88)*height/366\"},\"text\":{\"value\":\"Highest\"},\"fontSize\":{\"signal\":\"15*min(width/460,height/366)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(112)*width/460\"},\"y\":{\"signal\":\"(88)*height/366\"},\"text\":{\"signal\":\"length(data(\\\"ranked\\\"))>0 ? data(\\\"ranked\\\")[0][\\\"Service Label\\\"] : \\\"—\\\"\"},\"fontSize\":{\"signal\":\"18*min(width/460,height/366)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(434)*width/460\"},\"y\":{\"signal\":\"(88)*height/366\"},\"text\":{\"signal\":\"isValid((length(data(\\\"ranked\\\"))>0 ? data(\\\"ranked\\\")[0][\\\"Selected service rating\\\"] : null)) ? format((length(data(\\\"ranked\\\"))>0 ? data(\\\"ranked\\\")[0][\\\"Selected service rating\\\"] : null),\\\".2f\\\")+\\\"\\\" : ''—''\"},\"fontSize\":{\"signal\":\"22*min(width/460,height/366)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#E0C38D\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/460\"},\"y\":{\"signal\":\"(127)*height/366\"},\"text\":{\"value\":\"2nd\"},\"fontSize\":{\"signal\":\"15*min(width/460,height/366)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(112)*width/460\"},\"y\":{\"signal\":\"(127)*height/366\"},\"text\":{\"signal\":\"length(data(\\\"ranked\\\"))>1 ? data(\\\"ranked\\\")[1][\\\"Service Label\\\"] : \\\"—\\\"\"},\"fontSize\":{\"signal\":\"18*min(width/460,height/366)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(434)*width/460\"},\"y\":{\"signal\":\"(127)*height/366\"},\"text\":{\"signal\":\"isValid((length(data(\\\"ranked\\\"))>1 ? data(\\\"ranked\\\")[1][\\\"Selected service rating\\\"] : null)) ? format((length(data(\\\"ranked\\\"))>1 ? data(\\\"ranked\\\")[1][\\\"Selected service rating\\\"] : null),\\\".2f\\\")+\\\"\\\" : ''—''\"},\"fontSize\":{\"signal\":\"22*min(width/460,height/366)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#E0C38D\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/460\"},\"y\":{\"signal\":\"(166)*height/366\"},\"text\":{\"value\":\"3rd\"},\"fontSize\":{\"signal\":\"15*min(width/460,height/366)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(112)*width/460\"},\"y\":{\"signal\":\"(166)*height/366\"},\"text\":{\"signal\":\"length(data(\\\"ranked\\\"))>2 ? data(\\\"ranked\\\")[2][\\\"Service Label\\\"] : \\\"—\\\"\"},\"fontSize\":{\"signal\":\"18*min(width/460,height/366)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(434)*width/460\"},\"y\":{\"signal\":\"(166)*height/366\"},\"text\":{\"signal\":\"isValid((length(data(\\\"ranked\\\"))>2 ? data(\\\"ranked\\\")[2][\\\"Selected service rating\\\"] : null)) ? format((length(data(\\\"ranked\\\"))>2 ? data(\\\"ranked\\\")[2][\\\"Selected service rating\\\"] : null),\\\".2f\\\")+\\\"\\\" : ''—''\"},\"fontSize\":{\"signal\":\"22*min(width/460,height/366)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#E0C38D\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/460\"},\"y\":{\"signal\":\"(205)*height/366\"},\"text\":{\"value\":\"3rd lowest\"},\"fontSize\":{\"signal\":\"15*min(width/460,height/366)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(112)*width/460\"},\"y\":{\"signal\":\"(205)*height/366\"},\"text\":{\"signal\":\"length(data(\\\"ranked\\\"))>2 ? data(\\\"ranked\\\")[length(data(\\\"ranked\\\"))+(-3)][\\\"Service Label\\\"] : \\\"—\\\"\"},\"fontSize\":{\"signal\":\"18*min(width/460,height/366)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(434)*width/460\"},\"y\":{\"signal\":\"(205)*height/366\"},\"text\":{\"signal\":\"isValid((length(data(\\\"ranked\\\"))>2 ? data(\\\"ranked\\\")[length(data(\\\"ranked\\\"))+(-3)][\\\"Selected service rating\\\"] : null)) ? format((length(data(\\\"ranked\\\"))>2 ? data(\\\"ranked\\\")[length(data(\\\"ranked\\\"))+(-3)][\\\"Selected service rating\\\"] : null),\\\".2f\\\")+\\\"\\\" : ''—''\"},\"fontSize\":{\"signal\":\"22*min(width/460,height/366)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#7EA7C5\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/460\"},\"y\":{\"signal\":\"(244)*height/366\"},\"text\":{\"value\":\"2nd lowest\"},\"fontSize\":{\"signal\":\"15*min(width/460,height/366)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(112)*width/460\"},\"y\":{\"signal\":\"(244)*height/366\"},\"text\":{\"signal\":\"length(data(\\\"ranked\\\"))>1 ? data(\\\"ranked\\\")[length(data(\\\"ranked\\\"))+(-2)][\\\"Service Label\\\"] : \\\"—\\\"\"},\"fontSize\":{\"signal\":\"18*min(width/460,height/366)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(434)*width/460\"},\"y\":{\"signal\":\"(244)*height/366\"},\"text\":{\"signal\":\"isValid((length(data(\\\"ranked\\\"))>1 ? data(\\\"ranked\\\")[length(data(\\\"ranked\\\"))+(-2)][\\\"Selected service rating\\\"] : null)) ? format((length(data(\\\"ranked\\\"))>1 ? data(\\\"ranked\\\")[length(data(\\\"ranked\\\"))+(-2)][\\\"Selected service rating\\\"] : null),\\\".2f\\\")+\\\"\\\" : ''—''\"},\"fontSize\":{\"signal\":\"22*min(width/460,height/366)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#7EA7C5\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/460\"},\"y\":{\"signal\":\"(283)*height/366\"},\"text\":{\"value\":\"Lowest\"},\"fontSize\":{\"signal\":\"15*min(width/460,height/366)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(112)*width/460\"},\"y\":{\"signal\":\"(283)*height/366\"},\"text\":{\"signal\":\"length(data(\\\"ranked\\\"))>0 ? data(\\\"ranked\\\")[length(data(\\\"ranked\\\"))+(-1)][\\\"Service Label\\\"] : \\\"—\\\"\"},\"fontSize\":{\"signal\":\"18*min(width/460,height/366)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(434)*width/460\"},\"y\":{\"signal\":\"(283)*height/366\"},\"text\":{\"signal\":\"isValid((length(data(\\\"ranked\\\"))>0 ? data(\\\"ranked\\\")[length(data(\\\"ranked\\\"))+(-1)][\\\"Selected service rating\\\"] : null)) ? format((length(data(\\\"ranked\\\"))>0 ? data(\\\"ranked\\\")[length(data(\\\"ranked\\\"))+(-1)][\\\"Selected service rating\\\"] : null),\\\".2f\\\")+\\\"\\\" : ''—''\"},\"fontSize\":{\"signal\":\"22*min(width/460,height/366)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#7EA7C5\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/460\"},\"y\":{\"signal\":\"(318)*height/366\"},\"x2\":{\"signal\":\"(434)*width/460\"},\"y2\":{\"signal\":\"(318)*height/366\"},\"stroke\":{\"value\":\"#304B60\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/460\"},\"y\":{\"signal\":\"(341)*height/366\"},\"text\":{\"value\":\"Ranked by rating, not intervention impact.\"},\"fontSize\":{\"signal\":\"15*min(width/460,height/366)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}}]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "renderMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'svg'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "selectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'simple'"
+                }
+              }
+            },
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'6.4.0'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stateManagement": [
+        {
+          "properties": {
+            "viewportHeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "356D"
+                }
+              }
+            },
+            "viewportWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "450D"
+                }
+              }
+            },
+            "supportFieldConfiguration": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"Service Label\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":false,\"formatted\":false,\"names\":false},\"Selected service rating\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Passengers\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false}}'"
+                }
+              }
+            },
+            "denebMetaVersion": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2'"
+                }
+              }
+            },
+            "consolidateFieldParameters": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "developer": [
+        {
+          "properties": {
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2.0.1.0'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

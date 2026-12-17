@@ -1,0 +1,21 @@
+table DelayBands
+	lineageTag: 40dcb845-40aa-4784-aa68-8f1dc6f6a3d6
+
+	column Band
+		dataType: string
+		lineageTag: 3f6f402b-67a3-4058-85ec-f0de5e46fd7a
+		summarizeBy: none
+		sourceColumn: Band
+		sortByColumn: Ordinal
+
+	column Ordinal
+		dataType: int64
+		isHidden
+		lineageTag: 21f68db1-ec2a-4331-a990-aaf031813da6
+		summarizeBy: none
+		sourceColumn: Ordinal
+
+	partition DelayBands = m
+		mode: import
+		source = #table(type table [Band=text, Ordinal=Int64.Type], {{"0", 0}, {"1–15", 1}, {"16–30", 2}, {"31–60", 3}, {"61+", 4}})
+

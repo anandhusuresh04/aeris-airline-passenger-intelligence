@@ -1,0 +1,98 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/1.0.0/schema.json",
+  "name": "f175c620a8570a9a5780",
+  "displayName": "03 | Service Quality Intelligence",
+  "displayOption": "FitToPage",
+  "width": 1920,
+  "height": 1120,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#081421'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          },
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'v5e_page_03_environment.png'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "v5e_page_03_environment.png"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Fit'"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "56c5081c35f59e2a830e",
+      "target": "f6272ad96f82c0af1730",
+      "type": "NoFilter"
+    },
+    {
+      "source": "56c5081c35f59e2a830e",
+      "target": "4e4353535054c1e413a1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "56c5081c35f59e2a830e",
+      "target": "03082feb2a2eb3cde181",
+      "type": "DataFilter"
+    },
+    {
+      "source": "56c5081c35f59e2a830e",
+      "target": "fadfbd906cc5497b6d54",
+      "type": "NoFilter"
+    },
+    {
+      "source": "56c5081c35f59e2a830e",
+      "target": "36547fde21bbf208a1fb",
+      "type": "NoFilter"
+    },
+    {
+      "source": "56c5081c35f59e2a830e",
+      "target": "6137fbf4e64b9b89ac18",
+      "type": "NoFilter"
+    },
+    {
+      "source": "56c5081c35f59e2a830e",
+      "target": "0914df812d6cc68fcc65",
+      "type": "NoFilter"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+expression DataRoot = "E:\POWER BI WORKSPACE\AERIS_V5D_Executive_Overview_Refined" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 33bc97e2-b880-525e-b813-6caea279e8f1
+
+	annotation PBI_ResultType = Text
+

@@ -1,0 +1,275 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "b8e2bd317c81beb49664",
+  "position": {
+    "x": 1042,
+    "y": 686,
+    "width": 858,
+    "height": 402,
+    "z": 9000,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Type of Travel"
+                }
+              },
+              "queryRef": "Passengers.Type of Travel",
+              "nativeQueryRef": "Type of Travel"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Returning satisfaction"
+                }
+              },
+              "queryRef": "Passengers.Returning satisfaction",
+              "nativeQueryRef": "Returning satisfaction"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "First-time satisfaction"
+                }
+              },
+              "queryRef": "Passengers.First-time satisfaction",
+              "nativeQueryRef": "First-time satisfaction"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5E Returning count"
+                }
+              },
+              "queryRef": "Passengers.V5E Returning count",
+              "nativeQueryRef": "V5E Returning count"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5E First-time count"
+                }
+              },
+              "queryRef": "Passengers.V5E First-time count",
+              "nativeQueryRef": "V5E First-time count"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "First-time satisfaction gap"
+                }
+              },
+              "queryRef": "Passengers.First-time satisfaction gap",
+              "nativeQueryRef": "First-time satisfaction gap"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Passengers"
+                }
+              },
+              "queryRef": "Passengers.Passengers",
+              "nativeQueryRef": "Passengers"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\":\"https://vega.github.io/schema/vega/v5.json\",\"description\":\"AERIS V5E / customer_purpose\",\"autosize\":{\"type\":\"fit\",\"contains\":\"padding\",\"resize\":true},\"padding\":0,\"data\":[{\"name\":\"dataset\"},{\"name\":\"row0\",\"source\":\"dataset\",\"transform\":[{\"type\":\"filter\",\"expr\":\"datum[\\\"Type of Travel\\\"] === \\\"Business\\\"\"}]},{\"name\":\"row1\",\"source\":\"dataset\",\"transform\":[{\"type\":\"filter\",\"expr\":\"datum[\\\"Type of Travel\\\"] === \\\"Personal\\\"\"}]},{\"name\":\"populated\",\"source\":\"dataset\",\"transform\":[{\"type\":\"filter\",\"expr\":\"isValid(datum.Passengers) && datum.Passengers > 0\"}]}],\"marks\":[{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(0)*width/858\"},\"y\":{\"signal\":\"(0)*height/402\"},\"width\":{\"signal\":\"(856)*width/858\"},\"height\":{\"signal\":\"(400)*height/402\"},\"fill\":{\"value\":\"#10263A\"},\"cornerRadius\":{\"value\":12},\"stroke\":{\"value\":\"#304B60\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/858\"},\"y\":{\"signal\":\"(25)*height/402\"},\"text\":{\"value\":\"Returning experience by travel purpose\"},\"fontSize\":{\"signal\":\"29*min(width/858,height/402)\"},\"font\":{\"value\":\"Georgia\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/858\"},\"y\":{\"signal\":\"(53)*height/402\"},\"text\":{\"signal\":\"length(data(\\\"populated\\\"))===0 ? \\\"No observations for this selection\\\" : \\\"Compare first-time and returning passengers within the same purpose\\\"\"},\"fontSize\":{\"signal\":\"17*min(width/858,height/402)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(24)*width/858\"},\"y\":{\"signal\":\"(88)*height/402\"},\"text\":{\"value\":\"Business travel\"},\"fontSize\":{\"signal\":\"21*min(width/858,height/402)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(830)*width/858\"},\"y\":{\"signal\":\"(88)*height/402\"},\"text\":{\"signal\":\"isValid((length(data(\\\"row0\\\"))>0 && isValid(data(\\\"row0\\\")[0][\\\"First-time satisfaction gap\\\"]) ? data(\\\"row0\\\")[0][\\\"First-time satisfaction gap\\\"] : null)) ? format((length(data(\\\"row0\\\"))>0 && isValid(data(\\\"row0\\\")[0][\\\"First-time satisfaction gap\\\"]) ? data(\\\"row0\\\")[0][\\\"First-time satisfaction gap\\\"] : null),\\\"+.1f\\\")+\\\" pp\\\" : ''—''\"},\"fontSize\":{\"signal\":\"26*min(width/858,height/402)\"},\"font\":{\"value\":\"Georgia\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#E0C38D\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(24)*width/858\"},\"y\":{\"signal\":\"(123)*height/402\"},\"text\":{\"value\":\"First-time\"},\"fontSize\":{\"signal\":\"19*min(width/858,height/402)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(151)*width/858\"},\"y\":{\"signal\":\"(116)*height/402\"},\"width\":{\"signal\":\"(405)*width/858\"},\"height\":{\"signal\":\"(14)*height/402\"},\"fill\":{\"value\":\"#2A455B\"},\"cornerRadius\":{\"value\":6}}}},{\"type\":\"rect\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"(151)*width/858\"},\"y\":{\"signal\":\"(116)*height/402\"},\"width\":{\"signal\":\"(isValid((length(data(\\\"row0\\\"))>0 && isValid(data(\\\"row0\\\")[0][\\\"First-time satisfaction\\\"]) ? data(\\\"row0\\\")[0][\\\"First-time satisfaction\\\"] : null)) ? 0+((length(data(\\\"row0\\\"))>0 && isValid(data(\\\"row0\\\")[0][\\\"First-time satisfaction\\\"]) ? data(\\\"row0\\\")[0][\\\"First-time satisfaction\\\"] : null)-0)/1*405 : 0)*width/858\"},\"height\":{\"signal\":\"(14)*height/402\"},\"fill\":{\"value\":\"#7EA7C5\"},\"cornerRadius\":{\"value\":6},\"tooltip\":{\"signal\":\"{\\\"Purpose\\\":\\\"Business\\\",\\\"Customer\\\":\\\"First-time\\\",\\\"Satisfaction\\\":(length(data(\\\"row0\\\"))>0 && isValid(data(\\\"row0\\\")[0][\\\"First-time satisfaction\\\"]) ? data(\\\"row0\\\")[0][\\\"First-time satisfaction\\\"] : null),\\\"Records\\\":(length(data(\\\"row0\\\"))>0 && isValid(data(\\\"row0\\\")[0][\\\"V5E First-time count\\\"]) ? data(\\\"row0\\\")[0][\\\"V5E First-time count\\\"] : null)}\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(622)*width/858\"},\"y\":{\"signal\":\"(123)*height/402\"},\"text\":{\"signal\":\"isValid((length(data(\\\"row0\\\"))>0 && isValid(data(\\\"row0\\\")[0][\\\"First-time satisfaction\\\"]) ? data(\\\"row0\\\")[0][\\\"First-time satisfaction\\\"] : null)) ? format((length(data(\\\"row0\\\"))>0 && isValid(data(\\\"row0\\\")[0][\\\"First-time satisfaction\\\"]) ? data(\\\"row0\\\")[0][\\\"First-time satisfaction\\\"] : null),\\\".1%\\\")+\\\"\\\" : ''—''\"},\"fontSize\":{\"signal\":\"23*min(width/858,height/402)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(830)*width/858\"},\"y\":{\"signal\":\"(123)*height/402\"},\"text\":{\"signal\":\"isValid((length(data(\\\"row0\\\"))>0 && isValid(data(\\\"row0\\\")[0][\\\"V5E First-time count\\\"]) ? data(\\\"row0\\\")[0][\\\"V5E First-time count\\\"] : null)) ? format((length(data(\\\"row0\\\"))>0 && isValid(data(\\\"row0\\\")[0][\\\"V5E First-time count\\\"]) ? data(\\\"row0\\\")[0][\\\"V5E First-time count\\\"] : null),\\\",.0f\\\")+\\\" records\\\" : ''—''\"},\"fontSize\":{\"signal\":\"17*min(width/858,height/402)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(24)*width/858\"},\"y\":{\"signal\":\"(158)*height/402\"},\"text\":{\"value\":\"Returning\"},\"fontSize\":{\"signal\":\"19*min(width/858,height/402)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(151)*width/858\"},\"y\":{\"signal\":\"(151)*height/402\"},\"width\":{\"signal\":\"(405)*width/858\"},\"height\":{\"signal\":\"(14)*height/402\"},\"fill\":{\"value\":\"#2A455B\"},\"cornerRadius\":{\"value\":6}}}},{\"type\":\"rect\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"(151)*width/858\"},\"y\":{\"signal\":\"(151)*height/402\"},\"width\":{\"signal\":\"(isValid((length(data(\\\"row0\\\"))>0 && isValid(data(\\\"row0\\\")[0][\\\"Returning satisfaction\\\"]) ? data(\\\"row0\\\")[0][\\\"Returning satisfaction\\\"] : null)) ? 0+((length(data(\\\"row0\\\"))>0 && isValid(data(\\\"row0\\\")[0][\\\"Returning satisfaction\\\"]) ? data(\\\"row0\\\")[0][\\\"Returning satisfaction\\\"] : null)-0)/1*405 : 0)*width/858\"},\"height\":{\"signal\":\"(14)*height/402\"},\"fill\":{\"value\":\"#E0C38D\"},\"cornerRadius\":{\"value\":6},\"tooltip\":{\"signal\":\"{\\\"Purpose\\\":\\\"Business\\\",\\\"Customer\\\":\\\"Returning\\\",\\\"Satisfaction\\\":(length(data(\\\"row0\\\"))>0 && isValid(data(\\\"row0\\\")[0][\\\"Returning satisfaction\\\"]) ? data(\\\"row0\\\")[0][\\\"Returning satisfaction\\\"] : null),\\\"Records\\\":(length(data(\\\"row0\\\"))>0 && isValid(data(\\\"row0\\\")[0][\\\"V5E Returning count\\\"]) ? data(\\\"row0\\\")[0][\\\"V5E Returning count\\\"] : null)}\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(622)*width/858\"},\"y\":{\"signal\":\"(158)*height/402\"},\"text\":{\"signal\":\"isValid((length(data(\\\"row0\\\"))>0 && isValid(data(\\\"row0\\\")[0][\\\"Returning satisfaction\\\"]) ? data(\\\"row0\\\")[0][\\\"Returning satisfaction\\\"] : null)) ? format((length(data(\\\"row0\\\"))>0 && isValid(data(\\\"row0\\\")[0][\\\"Returning satisfaction\\\"]) ? data(\\\"row0\\\")[0][\\\"Returning satisfaction\\\"] : null),\\\".1%\\\")+\\\"\\\" : ''—''\"},\"fontSize\":{\"signal\":\"23*min(width/858,height/402)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(830)*width/858\"},\"y\":{\"signal\":\"(158)*height/402\"},\"text\":{\"signal\":\"isValid((length(data(\\\"row0\\\"))>0 && isValid(data(\\\"row0\\\")[0][\\\"V5E Returning count\\\"]) ? data(\\\"row0\\\")[0][\\\"V5E Returning count\\\"] : null)) ? format((length(data(\\\"row0\\\"))>0 && isValid(data(\\\"row0\\\")[0][\\\"V5E Returning count\\\"]) ? data(\\\"row0\\\")[0][\\\"V5E Returning count\\\"] : null),\\\",.0f\\\")+\\\" records\\\" : ''—''\"},\"fontSize\":{\"signal\":\"17*min(width/858,height/402)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(24)*width/858\"},\"y\":{\"signal\":\"(216)*height/402\"},\"text\":{\"value\":\"Personal travel\"},\"fontSize\":{\"signal\":\"21*min(width/858,height/402)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(830)*width/858\"},\"y\":{\"signal\":\"(216)*height/402\"},\"text\":{\"signal\":\"isValid((length(data(\\\"row1\\\"))>0 && isValid(data(\\\"row1\\\")[0][\\\"First-time satisfaction gap\\\"]) ? data(\\\"row1\\\")[0][\\\"First-time satisfaction gap\\\"] : null)) ? format((length(data(\\\"row1\\\"))>0 && isValid(data(\\\"row1\\\")[0][\\\"First-time satisfaction gap\\\"]) ? data(\\\"row1\\\")[0][\\\"First-time satisfaction gap\\\"] : null),\\\"+.1f\\\")+\\\" pp\\\" : ''—''\"},\"fontSize\":{\"signal\":\"26*min(width/858,height/402)\"},\"font\":{\"value\":\"Georgia\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#E0C38D\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(24)*width/858\"},\"y\":{\"signal\":\"(251)*height/402\"},\"text\":{\"value\":\"First-time\"},\"fontSize\":{\"signal\":\"19*min(width/858,height/402)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(151)*width/858\"},\"y\":{\"signal\":\"(244)*height/402\"},\"width\":{\"signal\":\"(405)*width/858\"},\"height\":{\"signal\":\"(14)*height/402\"},\"fill\":{\"value\":\"#2A455B\"},\"cornerRadius\":{\"value\":6}}}},{\"type\":\"rect\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"(151)*width/858\"},\"y\":{\"signal\":\"(244)*height/402\"},\"width\":{\"signal\":\"(isValid((length(data(\\\"row1\\\"))>0 && isValid(data(\\\"row1\\\")[0][\\\"First-time satisfaction\\\"]) ? data(\\\"row1\\\")[0][\\\"First-time satisfaction\\\"] : null)) ? 0+((length(data(\\\"row1\\\"))>0 && isValid(data(\\\"row1\\\")[0][\\\"First-time satisfaction\\\"]) ? data(\\\"row1\\\")[0][\\\"First-time satisfaction\\\"] : null)-0)/1*405 : 0)*width/858\"},\"height\":{\"signal\":\"(14)*height/402\"},\"fill\":{\"value\":\"#7EA7C5\"},\"cornerRadius\":{\"value\":6},\"tooltip\":{\"signal\":\"{\\\"Purpose\\\":\\\"Personal\\\",\\\"Customer\\\":\\\"First-time\\\",\\\"Satisfaction\\\":(length(data(\\\"row1\\\"))>0 && isValid(data(\\\"row1\\\")[0][\\\"First-time satisfaction\\\"]) ? data(\\\"row1\\\")[0][\\\"First-time satisfaction\\\"] : null),\\\"Records\\\":(length(data(\\\"row1\\\"))>0 && isValid(data(\\\"row1\\\")[0][\\\"V5E First-time count\\\"]) ? data(\\\"row1\\\")[0][\\\"V5E First-time count\\\"] : null)}\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(622)*width/858\"},\"y\":{\"signal\":\"(251)*height/402\"},\"text\":{\"signal\":\"isValid((length(data(\\\"row1\\\"))>0 && isValid(data(\\\"row1\\\")[0][\\\"First-time satisfaction\\\"]) ? data(\\\"row1\\\")[0][\\\"First-time satisfaction\\\"] : null)) ? format((length(data(\\\"row1\\\"))>0 && isValid(data(\\\"row1\\\")[0][\\\"First-time satisfaction\\\"]) ? data(\\\"row1\\\")[0][\\\"First-time satisfaction\\\"] : null),\\\".1%\\\")+\\\"\\\" : ''—''\"},\"fontSize\":{\"signal\":\"23*min(width/858,height/402)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(830)*width/858\"},\"y\":{\"signal\":\"(251)*height/402\"},\"text\":{\"signal\":\"isValid((length(data(\\\"row1\\\"))>0 && isValid(data(\\\"row1\\\")[0][\\\"V5E First-time count\\\"]) ? data(\\\"row1\\\")[0][\\\"V5E First-time count\\\"] : null)) ? format((length(data(\\\"row1\\\"))>0 && isValid(data(\\\"row1\\\")[0][\\\"V5E First-time count\\\"]) ? data(\\\"row1\\\")[0][\\\"V5E First-time count\\\"] : null),\\\",.0f\\\")+\\\" records\\\" : ''—''\"},\"fontSize\":{\"signal\":\"17*min(width/858,height/402)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(24)*width/858\"},\"y\":{\"signal\":\"(286)*height/402\"},\"text\":{\"value\":\"Returning\"},\"fontSize\":{\"signal\":\"19*min(width/858,height/402)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(151)*width/858\"},\"y\":{\"signal\":\"(279)*height/402\"},\"width\":{\"signal\":\"(405)*width/858\"},\"height\":{\"signal\":\"(14)*height/402\"},\"fill\":{\"value\":\"#2A455B\"},\"cornerRadius\":{\"value\":6}}}},{\"type\":\"rect\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"(151)*width/858\"},\"y\":{\"signal\":\"(279)*height/402\"},\"width\":{\"signal\":\"(isValid((length(data(\\\"row1\\\"))>0 && isValid(data(\\\"row1\\\")[0][\\\"Returning satisfaction\\\"]) ? data(\\\"row1\\\")[0][\\\"Returning satisfaction\\\"] : null)) ? 0+((length(data(\\\"row1\\\"))>0 && isValid(data(\\\"row1\\\")[0][\\\"Returning satisfaction\\\"]) ? data(\\\"row1\\\")[0][\\\"Returning satisfaction\\\"] : null)-0)/1*405 : 0)*width/858\"},\"height\":{\"signal\":\"(14)*height/402\"},\"fill\":{\"value\":\"#E0C38D\"},\"cornerRadius\":{\"value\":6},\"tooltip\":{\"signal\":\"{\\\"Purpose\\\":\\\"Personal\\\",\\\"Customer\\\":\\\"Returning\\\",\\\"Satisfaction\\\":(length(data(\\\"row1\\\"))>0 && isValid(data(\\\"row1\\\")[0][\\\"Returning satisfaction\\\"]) ? data(\\\"row1\\\")[0][\\\"Returning satisfaction\\\"] : null),\\\"Records\\\":(length(data(\\\"row1\\\"))>0 && isValid(data(\\\"row1\\\")[0][\\\"V5E Returning count\\\"]) ? data(\\\"row1\\\")[0][\\\"V5E Returning count\\\"] : null)}\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(622)*width/858\"},\"y\":{\"signal\":\"(286)*height/402\"},\"text\":{\"signal\":\"isValid((length(data(\\\"row1\\\"))>0 && isValid(data(\\\"row1\\\")[0][\\\"Returning satisfaction\\\"]) ? data(\\\"row1\\\")[0][\\\"Returning satisfaction\\\"] : null)) ? format((length(data(\\\"row1\\\"))>0 && isValid(data(\\\"row1\\\")[0][\\\"Returning satisfaction\\\"]) ? data(\\\"row1\\\")[0][\\\"Returning satisfaction\\\"] : null),\\\".1%\\\")+\\\"\\\" : ''—''\"},\"fontSize\":{\"signal\":\"23*min(width/858,height/402)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(830)*width/858\"},\"y\":{\"signal\":\"(286)*height/402\"},\"text\":{\"signal\":\"isValid((length(data(\\\"row1\\\"))>0 && isValid(data(\\\"row1\\\")[0][\\\"V5E Returning count\\\"]) ? data(\\\"row1\\\")[0][\\\"V5E Returning count\\\"] : null)) ? format((length(data(\\\"row1\\\"))>0 && isValid(data(\\\"row1\\\")[0][\\\"V5E Returning count\\\"]) ? data(\\\"row1\\\")[0][\\\"V5E Returning count\\\"] : null),\\\",.0f\\\")+\\\" records\\\" : ''—''\"},\"fontSize\":{\"signal\":\"17*min(width/858,height/402)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(24)*width/858\"},\"y\":{\"signal\":\"(333)*height/402\"},\"x2\":{\"signal\":\"(830)*width/858\"},\"y2\":{\"signal\":\"(333)*height/402\"},\"stroke\":{\"value\":\"#304B60\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(24)*width/858\"},\"y\":{\"signal\":\"(357)*height/402\"},\"text\":{\"value\":\"A small subgroup may make a large apparent gap unstable.\"},\"fontSize\":{\"signal\":\"18*min(width/858,height/402)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(24)*width/858\"},\"y\":{\"signal\":\"(382)*height/402\"},\"text\":{\"value\":\"Returning status is not measured retention.\"},\"fontSize\":{\"signal\":\"16*min(width/858,height/402)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}}]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "renderMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'svg'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "selectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'simple'"
+                }
+              }
+            },
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'6.4.0'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stateManagement": [
+        {
+          "properties": {
+            "viewportHeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "392D"
+                }
+              }
+            },
+            "viewportWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "848D"
+                }
+              }
+            },
+            "supportFieldConfiguration": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"Type of Travel\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":false,\"formatted\":false,\"names\":false},\"Returning satisfaction\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"First-time satisfaction\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5E Returning count\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5E First-time count\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"First-time satisfaction gap\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Passengers\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false}}'"
+                }
+              }
+            },
+            "denebMetaVersion": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2'"
+                }
+              }
+            },
+            "consolidateFieldParameters": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "developer": [
+        {
+          "properties": {
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2.0.1.0'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

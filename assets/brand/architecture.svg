@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 465" width="1400" height="465" role="img" aria-label="AERIS analytical architecture: source CSV, Power Query, TMDL semantic model, DAX and Vega, PBIR pages, with validation at every layer">
+<defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#081725"/><stop offset="1" stop-color="#122D43"/></linearGradient><linearGradient id="card" x1="0" x2="1"><stop stop-color="#193A50"/><stop offset="1" stop-color="#102B40"/></linearGradient></defs>
+<rect width="1400" height="465" rx="22" fill="url(#bg)"/>
+<text x="60" y="58" fill="#DFBE84" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">MODEL-TO-INTERFACE TRACE</text>
+<text x="60" y="99" fill="#FAF5EC" font-family="Georgia,serif" font-size="32">From a survey row to an inspectable analytical claim</text>
+<g font-family="Arial,sans-serif">
+<rect x="60" y="149" width="237" height="170" rx="12" fill="url(#card)" stroke="#557188"/>
+<text x="81" y="185" fill="#E1BA7B" font-size="16">01  SOURCE</text><text x="81" y="223" fill="white" font-size="24">Passenger survey</text><text x="81" y="253" fill="#CFDCE4" font-size="16">129,880 rows · 24 fields</text><text x="81" y="286" fill="#CFDCE4" font-size="14">Arrival nulls retained</text>
+<rect x="325" y="149" width="237" height="170" rx="12" fill="url(#card)" stroke="#557188"/>
+<text x="346" y="185" fill="#E1BA7B" font-size="16">02  TRANSFORM</text><text x="346" y="223" fill="white" font-size="24">Power Query</text><text x="346" y="253" fill="#CFDCE4" font-size="16">Typed import · policies</text><text x="346" y="286" fill="#CFDCE4" font-size="14">Reusable helper tables</text>
+<rect x="590" y="149" width="237" height="170" rx="12" fill="url(#card)" stroke="#557188"/>
+<text x="611" y="185" fill="#E1BA7B" font-size="16">03  SEMANTICS</text><text x="611" y="223" fill="white" font-size="24">TMDL + DAX</text><text x="611" y="253" fill="#CFDCE4" font-size="16">Five tables · measures</text><text x="611" y="286" fill="#CFDCE4" font-size="14">Conditional denominators</text>
+<rect x="855" y="149" width="237" height="170" rx="12" fill="url(#card)" stroke="#557188"/>
+<text x="876" y="185" fill="#E1BA7B" font-size="16">04  VISUAL ENGINE</text><text x="876" y="223" fill="white" font-size="24">Deneb + Vega</text><text x="876" y="253" fill="#CFDCE4" font-size="16">Responsive measures</text><text x="876" y="286" fill="#CFDCE4" font-size="14">Inspection and selection</text>
+<rect x="1120" y="149" width="222" height="170" rx="12" fill="url(#card)" stroke="#557188"/>
+<text x="1141" y="185" fill="#E1BA7B" font-size="16">05  INTERFACE</text><text x="1141" y="223" fill="white" font-size="24">PBIR pages</text><text x="1141" y="253" fill="#CFDCE4" font-size="16">Six chapters</text><text x="1141" y="286" fill="#CFDCE4" font-size="14">Slicers · navigation</text>
+<g stroke="#E1BA7B" stroke-width="2.5" fill="none"><path d="M297 231H322"/><path d="M562 231H587"/><path d="M827 231H852"/><path d="M1092 231H1117"/></g><g fill="#E1BA7B"><path d="M321 226L330 231L321 236Z"/><path d="M586 226L595 231L586 236Z"/><path d="M851 226L860 231L851 236Z"/><path d="M1116 226L1125 231L1116 236Z"/></g>
+<rect x="60" y="345" width="1282" height="69" rx="11" fill="#102434" stroke="#587589"/>
+<text x="87" y="372" fill="#E1BA7B" font-size="15">EVIDENCE CONTROL</text><text x="87" y="395" fill="#E0E9ED" font-size="15">Source reconciliation   /   Missingness and zero sensitivity   /   Conditional comparisons   /   PBIP release audit</text>
+</g></svg>

@@ -1,0 +1,1435 @@
+table Passengers
+	lineageTag: a07729fc-7410-4b69-a177-12b8fbc7fffb
+
+	measure 'V5E Business travel satisfaction' = CALCULATE([Satisfaction rate], KEEPFILTERS(Passengers[Type of Travel] = "Business"))
+		displayFolder: V5E Intelligence
+		lineageTag: d93f9480-ca82-575c-9989-7d48a92a7414
+
+	measure 'V5E Personal travel satisfaction' = CALCULATE([Satisfaction rate], KEEPFILTERS(Passengers[Type of Travel] = "Personal"))
+		displayFolder: V5E Intelligence
+		lineageTag: 14592015-c2f1-5e4f-816c-c361a296c453
+
+	measure 'V5E Business travel count' = CALCULATE([Passengers], KEEPFILTERS(Passengers[Type of Travel] = "Business"))
+		displayFolder: V5E Intelligence
+		lineageTag: 1379df9f-0222-584e-9527-b233035bfd1d
+
+	measure 'V5E Personal travel count' = CALCULATE([Passengers], KEEPFILTERS(Passengers[Type of Travel] = "Personal"))
+		displayFolder: V5E Intelligence
+		lineageTag: 4191a02b-493c-54a2-bde9-dbc5164f8e27
+
+	measure 'V5E Returning count' = CALCULATE([Passengers], KEEPFILTERS(Passengers[Customer Type] = "Returning"))
+		displayFolder: V5E Intelligence
+		lineageTag: 66ca89c0-6071-5672-82af-32d41737cbfa
+
+	measure 'V5E First-time count' = CALCULATE([Passengers], KEEPFILTERS(Passengers[Customer Type] = "First-time"))
+		displayFolder: V5E Intelligence
+		lineageTag: 6ca7dc8c-3a56-525c-b6ec-1f8f145919ba
+
+	measure 'V5E Economy arrival mean' = CALCULATE([Average Arrival Delay], KEEPFILTERS(Passengers[Class] = "Economy"))
+		displayFolder: V5E Intelligence
+		lineageTag: f7c01beb-107b-55e6-815a-d4a1eccb588c
+
+	measure 'V5E Economy arrival P90' = CALCULATE([Arrival delay P90], KEEPFILTERS(Passengers[Class] = "Economy"))
+		displayFolder: V5E Intelligence
+		lineageTag: 0c9950fc-5689-520d-909a-fe9d87a901f8
+
+	measure 'V5E Economy Plus arrival mean' = CALCULATE([Average Arrival Delay], KEEPFILTERS(Passengers[Class] = "Economy Plus"))
+		displayFolder: V5E Intelligence
+		lineageTag: 88368510-7937-5387-b73b-eeba0f1de2ce
+
+	measure 'V5E Economy Plus arrival P90' = CALCULATE([Arrival delay P90], KEEPFILTERS(Passengers[Class] = "Economy Plus"))
+		displayFolder: V5E Intelligence
+		lineageTag: 0d8d85d3-5428-59ce-a3f9-04cb7535c9c8
+
+	measure 'V5E Business arrival mean' = CALCULATE([Average Arrival Delay], KEEPFILTERS(Passengers[Class] = "Business"))
+		displayFolder: V5E Intelligence
+		lineageTag: e5d862c3-cf6d-59fb-a188-e340d8db2eef
+
+	measure 'V5E Business arrival P90' = CALCULATE([Arrival delay P90], KEEPFILTERS(Passengers[Class] = "Business"))
+		displayFolder: V5E Intelligence
+		lineageTag: 032ce533-306f-5638-863d-120a0b6f73af
+
+	measure 'V5E initially delayed Reduced' = CALCULATE([Passengers], KEEPFILTERS(Passengers[Departure Delay] > 0), KEEPFILTERS(Passengers[Delay comparison] = "Reduced"))
+		displayFolder: V5E Intelligence
+		lineageTag: f4b939e9-caf7-5f10-b905-6ac2ea2a2538
+
+	measure 'V5E initially delayed Unchanged' = CALCULATE([Passengers], KEEPFILTERS(Passengers[Departure Delay] > 0), KEEPFILTERS(Passengers[Delay comparison] = "Unchanged"))
+		displayFolder: V5E Intelligence
+		lineageTag: 0cf54893-98ab-5516-860f-f3dd4d31084a
+
+	measure 'V5E initially delayed Increased' = CALCULATE([Passengers], KEEPFILTERS(Passengers[Departure Delay] > 0), KEEPFILTERS(Passengers[Delay comparison] = "Increased"))
+		displayFolder: V5E Intelligence
+		lineageTag: 40cbbaed-aa3e-50de-86ba-10992d0a9a9d
+
+	measure 'V5E initially delayed paired' = CALCULATE([V3 paired records], KEEPFILTERS(Passengers[Departure Delay] > 0))
+		displayFolder: V5E Intelligence
+		lineageTag: b812b1a4-e12d-59ca-850a-f56b8ac97116
+
+	measure 'V5E departure median' = MEDIAN(Passengers[Departure Delay])
+		displayFolder: V5E Intelligence
+		lineageTag: e46605bc-bde6-59a7-837f-1a2c8d1f957e
+
+	measure 'V5E unfavourable share' = DIVIDE([Other passengers], [Passengers])
+		displayFolder: V5E Intelligence
+		lineageTag: 1b5c38f5-0e89-5d1b-8429-508fc7f9e210
+
+	measure 'V5E valid ratings' = SWITCH(SELECTEDVALUE(Services[Service]), "Departure and Arrival Time Convenience", CALCULATE(COUNT(Passengers[Departure and Arrival Time Convenience]), KEEPFILTERS(Passengers[Departure and Arrival Time Convenience] > 0)), "Ease of Online Booking", CALCULATE(COUNT(Passengers[Ease of Online Booking]), KEEPFILTERS(Passengers[Ease of Online Booking] > 0)), "Check-in Service", CALCULATE(COUNT(Passengers[Check-in Service]), KEEPFILTERS(Passengers[Check-in Service] > 0)), "Online Boarding", CALCULATE(COUNT(Passengers[Online Boarding]), KEEPFILTERS(Passengers[Online Boarding] > 0)), "Gate Location", CALCULATE(COUNT(Passengers[Gate Location]), KEEPFILTERS(Passengers[Gate Location] > 0)), "On-board Service", CALCULATE(COUNT(Passengers[On-board Service]), KEEPFILTERS(Passengers[On-board Service] > 0)), "Seat Comfort", CALCULATE(COUNT(Passengers[Seat Comfort]), KEEPFILTERS(Passengers[Seat Comfort] > 0)), "Leg Room Service", CALCULATE(COUNT(Passengers[Leg Room Service]), KEEPFILTERS(Passengers[Leg Room Service] > 0)), "Cleanliness", CALCULATE(COUNT(Passengers[Cleanliness]), KEEPFILTERS(Passengers[Cleanliness] > 0)), "Food and Drink", CALCULATE(COUNT(Passengers[Food and Drink]), KEEPFILTERS(Passengers[Food and Drink] > 0)), "In-flight Service", CALCULATE(COUNT(Passengers[In-flight Service]), KEEPFILTERS(Passengers[In-flight Service] > 0)), "In-flight Wifi Service", CALCULATE(COUNT(Passengers[In-flight Wifi Service]), KEEPFILTERS(Passengers[In-flight Wifi Service] > 0)), "In-flight Entertainment", CALCULATE(COUNT(Passengers[In-flight Entertainment]), KEEPFILTERS(Passengers[In-flight Entertainment] > 0)), "Baggage Handling", CALCULATE(COUNT(Passengers[Baggage Handling]), KEEPFILTERS(Passengers[Baggage Handling] > 0)), BLANK())
+		displayFolder: V5E Intelligence
+		lineageTag: 4ca283f9-b414-5620-8d6c-1e16ae832525
+
+	measure 'V5E valid ratings satisfied' = CALCULATE(SWITCH(SELECTEDVALUE(Services[Service]), "Departure and Arrival Time Convenience", CALCULATE(COUNT(Passengers[Departure and Arrival Time Convenience]), KEEPFILTERS(Passengers[Departure and Arrival Time Convenience] > 0)), "Ease of Online Booking", CALCULATE(COUNT(Passengers[Ease of Online Booking]), KEEPFILTERS(Passengers[Ease of Online Booking] > 0)), "Check-in Service", CALCULATE(COUNT(Passengers[Check-in Service]), KEEPFILTERS(Passengers[Check-in Service] > 0)), "Online Boarding", CALCULATE(COUNT(Passengers[Online Boarding]), KEEPFILTERS(Passengers[Online Boarding] > 0)), "Gate Location", CALCULATE(COUNT(Passengers[Gate Location]), KEEPFILTERS(Passengers[Gate Location] > 0)), "On-board Service", CALCULATE(COUNT(Passengers[On-board Service]), KEEPFILTERS(Passengers[On-board Service] > 0)), "Seat Comfort", CALCULATE(COUNT(Passengers[Seat Comfort]), KEEPFILTERS(Passengers[Seat Comfort] > 0)), "Leg Room Service", CALCULATE(COUNT(Passengers[Leg Room Service]), KEEPFILTERS(Passengers[Leg Room Service] > 0)), "Cleanliness", CALCULATE(COUNT(Passengers[Cleanliness]), KEEPFILTERS(Passengers[Cleanliness] > 0)), "Food and Drink", CALCULATE(COUNT(Passengers[Food and Drink]), KEEPFILTERS(Passengers[Food and Drink] > 0)), "In-flight Service", CALCULATE(COUNT(Passengers[In-flight Service]), KEEPFILTERS(Passengers[In-flight Service] > 0)), "In-flight Wifi Service", CALCULATE(COUNT(Passengers[In-flight Wifi Service]), KEEPFILTERS(Passengers[In-flight Wifi Service] > 0)), "In-flight Entertainment", CALCULATE(COUNT(Passengers[In-flight Entertainment]), KEEPFILTERS(Passengers[In-flight Entertainment] > 0)), "Baggage Handling", CALCULATE(COUNT(Passengers[Baggage Handling]), KEEPFILTERS(Passengers[Baggage Handling] > 0)), BLANK()), KEEPFILTERS(Passengers[Satisfaction] = "Satisfied"))
+		displayFolder: V5E Intelligence
+		lineageTag: f8176db5-615f-52eb-8a1f-588259a94578
+
+	measure 'V5E valid ratings other' = CALCULATE(SWITCH(SELECTEDVALUE(Services[Service]), "Departure and Arrival Time Convenience", CALCULATE(COUNT(Passengers[Departure and Arrival Time Convenience]), KEEPFILTERS(Passengers[Departure and Arrival Time Convenience] > 0)), "Ease of Online Booking", CALCULATE(COUNT(Passengers[Ease of Online Booking]), KEEPFILTERS(Passengers[Ease of Online Booking] > 0)), "Check-in Service", CALCULATE(COUNT(Passengers[Check-in Service]), KEEPFILTERS(Passengers[Check-in Service] > 0)), "Online Boarding", CALCULATE(COUNT(Passengers[Online Boarding]), KEEPFILTERS(Passengers[Online Boarding] > 0)), "Gate Location", CALCULATE(COUNT(Passengers[Gate Location]), KEEPFILTERS(Passengers[Gate Location] > 0)), "On-board Service", CALCULATE(COUNT(Passengers[On-board Service]), KEEPFILTERS(Passengers[On-board Service] > 0)), "Seat Comfort", CALCULATE(COUNT(Passengers[Seat Comfort]), KEEPFILTERS(Passengers[Seat Comfort] > 0)), "Leg Room Service", CALCULATE(COUNT(Passengers[Leg Room Service]), KEEPFILTERS(Passengers[Leg Room Service] > 0)), "Cleanliness", CALCULATE(COUNT(Passengers[Cleanliness]), KEEPFILTERS(Passengers[Cleanliness] > 0)), "Food and Drink", CALCULATE(COUNT(Passengers[Food and Drink]), KEEPFILTERS(Passengers[Food and Drink] > 0)), "In-flight Service", CALCULATE(COUNT(Passengers[In-flight Service]), KEEPFILTERS(Passengers[In-flight Service] > 0)), "In-flight Wifi Service", CALCULATE(COUNT(Passengers[In-flight Wifi Service]), KEEPFILTERS(Passengers[In-flight Wifi Service] > 0)), "In-flight Entertainment", CALCULATE(COUNT(Passengers[In-flight Entertainment]), KEEPFILTERS(Passengers[In-flight Entertainment] > 0)), "Baggage Handling", CALCULATE(COUNT(Passengers[Baggage Handling]), KEEPFILTERS(Passengers[Baggage Handling] > 0)), BLANK()), KEEPFILTERS(Passengers[Satisfaction] = "Neutral or Dissatisfied"))
+		displayFolder: V5E Intelligence
+		lineageTag: fafbdc9a-db43-5178-86c9-3d0583107d7d
+
+	measure 'V5C arrival 0 rate' = CALCULATE([Satisfaction rate], KEEPFILTERS(Passengers[Arrival Band] = "0"))
+		lineageTag: e25dec39-6f32-4d31-8366-bfc5a8884da2
+
+	measure 'V5C arrival 0 count' = CALCULATE([Passengers], KEEPFILTERS(Passengers[Arrival Band] = "0"))
+		lineageTag: 7f83f13f-14f4-41cc-bbed-e2dc25d1e8a2
+
+	measure 'V5C arrival 1 rate' = CALCULATE([Satisfaction rate], KEEPFILTERS(Passengers[Arrival Band] = "1–15"))
+		lineageTag: d3269b71-4784-4622-8113-e60b1cab6372
+
+	measure 'V5C arrival 1 count' = CALCULATE([Passengers], KEEPFILTERS(Passengers[Arrival Band] = "1–15"))
+		lineageTag: b7fe5aac-01b6-4dd5-8e95-b899f23c6e35
+
+	measure 'V5C arrival 2 rate' = CALCULATE([Satisfaction rate], KEEPFILTERS(Passengers[Arrival Band] = "16–30"))
+		lineageTag: c95b7893-0ce8-4587-9299-339514a9864b
+
+	measure 'V5C arrival 2 count' = CALCULATE([Passengers], KEEPFILTERS(Passengers[Arrival Band] = "16–30"))
+		lineageTag: a8c3a7e4-428d-4026-bd41-d687a281c9c3
+
+	measure 'V5C arrival 3 rate' = CALCULATE([Satisfaction rate], KEEPFILTERS(Passengers[Arrival Band] = "31–60"))
+		lineageTag: 03e02f8e-bbcb-4830-997e-56cf9f88e6c3
+
+	measure 'V5C arrival 3 count' = CALCULATE([Passengers], KEEPFILTERS(Passengers[Arrival Band] = "31–60"))
+		lineageTag: 0d44d0e5-caee-4761-aa39-1a6efcc72e40
+
+	measure 'V5C arrival 4 rate' = CALCULATE([Satisfaction rate], KEEPFILTERS(Passengers[Arrival Band] = "61+"))
+		lineageTag: 8b8a2f93-76ff-4e67-8042-3352d4c0ebbc
+
+	measure 'V5C arrival 4 count' = CALCULATE([Passengers], KEEPFILTERS(Passengers[Arrival Band] = "61+"))
+		lineageTag: 23ab2242-b272-4ac8-b53a-c4212ba7e121
+
+	measure 'V5C arrival 0 display' = VAR v = [V5C arrival 0 count] RETURN IF(ISBLANK(v), "—", FORMAT(v, "#,0", "en-US"))
+		lineageTag: eeb3939a-499a-4404-8554-3092431bee9a
+
+	measure 'V5C arrival 1 display' = VAR v = [V5C arrival 1 count] RETURN IF(ISBLANK(v), "—", FORMAT(v, "#,0", "en-US"))
+		lineageTag: e9631ad6-c932-4a2b-a6ec-ea7a1ae86ba1
+
+	measure 'V5C arrival 2 display' = VAR v = [V5C arrival 2 count] RETURN IF(ISBLANK(v), "—", FORMAT(v, "#,0", "en-US"))
+		lineageTag: 6f0cfbc5-745f-49e6-b9f8-a3d44e18103d
+
+	measure 'V5C arrival 3 display' = VAR v = [V5C arrival 3 count] RETURN IF(ISBLANK(v), "—", FORMAT(v, "#,0", "en-US"))
+		lineageTag: 18f251a9-5368-4f18-a3b9-3c408612afbb
+
+	measure 'V5C arrival 4 display' = VAR v = [V5C arrival 4 count] RETURN IF(ISBLANK(v), "—", FORMAT(v, "#,0", "en-US"))
+		lineageTag: 5adaaf99-bd98-418c-9c75-850170234b94
+
+	measure 'Atlas Economy' = CALCULATE([Selected service rating], KEEPFILTERS(Passengers[Class] = "Economy"))
+		formatString: 0.00
+		displayFolder: V5A Feasibility
+		lineageTag: 2fab8020-4a2e-4644-adc5-5869da01c706
+
+	measure 'Atlas Economy Plus' = CALCULATE([Selected service rating], KEEPFILTERS(Passengers[Class] = "Economy Plus"))
+		formatString: 0.00
+		displayFolder: V5A Feasibility
+		lineageTag: cd15271c-30f7-4e87-b3be-e78d27a66c81
+
+	measure 'Atlas Business' = CALCULATE([Selected service rating], KEEPFILTERS(Passengers[Class] = "Business"))
+		formatString: 0.00
+		displayFolder: V5A Feasibility
+		lineageTag: e5b53ab4-4799-4d27-a490-c6f75208c06b
+
+	measure 'Atlas service focus' = IF(HASONEVALUE(Services[Service Label]), SELECTEDVALUE(Services[Service Label]), "All / multiple services")
+		displayFolder: V5A Feasibility
+		lineageTag: 46a5711d-b03f-4a9f-aff1-3d4db8a0aa33
+
+	measure 'Satisfied rating' = [V3 Satisfied service]
+		formatString: 0.00
+		displayFolder: V4 presentation
+		lineageTag: 9433063c-8df5-4178-b09c-21c41859131d
+
+	measure 'Other outcome rating' = [V3 Other service]
+		formatString: 0.00
+		displayFolder: V4 presentation
+		lineageTag: 9264527e-9841-4539-a226-238070343cbc
+
+	measure 'Rating gap (pts)' = [V3 service gap]
+		formatString: +0.00;-0.00;0.00
+		displayFolder: V4 presentation
+		lineageTag: 56468f27-4fd9-4b6f-842f-287ac68fef22
+
+	measure 'Arrival records' = [V3 Arrival band count]
+		formatString: #,0
+		displayFolder: V4 presentation
+		lineageTag: 69470f78-86f5-41d2-b4b1-0210e41d0bff
+
+	measure 'Departure records' = [V3 Departure band count]
+		formatString: #,0
+		displayFolder: V4 presentation
+		lineageTag: 16777fbe-148e-427e-a7cf-73ff731c0ccc
+
+	measure 'Paired observations' = [V3 paired category count]
+		formatString: #,0
+		displayFolder: V4 presentation
+		lineageTag: 39282009-befd-4922-84a6-4ed06c193ba6
+
+	measure 'Satisfied share' = [Satisfaction rate]
+		formatString: 0.00%
+		displayFolder: V4 presentation
+		lineageTag: cb8a93e0-26d7-4b92-8ae6-30ef4c7b1709
+
+	measure 'Unfavourable records' = [Other passengers]
+		formatString: #,0
+		displayFolder: V4 presentation
+		lineageTag: d56f1b14-18f5-4a31-94d1-f955793c3d7e
+
+	measure 'Rating shade' = VAR r = [Selected service rating] RETURN IF(ISBLANK(r), "#14283B", SWITCH(TRUE(), r < 1.06250000, "#1C3147", r < 1.12500000, "#1E3247", r < 1.18750000, "#1F3347", r < 1.25000000, "#213447", r < 1.31250000, "#233547", r < 1.37500000, "#243547", r < 1.43750000, "#263646", r < 1.50000000, "#283746", r < 1.56250000, "#293846", r < 1.62500000, "#2B3946", r < 1.68750000, "#2D3A46", r < 1.75000000, "#2E3B46", r < 1.81250000, "#303C46", r < 1.87500000, "#323D46", r < 1.93750000, "#333D46", r < 2.00000000, "#353E46", r < 2.06250000, "#373F45", r < 2.12500000, "#384045", r < 2.18750000, "#3A4145", r < 2.25000000, "#3C4245", r < 2.31250000, "#3D4345", r < 2.37500000, "#3F4445", r < 2.43750000, "#414545", r < 2.50000000, "#424545", r < 2.56250000, "#444645", r < 2.62500000, "#464745", r < 2.68750000, "#474845", r < 2.75000000, "#494944", r < 2.81250000, "#4B4A44", r < 2.87500000, "#4C4B44", r < 2.93750000, "#4E4C44", r < 3.00000000, "#504D44", r < 3.06250000, "#514D44", r < 3.12500000, "#534E44", r < 3.18750000, "#554F44", r < 3.25000000, "#565044", r < 3.31250000, "#585144", r < 3.37500000, "#5A5243", r < 3.43750000, "#5B5343", r < 3.50000000, "#5D5443", r < 3.56250000, "#5F5543", r < 3.62500000, "#605543", r < 3.68750000, "#625643", r < 3.75000000, "#645743", r < 3.81250000, "#655843", r < 3.87500000, "#675943", r < 3.93750000, "#695A43", r < 4.00000000, "#6A5B43", r < 4.06250000, "#6C5C42", r < 4.12500000, "#6E5D42", r < 4.18750000, "#6F5D42", r < 4.25000000, "#715E42", r < 4.31250000, "#735F42", r < 4.37500000, "#746042", r < 4.43750000, "#766142", r < 4.50000000, "#786242", r < 4.56250000, "#796342", r < 4.62500000, "#7B6442", r < 4.68750000, "#7D6541", r < 4.75000000, "#7E6541", r < 4.81250000, "#806641", r < 4.87500000, "#826741", r < 4.93750000, "#836841", "#856941"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 98478a7c-10e8-499e-ab39-49c9e137bf7d
+
+	measure 'Stage shade' = VAR r = [Journey score] RETURN IF(ISBLANK(r), "#14283B", SWITCH(TRUE(), r < 1.06250000, "#1C3147", r < 1.12500000, "#1E3247", r < 1.18750000, "#1F3347", r < 1.25000000, "#213447", r < 1.31250000, "#233547", r < 1.37500000, "#243547", r < 1.43750000, "#263646", r < 1.50000000, "#283746", r < 1.56250000, "#293846", r < 1.62500000, "#2B3946", r < 1.68750000, "#2D3A46", r < 1.75000000, "#2E3B46", r < 1.81250000, "#303C46", r < 1.87500000, "#323D46", r < 1.93750000, "#333D46", r < 2.00000000, "#353E46", r < 2.06250000, "#373F45", r < 2.12500000, "#384045", r < 2.18750000, "#3A4145", r < 2.25000000, "#3C4245", r < 2.31250000, "#3D4345", r < 2.37500000, "#3F4445", r < 2.43750000, "#414545", r < 2.50000000, "#424545", r < 2.56250000, "#444645", r < 2.62500000, "#464745", r < 2.68750000, "#474845", r < 2.75000000, "#494944", r < 2.81250000, "#4B4A44", r < 2.87500000, "#4C4B44", r < 2.93750000, "#4E4C44", r < 3.00000000, "#504D44", r < 3.06250000, "#514D44", r < 3.12500000, "#534E44", r < 3.18750000, "#554F44", r < 3.25000000, "#565044", r < 3.31250000, "#585144", r < 3.37500000, "#5A5243", r < 3.43750000, "#5B5343", r < 3.50000000, "#5D5443", r < 3.56250000, "#5F5543", r < 3.62500000, "#605543", r < 3.68750000, "#625643", r < 3.75000000, "#645743", r < 3.81250000, "#655843", r < 3.87500000, "#675943", r < 3.93750000, "#695A43", r < 4.00000000, "#6A5B43", r < 4.06250000, "#6C5C42", r < 4.12500000, "#6E5D42", r < 4.18750000, "#6F5D42", r < 4.25000000, "#715E42", r < 4.31250000, "#735F42", r < 4.37500000, "#746042", r < 4.43750000, "#766142", r < 4.50000000, "#786242", r < 4.56250000, "#796342", r < 4.62500000, "#7B6442", r < 4.68750000, "#7D6541", r < 4.75000000, "#7E6541", r < 4.81250000, "#806641", r < 4.87500000, "#826741", r < 4.93750000, "#836841", "#856941"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 91f26907-3d8e-4327-86e4-3921f196266e
+
+	measure 'Satisfaction shade' = VAR r = [Satisfaction rate] RETURN IF(ISBLANK(r), "#14283B", SWITCH(TRUE(), r < 0.01562500, "#1C3147", r < 0.03125000, "#1E3247", r < 0.04687500, "#1F3347", r < 0.06250000, "#213447", r < 0.07812500, "#233547", r < 0.09375000, "#243547", r < 0.10937500, "#263646", r < 0.12500000, "#283746", r < 0.14062500, "#293846", r < 0.15625000, "#2B3946", r < 0.17187500, "#2D3A46", r < 0.18750000, "#2E3B46", r < 0.20312500, "#303C46", r < 0.21875000, "#323D46", r < 0.23437500, "#333D46", r < 0.25000000, "#353E46", r < 0.26562500, "#373F45", r < 0.28125000, "#384045", r < 0.29687500, "#3A4145", r < 0.31250000, "#3C4245", r < 0.32812500, "#3D4345", r < 0.34375000, "#3F4445", r < 0.35937500, "#414545", r < 0.37500000, "#424545", r < 0.39062500, "#444645", r < 0.40625000, "#464745", r < 0.42187500, "#474845", r < 0.43750000, "#494944", r < 0.45312500, "#4B4A44", r < 0.46875000, "#4C4B44", r < 0.48437500, "#4E4C44", r < 0.50000000, "#504D44", r < 0.51562500, "#514D44", r < 0.53125000, "#534E44", r < 0.54687500, "#554F44", r < 0.56250000, "#565044", r < 0.57812500, "#585144", r < 0.59375000, "#5A5243", r < 0.60937500, "#5B5343", r < 0.62500000, "#5D5443", r < 0.64062500, "#5F5543", r < 0.65625000, "#605543", r < 0.67187500, "#625643", r < 0.68750000, "#645743", r < 0.70312500, "#655843", r < 0.71875000, "#675943", r < 0.73437500, "#695A43", r < 0.75000000, "#6A5B43", r < 0.76562500, "#6C5C42", r < 0.78125000, "#6E5D42", r < 0.79687500, "#6F5D42", r < 0.81250000, "#715E42", r < 0.82812500, "#735F42", r < 0.84375000, "#746042", r < 0.85937500, "#766142", r < 0.87500000, "#786242", r < 0.89062500, "#796342", r < 0.90625000, "#7B6442", r < 0.92187500, "#7D6541", r < 0.93750000, "#7E6541", r < 0.95312500, "#806641", r < 0.96875000, "#826741", r < 0.98437500, "#836841", "#856941"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 4d528efa-269d-47b1-a552-1c3736882c65
+
+	measure 'V4 Display Passengers' = VAR v = [Passengers] RETURN IF(ISBLANK(v), "—", FORMAT(v, "#,0", "en-US"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: bace0eb0-2eb6-4fa9-8d29-56357c500662
+
+	measure 'V4 Display Satisfaction rate' = VAR v = [Satisfaction rate] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00%", "en-US"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 68c9d336-e690-45fa-8f9d-3aca48616e64
+
+	measure 'V4 Display Average Arrival Delay min' = VAR v = [Average Arrival Delay] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0", "en-US") & " min")
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: fad7783e-d2ee-4db2-bb99-db079c203891
+
+	measure 'V4 Display Average Service Score per 5' = VAR v = [Average Service Score] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " / 5")
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 32cf95ca-4b93-4524-b0bf-3cc0720c463f
+
+	measure 'V4 Display Other rate' = VAR v = [Other rate] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00%", "en-US"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 434b1631-739c-4cc5-a9c7-4790dbc5befd
+
+	measure 'V4 Display Economy satisfaction' = VAR v = [Economy satisfaction] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0%", "en-US"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 881683dc-ff47-4870-8413-a006433dabb1
+
+	measure 'V4 Display Economy volume' = VAR v = [Economy volume] RETURN IF(ISBLANK(v), "—", FORMAT(v, "#,0", "en-US"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: a6b15b76-f783-4e92-97fa-fd8e12cfd55b
+
+	measure 'V4 Display Economy Plus satisfaction' = VAR v = [Economy Plus satisfaction] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0%", "en-US"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 5d16e41f-2bcc-4406-8da8-5358791a9823
+
+	measure 'V4 Display Economy Plus volume' = VAR v = [Economy Plus volume] RETURN IF(ISBLANK(v), "—", FORMAT(v, "#,0", "en-US"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 510b29c5-d1ba-44ff-9f52-a8f3b767f53d
+
+	measure 'V4 Display Business satisfaction' = VAR v = [Business satisfaction] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0%", "en-US"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 71ac7417-c5f6-4862-894f-977cd8f69c3a
+
+	measure 'V4 Display Business volume' = VAR v = [Business volume] RETURN IF(ISBLANK(v), "—", FORMAT(v, "#,0", "en-US"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: db238180-f4aa-4a4e-bb8f-1fa013cf1de6
+
+	measure 'V4 Display Booking average per 5' = VAR v = [Booking average] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " / 5")
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 20cbf05c-a955-41d4-b2bd-6beb8d7695d0
+
+	measure 'V4 Display Ground average per 5' = VAR v = [Ground average] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " / 5")
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: e31f87b7-f4d1-4d04-8078-088357216210
+
+	measure 'V4 Display Cabin average per 5' = VAR v = [Cabin average] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " / 5")
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 36a273ee-8804-48a5-9359-3843532a6a2b
+
+	measure 'V4 Display Arrival average per 5' = VAR v = [Arrival average] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " / 5")
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 2d9d88ff-2b76-48e3-a4bd-4b6059d6fe21
+
+	measure 'V4 Display Male share' = VAR v = [Male share] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0%", "en-US"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: b25181f8-9768-44ba-8df5-fc48bbbe178f
+
+	measure 'V4 Display Female share' = VAR v = [Female share] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0%", "en-US"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 10708e41-7297-41a4-9207-b5715e7f2e2d
+
+	measure 'V4 Display Returning share' = VAR v = [Returning share] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0%", "en-US"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: fe410b05-5eb5-417a-8b8e-593ecd5eb653
+
+	measure 'V4 Display First-time share' = VAR v = [First-time share] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0%", "en-US"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 6c3334fe-ca1c-4f00-b62a-ca77cd451729
+
+	measure 'V4 Display Business travel share' = VAR v = [Business travel share] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0%", "en-US"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 502534f8-90ad-4361-a15c-5735e1fa9123
+
+	measure 'V4 Display Personal travel share' = VAR v = [Personal travel share] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0%", "en-US"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 41dfae90-ba04-452d-bb64-8be69a7fc614
+
+	measure 'V4 Display Cabin satisfaction gap pp' = VAR v = [Cabin satisfaction gap] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0", "en-US") & " pp")
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: f5b3e0e2-d860-45f0-881f-0c5ccfe493d4
+
+	measure 'V4 Display V3 boarding gap pts' = VAR v = [V3 boarding gap] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " pts")
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 977fe286-52f8-4dc6-ae2f-16d23bff71fb
+
+	measure 'V4 Display Long-delay satisfaction' = VAR v = [Long-delay satisfaction] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0%", "en-US"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 4550037a-72ba-4cb2-9797-1eb463b298e1
+
+	measure 'V4 Display Satisfied passengers' = VAR v = [Satisfied passengers] RETURN IF(ISBLANK(v), "—", FORMAT(v, "#,0", "en-US"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 93293c6e-5579-443e-a4d2-38f16956240c
+
+	measure 'V4 Display Other passengers' = VAR v = [Other passengers] RETURN IF(ISBLANK(v), "—", FORMAT(v, "#,0", "en-US"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: df743d1f-8803-4e84-93aa-79c7c5177890
+
+	measure 'V4 Display First-time satisfaction gap pp' = VAR v = [First-time satisfaction gap] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0", "en-US") & " pp")
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: a0440987-0bf8-4ae8-bbef-85332c8cb5ac
+
+	measure 'V4 Display V3 cabin business travel gap pp' = VAR v = [V3 cabin business travel gap] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0", "en-US") & " pp")
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 0334842b-159b-4d88-b204-8b22c0f85663
+
+	measure 'V4 Display V3 cabin personal travel gap pp' = VAR v = [V3 cabin personal travel gap] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0", "en-US") & " pp")
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: a381d3b3-275b-46a6-a9c0-358aff4eb91e
+
+	measure 'V4 Display V3 returning business gap pp' = VAR v = [V3 returning business gap] RETURN IF(ISBLANK(v), "—", FORMAT(v, "+0.0;-0.0;0.0", "en-US") & " pp")
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 96689204-fd8a-460d-ae44-1db63de90679
+
+	measure 'V4 Display V3 returning personal gap pp' = VAR v = [V3 returning personal gap] RETURN IF(ISBLANK(v), "—", FORMAT(v, "+0.0;-0.0;0.0", "en-US") & " pp")
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 5e340570-f52a-438f-8c3d-85c5da979886
+
+	measure 'V4 Display Inclusive service score per 5' = VAR v = [Inclusive service score] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " / 5")
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: be34c660-9626-4cd1-83ba-2d56100eae2f
+
+	measure 'V4 Display V3 Satisfied boarding per 5' = VAR v = [V3 Satisfied boarding] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " / 5")
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 29f85cb5-d91e-4534-a7ce-0879a96ccad7
+
+	measure 'V4 Display V3 Other boarding per 5' = VAR v = [V3 Other boarding] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " / 5")
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: df189630-c803-4559-bda7-f1fea314905a
+
+	measure 'V4 Display V3 zero rating sensitivity pts' = VAR v = [V3 zero rating sensitivity] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " pts")
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: db78cd7f-de90-48d1-b06a-387c1f398302
+
+	measure 'V4 Display V3 arrival booking gap pts' = VAR v = [V3 arrival booking gap] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " pts")
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 1c3bcd10-ac96-4825-96bf-b6ce60d8a9e7
+
+	measure 'V4 Display V3 in-flight travel gap pts' = VAR v = [V3 in-flight travel gap] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " pts")
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 8c526be8-302b-47e8-b4fd-de2e21ae9f40
+
+	measure 'V4 Display Arrival delayed rate' = VAR v = [Arrival delayed rate] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0%", "en-US"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 3521d08f-034e-4047-954b-d89cd50e6d75
+
+	measure 'V4 Display V3 severe arrival share' = VAR v = [V3 severe arrival share] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0%", "en-US"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 66d8d29f-a5a9-426e-9c24-b3d9d40291bd
+
+	measure 'V4 Display Arrival delay P90 min' = VAR v = [Arrival delay P90] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0", "en-US") & " min")
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: d131da79-90fe-4732-8698-3e23ffdc563a
+
+	measure 'V4 Display Median arrival delay min' = VAR v = [Median arrival delay] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0", "en-US") & " min")
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: d296916b-f270-40c3-a5e6-fb544a223ecf
+
+	measure 'V4 Display V3 severe arrival count' = VAR v = [V3 severe arrival count] RETURN IF(ISBLANK(v), "—", FORMAT(v, "#,0", "en-US"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 3f57d8c1-af02-470e-9ba3-157da1ba1bd7
+
+	measure 'V4 Display Departure delay P90 min' = VAR v = [Departure delay P90] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0", "en-US") & " min")
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 4a12a993-9b0a-48ad-8b7d-89e0af87a2ee
+
+	measure 'V4 Display Missing arrival records' = VAR v = [Missing arrival records] RETURN IF(ISBLANK(v), "—", FORMAT(v, "#,0", "en-US"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: aabea4da-11bd-4029-9f2d-6ca7e4301e3d
+
+	measure 'V4 Display Delay satisfaction gap pp' = VAR v = [Delay satisfaction gap] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0", "en-US") & " pp")
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: c3fe87d5-0155-4d42-9d07-147f5798497a
+
+	measure 'V4 Display V3 long delay count' = VAR v = [V3 long delay count] RETURN IF(ISBLANK(v), "—", FORMAT(v, "#,0", "en-US"))
+		formatString: General
+		displayFolder: V4 presentation
+		lineageTag: 8ebfdf1a-857b-4206-980e-f9cd4f99e3a7
+
+	measure 'V3 Satisfied boarding' = CALCULATE([Online Boarding rating], KEEPFILTERS(Passengers[Satisfaction] = "Satisfied"))
+		formatString: 0.00
+		displayFolder: V3 Intelligence
+		lineageTag: 9d42d659-7305-4f3f-a24d-717f7888962c
+
+	measure 'V3 Other boarding' = CALCULATE([Online Boarding rating], KEEPFILTERS(Passengers[Satisfaction] = "Neutral or Dissatisfied"))
+		formatString: 0.00
+		displayFolder: V3 Intelligence
+		lineageTag: ed6cd2a4-a90f-4f39-87fe-c6c9c6082ab7
+
+	measure 'V3 boarding gap' = VAR a = [V3 Satisfied boarding] VAR b = [V3 Other boarding] RETURN IF(OR(ISBLANK(a), ISBLANK(b)), BLANK(), 1 * (a-b))
+		formatString: 0.00
+		displayFolder: V3 Intelligence
+		lineageTag: 814f0546-6c60-41af-a854-ae26856e50ca
+
+	measure 'V3 Satisfied service' = CALCULATE([Selected service rating], KEEPFILTERS(Passengers[Satisfaction] = "Satisfied"))
+		formatString: 0.00
+		displayFolder: V3 Intelligence
+		lineageTag: 6ccf56c8-09cd-4a85-b016-41d4ea0c50d3
+
+	measure 'V3 Other service' = CALCULATE([Selected service rating], KEEPFILTERS(Passengers[Satisfaction] = "Neutral or Dissatisfied"))
+		formatString: 0.00
+		displayFolder: V3 Intelligence
+		lineageTag: 1c574ef6-612e-43af-8219-06e42d180fd3
+
+	measure 'V3 service gap' = VAR a = [V3 Satisfied service] VAR b = [V3 Other service] RETURN IF(OR(ISBLANK(a), ISBLANK(b)), BLANK(), 1 * (a-b))
+		formatString: 0.00
+		displayFolder: V3 Intelligence
+		lineageTag: 518eda23-1c81-4a51-867f-74b39e286847
+
+	measure 'V3 Business class Business travel' = CALCULATE([Satisfaction rate], KEEPFILTERS(Passengers[Class] = "Business"), KEEPFILTERS(Passengers[Type of Travel] = "Business"))
+		formatString: 0.0%
+		displayFolder: V3 Intelligence
+		lineageTag: 048bc7e8-e129-4fa5-9222-1503e1a92695
+
+	measure 'V3 Economy class Business travel' = CALCULATE([Satisfaction rate], KEEPFILTERS(Passengers[Class] = "Economy"), KEEPFILTERS(Passengers[Type of Travel] = "Business"))
+		formatString: 0.0%
+		displayFolder: V3 Intelligence
+		lineageTag: fca43e3a-deba-473b-99ae-d324d5c097da
+
+	measure 'V3 Business class Personal travel' = CALCULATE([Satisfaction rate], KEEPFILTERS(Passengers[Class] = "Business"), KEEPFILTERS(Passengers[Type of Travel] = "Personal"))
+		formatString: 0.0%
+		displayFolder: V3 Intelligence
+		lineageTag: 0321ea58-8342-4cf8-97e9-ab1fb6858204
+
+	measure 'V3 Economy class Personal travel' = CALCULATE([Satisfaction rate], KEEPFILTERS(Passengers[Class] = "Economy"), KEEPFILTERS(Passengers[Type of Travel] = "Personal"))
+		formatString: 0.0%
+		displayFolder: V3 Intelligence
+		lineageTag: 44c7cef0-a904-4520-b2cf-aa2d31a1e704
+
+	measure 'V3 cabin business travel gap' = VAR a = [V3 Business class Business travel] VAR b = [V3 Economy class Business travel] RETURN IF(OR(ISBLANK(a), ISBLANK(b)), BLANK(), 100 * (a-b))
+		formatString: 0.0" pp"
+		displayFolder: V3 Intelligence
+		lineageTag: c5cdf151-9d27-4824-8a24-021b236a1d4c
+
+	measure 'V3 cabin personal travel gap' = VAR a = [V3 Business class Personal travel] VAR b = [V3 Economy class Personal travel] RETURN IF(OR(ISBLANK(a), ISBLANK(b)), BLANK(), 100 * (a-b))
+		formatString: 0.0" pp"
+		displayFolder: V3 Intelligence
+		lineageTag: 6d1e7c0b-0374-4fbf-b64d-9fe185ce6a77
+
+	measure 'V3 Returning Business satisfaction' = CALCULATE([Satisfaction rate], KEEPFILTERS(Passengers[Customer Type] = "Returning"), KEEPFILTERS(Passengers[Type of Travel] = "Business"))
+		formatString: 0.0%
+		displayFolder: V3 Intelligence
+		lineageTag: 10e2a6a6-1d27-44c7-8085-089de179f4ee
+
+	measure 'V3 First-time Business satisfaction' = CALCULATE([Satisfaction rate], KEEPFILTERS(Passengers[Customer Type] = "First-time"), KEEPFILTERS(Passengers[Type of Travel] = "Business"))
+		formatString: 0.0%
+		displayFolder: V3 Intelligence
+		lineageTag: 12c38916-2ff7-431e-8c46-356ebc64e78c
+
+	measure 'V3 Returning Personal satisfaction' = CALCULATE([Satisfaction rate], KEEPFILTERS(Passengers[Customer Type] = "Returning"), KEEPFILTERS(Passengers[Type of Travel] = "Personal"))
+		formatString: 0.0%
+		displayFolder: V3 Intelligence
+		lineageTag: 77b5c5c1-49f6-42df-b9c8-48ab06f6d04c
+
+	measure 'V3 First-time Personal satisfaction' = CALCULATE([Satisfaction rate], KEEPFILTERS(Passengers[Customer Type] = "First-time"), KEEPFILTERS(Passengers[Type of Travel] = "Personal"))
+		formatString: 0.0%
+		displayFolder: V3 Intelligence
+		lineageTag: 5531bb7f-866c-46df-b8d9-7fba74ea6336
+
+	measure 'V3 returning business gap' = VAR a = [V3 Returning Business satisfaction] VAR b = [V3 First-time Business satisfaction] RETURN IF(OR(ISBLANK(a), ISBLANK(b)), BLANK(), 100 * (a-b))
+		formatString: 0.0" pp"
+		displayFolder: V3 Intelligence
+		lineageTag: 6bb14a23-5ad3-427b-a065-d31b00e44ba7
+
+	measure 'V3 returning personal gap' = VAR a = [V3 Returning Personal satisfaction] VAR b = [V3 First-time Personal satisfaction] RETURN IF(OR(ISBLANK(a), ISBLANK(b)), BLANK(), 100 * (a-b))
+		formatString: 0.0" pp"
+		displayFolder: V3 Intelligence
+		lineageTag: 9554fdb9-3c7b-4b72-9958-5f1dc447ef42
+
+	measure 'V3 severe arrival share' = DIVIDE(CALCULATE([Passengers], KEEPFILTERS(Passengers[Arrival Delay] > 30)), [Known arrival records])
+		formatString: 0.0%
+		displayFolder: V3 Intelligence
+		lineageTag: fd633a74-376d-4819-b56b-62e8e0cedeff
+
+	measure 'V3 severe arrival count' = CALCULATE([Passengers], KEEPFILTERS(Passengers[Arrival Delay] > 30))
+		formatString: #,0
+		displayFolder: V3 Intelligence
+		lineageTag: b63cbdc8-9188-40ec-9a94-d48a4fcc14c6
+
+	measure 'V3 paired records' = COUNTROWS(FILTER(Passengers, NOT ISBLANK(Passengers[Arrival Delay]) && NOT ISBLANK(Passengers[Departure Delay])))
+		formatString: #,0
+		displayFolder: V3 Intelligence
+		lineageTag: cb8cbc42-f0bf-4849-9979-427a3274db23
+
+	measure 'V3 paired mean reduction' = AVERAGEX(FILTER(Passengers, NOT ISBLANK(Passengers[Arrival Delay]) && NOT ISBLANK(Passengers[Departure Delay])), Passengers[Departure Delay] - Passengers[Arrival Delay])
+		formatString: 0.0
+		displayFolder: V3 Intelligence
+		lineageTag: c06d97f8-ab71-49bc-914c-c12d72037bf9
+
+	measure 'V3 long delay count' = CALCULATE([Passengers], KEEPFILTERS(Passengers[Arrival Delay] > 60))
+		formatString: #,0
+		displayFolder: V3 Intelligence
+		lineageTag: 44478d7a-0ba8-4674-96b6-b19348515cf3
+
+	measure 'V3 Arrival band count' = CALCULATE([Passengers], KEEPFILTERS(TREATAS(VALUES(DelayBands[Band]), Passengers[Arrival Band])))
+		formatString: #,0
+		displayFolder: V3 Intelligence
+		lineageTag: be7b94c8-1cd5-42bc-b65b-f8c16418cd89
+
+	measure 'V3 Departure band count' = CALCULATE([Passengers], KEEPFILTERS(TREATAS(VALUES(DelayBands[Band]), Passengers[Departure Band])))
+		formatString: #,0
+		displayFolder: V3 Intelligence
+		lineageTag: af2e1980-ecac-4a63-9027-9b3091d550aa
+
+	measure 'V3 paired category count' = CALCULATE([Passengers], KEEPFILTERS(Passengers[Delay comparison] <> "Unknown"))
+		formatString: #,0
+		displayFolder: V3 Intelligence
+		lineageTag: 5c28f755-347f-4faf-9b3f-645966b7d044
+
+	measure 'V3 Business cabin rating' = CALCULATE([Cabin average], KEEPFILTERS(Passengers[Type of Travel] = "Business"))
+		formatString: 0.00
+		displayFolder: V3 Intelligence
+		lineageTag: 70119a27-07ee-4246-b55d-a186ee0ce3ab
+
+	measure 'V3 Personal cabin rating' = CALCULATE([Cabin average], KEEPFILTERS(Passengers[Type of Travel] = "Personal"))
+		formatString: 0.00
+		displayFolder: V3 Intelligence
+		lineageTag: e7a77d59-700c-4da5-b000-0582091f39f3
+
+	measure 'V3 in-flight travel gap' = VAR a = [V3 Business cabin rating] VAR b = [V3 Personal cabin rating] RETURN IF(OR(ISBLANK(a), ISBLANK(b)), BLANK(), 1 * (a-b))
+		formatString: 0.00
+		displayFolder: V3 Intelligence
+		lineageTag: d35a74ec-6d08-4204-ba1b-767129ba2a2a
+
+	measure 'V3 arrival booking gap' = VAR a = [Arrival average] VAR b = [Booking average] RETURN IF(OR(ISBLANK(a), ISBLANK(b)), BLANK(), 1 * (a-b))
+		formatString: 0.00
+		displayFolder: V3 Intelligence
+		lineageTag: baec8cb9-af3d-42df-9939-dedd8dcf98a7
+
+	measure 'V3 zero rating sensitivity' = VAR a = [Average Service Score] VAR b = [Inclusive service score] RETURN IF(OR(ISBLANK(a), ISBLANK(b)), BLANK(), 1 * (a-b))
+		formatString: 0.00
+		displayFolder: V3 Intelligence
+		lineageTag: 65ca69d1-7eb6-4ab1-bfe9-f03993681dfe
+
+	measure 'V3 rating colour' = VAR r = [Selected service rating] RETURN IF(ISBLANK(r), "#14283B", SWITCH(TRUE(), r < 1.5, "#1C334C", r < 2, "#24415E", r < 2.5, "#2C4B68", r < 3, "#36546D", r < 3.5, "#514D48", r < 4, "#665538", r < 4.5, "#765C34", "#8A683B"))
+		formatString: General
+		displayFolder: V3 Intelligence
+		lineageTag: 4430529d-5c91-4713-8c67-c6296bea44a6
+
+	measure 'V3 stage colour' = VAR r = [Journey score] RETURN IF(ISBLANK(r), "#14283B", SWITCH(TRUE(), r < 1.5, "#1C334C", r < 2, "#24415E", r < 2.5, "#2C4B68", r < 3, "#36546D", r < 3.5, "#514D48", r < 4, "#665538", r < 4.5, "#765C34", "#8A683B"))
+		formatString: General
+		displayFolder: V3 Intelligence
+		lineageTag: 1e252f83-5387-4b30-8c1f-21ab79e730d9
+
+	measure 'V3 satisfaction colour' = VAR r = [Satisfaction rate] RETURN IF(ISBLANK(r), "#14283B", SWITCH(TRUE(), r < 0.125, "#1C334C", r < 0.25, "#24415E", r < 0.375, "#2C4B68", r < 0.5, "#36546D", r < 0.625, "#514D48", r < 0.75, "#665538", r < 0.875, "#765C34", "#8A683B"))
+		formatString: General
+		displayFolder: V3 Intelligence
+		lineageTag: 1e3794a8-8ee7-436c-8608-8740a9e6f07a
+
+	measure 'V3 Mix A' = SWITCH(SELECTEDVALUE(MixGroups[Group Label]), "Male / Female", [Male share], "Returning / First-time", [Returning share], "Business / Personal", [Business travel share], BLANK())
+		formatString: 0.0%
+		displayFolder: V3 Intelligence
+		lineageTag: e8c9dc57-8558-4174-b0e3-474e0d88d21d
+
+	measure 'V3 Mix B' = SWITCH(SELECTEDVALUE(MixGroups[Group Label]), "Male / Female", [Female share], "Returning / First-time", [First-time share], "Business / Personal", [Personal travel share], BLANK())
+		formatString: 0.0%
+		displayFolder: V3 Intelligence
+		lineageTag: 96dc5bff-42c5-4f9c-914d-d4463529324b
+
+	measure 'V3 Display Passengers' = VAR v = [Passengers] RETURN IF(ISBLANK(v), "—", FORMAT(v, "#,0", "en-US"))
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 6722fcf3-af54-4a79-b8bf-7691704f0215
+
+	measure 'V3 Display Satisfaction rate' = VAR v = [Satisfaction rate] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00%", "en-US"))
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: f0b34930-c459-49cd-be0e-25dfffa81b2e
+
+	measure 'V3 Display Average Arrival Delay min' = VAR v = [Average Arrival Delay] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0", "en-US") & " min")
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 8553620f-c785-4f80-a5bb-3a4236eddbdc
+
+	measure 'V3 Display Average Service Score per 5' = VAR v = [Average Service Score] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " / 5")
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 0fc4ce82-277b-4e74-8bcd-4fc14d53541e
+
+	measure 'V3 Display Other rate' = VAR v = [Other rate] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0%", "en-US"))
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 6df54117-8b3e-45b2-bd1d-e393cd897b0e
+
+	measure 'V3 Economy evidence' = VAR r = [Economy satisfaction] VAR v = [Economy volume] RETURN IF(ISBLANK(r), "—", FORMAT(r, "0.0%", "en-US") & "  |  " & FORMAT(v, "#,0", "en-US"))
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 0714af55-766b-4dbd-8784-379ecd1f0431
+
+	measure 'V3 Economy Plus evidence' = VAR r = [Economy Plus satisfaction] VAR v = [Economy Plus volume] RETURN IF(ISBLANK(r), "—", FORMAT(r, "0.0%", "en-US") & "  |  " & FORMAT(v, "#,0", "en-US"))
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: a8a21347-ceab-4003-bdee-a4e2b7289400
+
+	measure 'V3 Business evidence' = VAR r = [Business satisfaction] VAR v = [Business volume] RETURN IF(ISBLANK(r), "—", FORMAT(r, "0.0%", "en-US") & "  |  " & FORMAT(v, "#,0", "en-US"))
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 18a7c2f8-5710-4465-8a67-dd58dcffde65
+
+	measure 'V3 Display Booking average per 5' = VAR v = [Booking average] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " / 5")
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 15c08dce-341c-40a9-be68-da18e5b882dd
+
+	measure 'V3 Display Ground average per 5' = VAR v = [Ground average] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " / 5")
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 41c92df6-b726-447a-9078-c35095ca1a2f
+
+	measure 'V3 Display Cabin average per 5' = VAR v = [Cabin average] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " / 5")
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 218e5f4e-405f-494b-a17f-4a89b8943266
+
+	measure 'V3 Display Arrival average per 5' = VAR v = [Arrival average] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " / 5")
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 721f7d21-52f8-45c7-a9a1-3ad5c9d2756e
+
+	measure 'V3 Display Cabin satisfaction gap pp' = VAR v = [Cabin satisfaction gap] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0", "en-US") & " pp")
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 60bce3f4-4008-46e7-af6e-f8cf5859413b
+
+	measure 'V3 Display V3 boarding gap pts' = VAR v = [V3 boarding gap] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " pts")
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: e2cc6a85-49b4-48f2-ba38-e67b7f427cfa
+
+	measure 'V3 Display Missing arrival records' = VAR v = [Missing arrival records] RETURN IF(ISBLANK(v), "—", FORMAT(v, "#,0", "en-US"))
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: bba8651a-4b6d-4a5d-a950-1af5f34ca606
+
+	measure 'V3 Display Satisfied passengers' = VAR v = [Satisfied passengers] RETURN IF(ISBLANK(v), "—", FORMAT(v, "#,0", "en-US"))
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 47d4b223-125d-4f9e-ad35-98a8074a1b25
+
+	measure 'V3 Display Other passengers' = VAR v = [Other passengers] RETURN IF(ISBLANK(v), "—", FORMAT(v, "#,0", "en-US"))
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 2ef2d14f-09dc-4478-bae3-e8596338fed7
+
+	measure 'V3 Display Returning share' = VAR v = [Returning share] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0%", "en-US"))
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: f462e32b-cd88-4bfc-a322-ba34eec9b150
+
+	measure 'V3 Display First-time satisfaction gap pp' = VAR v = [First-time satisfaction gap] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0", "en-US") & " pp")
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: af8d8d2c-5bbc-4403-851a-6f2f27caf73c
+
+	measure 'V3 Display V3 cabin business travel gap pp' = VAR v = [V3 cabin business travel gap] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0", "en-US") & " pp")
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 8aa80ddc-0ba9-42cd-b3cf-294220d2dc29
+
+	measure 'V3 Display V3 cabin personal travel gap pp' = VAR v = [V3 cabin personal travel gap] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0", "en-US") & " pp")
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: b4bd0f6b-0822-4698-b742-3b70990896b1
+
+	measure 'V3 Display V3 returning business gap pp' = VAR v = [V3 returning business gap] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0", "en-US") & " pp")
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: ef8735ca-4564-4c61-9d4f-04001055a812
+
+	measure 'V3 Display V3 returning personal gap pp' = VAR v = [V3 returning personal gap] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0", "en-US") & " pp")
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 085315b9-8450-4e50-b7db-1c40322d0ad0
+
+	measure 'V3 Display Inclusive service score per 5' = VAR v = [Inclusive service score] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " / 5")
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 6dd198a3-bff3-4466-b8ac-40da9307e486
+
+	measure 'V3 Display V3 Satisfied boarding per 5' = VAR v = [V3 Satisfied boarding] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " / 5")
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: fad778df-a31a-4aec-8f3f-1205d83be859
+
+	measure 'V3 Display V3 Other boarding per 5' = VAR v = [V3 Other boarding] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " / 5")
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 1ec98c50-de8f-4658-b598-d12d92af2723
+
+	measure 'V3 Display V3 zero rating sensitivity pts' = VAR v = [V3 zero rating sensitivity] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " pts")
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: e9a2fa89-f300-4d93-8ced-22092bd8b41c
+
+	measure 'V3 Display V3 arrival booking gap pts' = VAR v = [V3 arrival booking gap] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " pts")
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 5edfa2b6-5e58-44ea-bc23-72e3a96c79ea
+
+	measure 'V3 Display V3 in-flight travel gap pts' = VAR v = [V3 in-flight travel gap] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.00", "en-US") & " pts")
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 3cb0f033-1c30-454f-b590-d2b1f52e915e
+
+	measure 'V3 Display Arrival delayed rate' = VAR v = [Arrival delayed rate] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0%", "en-US"))
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 2378f1d3-27aa-4806-87f9-76b61a2101c9
+
+	measure 'V3 Display V3 severe arrival share' = VAR v = [V3 severe arrival share] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0%", "en-US"))
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 14e2525d-8eec-46c7-9aab-8dffb3105994
+
+	measure 'V3 Display Arrival delay P90 min' = VAR v = [Arrival delay P90] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0", "en-US") & " min")
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 3787adf8-8ee7-46d0-9035-5da2a5e7b296
+
+	measure 'V3 Display V3 severe arrival count' = VAR v = [V3 severe arrival count] RETURN IF(ISBLANK(v), "—", FORMAT(v, "#,0", "en-US"))
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 283bb95c-82cd-4f95-ab14-b41400b0309a
+
+	measure 'V3 Display Departure delay P90 min' = VAR v = [Departure delay P90] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0", "en-US") & " min")
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 471c64d1-5722-4d31-91a2-e7829cf068e2
+
+	measure 'V3 Display Delay satisfaction gap pp' = VAR v = [Delay satisfaction gap] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0", "en-US") & " pp")
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 7aab2772-4b13-4552-92b2-5ff428b33bd3
+
+	measure 'V3 Display Long-delay satisfaction' = VAR v = [Long-delay satisfaction] RETURN IF(ISBLANK(v), "—", FORMAT(v, "0.0%", "en-US"))
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: a7591633-5798-4448-95b0-0072b1b58040
+
+	measure 'V3 Display V3 long delay count' = VAR v = [V3 long delay count] RETURN IF(ISBLANK(v), "—", FORMAT(v, "#,0", "en-US"))
+		formatString: General
+		displayFolder: V3 Display
+		lineageTag: 53cddcbf-a138-48e2-b583-fca9cfe7a575
+
+	measure 'Male share' = DIVIDE(CALCULATE([Passengers], KEEPFILTERS(Passengers[Gender] = "Male")), [Passengers])
+		formatString: 0.0%
+		displayFolder: V2 Intelligence
+		lineageTag: 2d214953-9cc4-43d4-be6b-b1f0a3376f77
+
+	measure 'Female share' = DIVIDE(CALCULATE([Passengers], KEEPFILTERS(Passengers[Gender] = "Female")), [Passengers])
+		formatString: 0.0%
+		displayFolder: V2 Intelligence
+		lineageTag: 3c5c214e-8ef0-478f-bd40-3705c2fd48d4
+
+	measure 'First-time share' = DIVIDE(CALCULATE([Passengers], KEEPFILTERS(Passengers[Customer Type] = "First-time")), [Passengers])
+		formatString: 0.0%
+		displayFolder: V2 Intelligence
+		lineageTag: 6daffb89-eb67-4c40-af62-cfc1fcdcfb8a
+
+	measure 'Business travel share' = DIVIDE(CALCULATE([Passengers], KEEPFILTERS(Passengers[Type of Travel] = "Business")), [Passengers])
+		formatString: 0.0%
+		displayFolder: V2 Intelligence
+		lineageTag: 9ad58f87-d9b8-43b2-b341-8f1cf0567fd6
+
+	measure 'Personal travel share' = DIVIDE(CALCULATE([Passengers], KEEPFILTERS(Passengers[Type of Travel] = "Personal")), [Passengers])
+		formatString: 0.0%
+		displayFolder: V2 Intelligence
+		lineageTag: ff7b5ea1-fc49-4f5a-8cb9-6fa323850b01
+
+	measure 'Economy volume' = CALCULATE([Passengers], KEEPFILTERS(Passengers[Class] = "Economy"))
+		formatString: #,0
+		displayFolder: V2 Intelligence
+		lineageTag: 98a9d528-533a-4dac-868b-7d91c5a22f80
+
+	measure 'Economy Plus volume' = CALCULATE([Passengers], KEEPFILTERS(Passengers[Class] = "Economy Plus"))
+		formatString: #,0
+		displayFolder: V2 Intelligence
+		lineageTag: b1267867-da90-495f-bad1-ea0fd6d4be77
+
+	measure 'Business volume' = CALCULATE([Passengers], KEEPFILTERS(Passengers[Class] = "Business"))
+		formatString: #,0
+		displayFolder: V2 Intelligence
+		lineageTag: 6a817e75-6db4-4e31-a57e-70c4e49805bc
+
+	measure 'Cabin satisfaction gap' = IF(OR(ISBLANK([Business satisfaction]), ISBLANK([Economy satisfaction])), BLANK(), 100 * ([Business satisfaction] - [Economy satisfaction]))
+		formatString: 0.0" pp"
+		displayFolder: V2 Intelligence
+		lineageTag: 181e0aa5-ea2d-41eb-9c63-0c187345c898
+
+	measure 'Boarding rating gap' = CALCULATE([Online Boarding rating], REMOVEFILTERS(Passengers[Satisfaction]), Passengers[Satisfaction] = "Satisfied") - CALCULATE([Online Boarding rating], REMOVEFILTERS(Passengers[Satisfaction]), Passengers[Satisfaction] = "Neutral or Dissatisfied")
+		formatString: 0.00
+		displayFolder: V2 Intelligence
+		lineageTag: 52e7095e-94d5-4fd3-a3e3-22073dcadafc
+
+	measure 'Missing arrival records' = [Passengers] - COUNT(Passengers[Arrival Delay])
+		formatString: #,0
+		displayFolder: Operations
+		lineageTag: f773dfec-d309-4e23-87e9-101efac7c915
+
+	measure 'Arrival delay P90' = PERCENTILEX.INC(FILTER(Passengers, NOT ISBLANK(Passengers[Arrival Delay])), Passengers[Arrival Delay], 0.9)
+		formatString: 0.0
+		displayFolder: Operations
+		lineageTag: 3a146580-4978-43de-a6c4-2487465ad28d
+
+	measure 'Departure delay P90' = PERCENTILE.INC(Passengers[Departure Delay], 0.9)
+		formatString: 0.0
+		displayFolder: Operations
+		lineageTag: 0585ad33-8d7f-427a-b8c3-30d87fad3ebd
+
+	measure 'Known arrival satisfaction' = CALCULATE([Satisfaction rate], KEEPFILTERS(Passengers[Arrival Band] <> "Unknown"))
+		formatString: 0.0%
+		displayFolder: V2 Intelligence
+		lineageTag: 4c1918c0-6c51-42a1-a3bf-9d55cad4823a
+
+	measure 'Zero-delay satisfaction' = CALCULATE([Satisfaction rate], KEEPFILTERS(Passengers[Arrival Delay] = 0), KEEPFILTERS(NOT ISBLANK(Passengers[Arrival Delay])))
+		formatString: 0.0%
+		displayFolder: V2 Intelligence
+		lineageTag: 3ffcb468-33eb-4628-9e3e-16c3833cf2d9
+
+	measure 'Long-delay satisfaction' = CALCULATE([Satisfaction rate], KEEPFILTERS(Passengers[Arrival Delay] > 60))
+		formatString: 0.0%
+		displayFolder: V2 Intelligence
+		lineageTag: 75b35460-8b10-401e-bff2-4313a5cb4ca0
+
+	measure 'Delay satisfaction gap' = IF(OR(ISBLANK([Zero-delay satisfaction]), ISBLANK([Long-delay satisfaction])), BLANK(), 100 * ([Zero-delay satisfaction] - [Long-delay satisfaction]))
+		formatString: 0.0" pp"
+		displayFolder: V2 Intelligence
+		lineageTag: 5ce35718-8deb-4855-80d4-c0f67f346820
+
+	measure 'First-time satisfaction' = CALCULATE([Satisfaction rate], KEEPFILTERS(Passengers[Customer Type] = "First-time"))
+		formatString: 0.0%
+		displayFolder: V2 Intelligence
+		lineageTag: 24beb385-3d50-414c-89a8-b512b23d0596
+
+	measure 'Returning satisfaction' = CALCULATE([Satisfaction rate], KEEPFILTERS(Passengers[Customer Type] = "Returning"))
+		formatString: 0.0%
+		displayFolder: V2 Intelligence
+		lineageTag: 276c2004-c858-4b60-9547-756e14bd1668
+
+	measure 'First-time satisfaction gap' = IF(OR(ISBLANK([Returning satisfaction]), ISBLANK([First-time satisfaction])), BLANK(), 100 * ([Returning satisfaction] - [First-time satisfaction]))
+		formatString: 0.0" pp"
+		displayFolder: V2 Intelligence
+		lineageTag: 4caa25c0-b13c-4f9d-bbb8-5352e676555d
+
+	measure 'Gauge lower bound' = 0
+		formatString: 0
+		displayFolder: V2 Intelligence
+		lineageTag: 12a624e1-a85f-43ab-bcda-bc5062b4e3f9
+
+	measure 'Gauge upper bound' = 1
+		formatString: 0
+		displayFolder: V2 Intelligence
+		lineageTag: 3f3e7217-c57c-44a6-a9d1-0af32006bdd2
+
+	measure 'Satisfied service rating' = CALCULATE([Selected service rating], REMOVEFILTERS(Passengers[Satisfaction]), Passengers[Satisfaction] = "Satisfied")
+		formatString: 0.00
+		displayFolder: V2 Intelligence
+		lineageTag: 91db7126-6351-4c20-a180-12cbffc06ba4
+
+	measure 'Other service rating' = CALCULATE([Selected service rating], REMOVEFILTERS(Passengers[Satisfaction]), Passengers[Satisfaction] = "Neutral or Dissatisfied")
+		formatString: 0.00
+		displayFolder: V2 Intelligence
+		lineageTag: aaaa22e3-56fb-45c5-aca8-9d7de3562360
+
+	measure 'Rating cell color' = VAR r = [Selected service rating] RETURN IF(ISBLANK(r), "#14283B", SWITCH(TRUE(), r < 2, "#243C58", r < 3, "#34536D", r < 4, "#695538", "#8A6738"))
+		formatString: General
+		displayFolder: V2 Intelligence
+		lineageTag: d792507f-58fd-4d7e-82d1-7faf08b6a575
+
+	measure 'Known arrival records' = COUNT(Passengers[Arrival Delay])
+		formatString: #,0
+		displayFolder: Operations
+		lineageTag: 562159ba-d1be-47ba-837c-ca58e500372f
+
+	measure 'Economy satisfaction' = CALCULATE([Satisfaction rate], KEEPFILTERS(Passengers[Class] = "Economy"))
+		formatString: 0.0%
+		displayFolder: Experience
+		lineageTag: edb77f88-e6a9-4e89-aba7-50a7f6a32fec
+
+	measure 'Economy Plus satisfaction' = CALCULATE([Satisfaction rate], KEEPFILTERS(Passengers[Class] = "Economy Plus"))
+		formatString: 0.0%
+		displayFolder: Experience
+		lineageTag: 8c0b8cc9-ae37-40d0-a2ce-f092415aa2d7
+
+	measure 'Business satisfaction' = CALCULATE([Satisfaction rate], KEEPFILTERS(Passengers[Class] = "Business"))
+		formatString: 0.0%
+		displayFolder: Experience
+		lineageTag: 5bd12f9f-bc9c-45e6-9244-038b23c1d9f6
+
+	measure Passengers = COUNTROWS(Passengers)
+		formatString: #,0
+		displayFolder: Population
+		lineageTag: 2ecc3442-28fa-4715-9feb-00ae1299befa
+
+	measure 'Satisfied passengers' = SUM(Passengers[Satisfied Flag])
+		formatString: #,0
+		displayFolder: Population
+		lineageTag: 3f9cadc6-1c70-410f-ae60-769d1dba5cb3
+
+	measure 'Other passengers' = [Passengers] - [Satisfied passengers]
+		formatString: #,0
+		displayFolder: Population
+		lineageTag: bdc7e4f6-aeb9-4c93-a9be-f5ab244b35f9
+
+	measure 'Satisfaction rate' = DIVIDE([Satisfied passengers], [Passengers])
+		formatString: 0.0%
+		displayFolder: Experience
+		lineageTag: 4bd87ab9-534b-4e2b-9edb-2d30a1efcb7d
+
+	measure 'Other rate' = DIVIDE([Other passengers], [Passengers])
+		formatString: 0.0%
+		displayFolder: Experience
+		lineageTag: b02dead6-9412-4c42-bd32-c7264fc5843c
+
+	measure 'Average Arrival Delay' = AVERAGE(Passengers[Arrival Delay])
+		formatString: 0.0
+		displayFolder: Operations
+		lineageTag: 188d86ed-0877-41de-87d0-c8506cd2e240
+
+	measure 'Average Departure Delay' = AVERAGE(Passengers[Departure Delay])
+		formatString: 0.0
+		displayFolder: Operations
+		lineageTag: 2b73b799-7937-47f2-be91-b5e6249801f3
+
+	measure 'Median arrival delay' = MEDIAN(Passengers[Arrival Delay])
+		formatString: 0.0
+		displayFolder: Operations
+		lineageTag: e86422e8-209a-4c5a-84b0-bf91f0b9c895
+
+	measure 'Arrival delay coverage' = DIVIDE(COUNT(Passengers[Arrival Delay]), [Passengers])
+		formatString: 0.0%
+		displayFolder: Operations
+		lineageTag: 6aeeb694-fb7b-47f6-a94c-49cd0bf5f4cb
+
+	measure 'Arrival delayed rate' = DIVIDE(CALCULATE([Passengers], KEEPFILTERS(Passengers[Arrival Delay] > 0)), COUNT(Passengers[Arrival Delay]))
+		formatString: 0.0%
+		displayFolder: Operations
+		lineageTag: 363ab6c1-9a53-41d9-8f1d-1452d4438299
+
+	measure 'Returning share' = DIVIDE(CALCULATE([Passengers], KEEPFILTERS(Passengers[Customer Type] = "Returning")), [Passengers])
+		formatString: 0.0%
+		displayFolder: Population
+		lineageTag: 0361d042-71ce-42dd-ba50-962c6eb77c94
+
+	measure 'Average Service Score' = AVERAGE(Passengers[Service Score])
+		formatString: 0.00
+		displayFolder: Experience
+		lineageTag: 9c00225d-7044-41c8-99a0-93df366cb5dd
+
+	measure 'Inclusive service score' = AVERAGE(Passengers[Service Score Inclusive])
+		formatString: 0.00
+		displayFolder: Experience
+		lineageTag: 10866317-2116-4ba4-90ff-f13ee1783a85
+
+	measure 'Satisfaction baseline' = CALCULATE([Satisfaction rate], REMOVEFILTERS(Passengers))
+		formatString: 0.0%
+		displayFolder: Experience
+		lineageTag: 2c29f0b0-72d5-4507-b0d2-4048114fc4c3
+
+	measure 'Satisfaction gap pp' = 100 * ([Satisfaction rate] - [Satisfaction baseline])
+		formatString: 0.0
+		displayFolder: Experience
+		lineageTag: 502e8386-d533-4452-9d72-f14bcf0a5ffd
+
+	measure 'Departure and Arrival Time Convenience rating' = CALCULATE(AVERAGE(Passengers[Departure and Arrival Time Convenience]), KEEPFILTERS(Passengers[Departure and Arrival Time Convenience] > 0))
+		formatString: 0.00
+		displayFolder: Service ratings
+		lineageTag: c3b72826-ff7a-4805-b1ea-7df9701a94b7
+
+	measure 'Ease of Online Booking rating' = CALCULATE(AVERAGE(Passengers[Ease of Online Booking]), KEEPFILTERS(Passengers[Ease of Online Booking] > 0))
+		formatString: 0.00
+		displayFolder: Service ratings
+		lineageTag: 999b8c89-db64-4ee7-8bf5-fdc2cde565c7
+
+	measure 'Check-in Service rating' = CALCULATE(AVERAGE(Passengers[Check-in Service]), KEEPFILTERS(Passengers[Check-in Service] > 0))
+		formatString: 0.00
+		displayFolder: Service ratings
+		lineageTag: 5b4cdf38-0c63-458c-9eb5-dc9037eb36e4
+
+	measure 'Online Boarding rating' = CALCULATE(AVERAGE(Passengers[Online Boarding]), KEEPFILTERS(Passengers[Online Boarding] > 0))
+		formatString: 0.00
+		displayFolder: Service ratings
+		lineageTag: b8c7c7a7-83de-423e-a1d9-e3c60996bec9
+
+	measure 'Gate Location rating' = CALCULATE(AVERAGE(Passengers[Gate Location]), KEEPFILTERS(Passengers[Gate Location] > 0))
+		formatString: 0.00
+		displayFolder: Service ratings
+		lineageTag: 2a11fabc-75c1-47bd-a25b-65278ad38c27
+
+	measure 'On-board Service rating' = CALCULATE(AVERAGE(Passengers[On-board Service]), KEEPFILTERS(Passengers[On-board Service] > 0))
+		formatString: 0.00
+		displayFolder: Service ratings
+		lineageTag: 4b22a6c8-5482-4aae-bf6f-8ececf49e7a2
+
+	measure 'Seat Comfort rating' = CALCULATE(AVERAGE(Passengers[Seat Comfort]), KEEPFILTERS(Passengers[Seat Comfort] > 0))
+		formatString: 0.00
+		displayFolder: Service ratings
+		lineageTag: 8e3dec86-0ef6-4905-8370-650fab74b3e3
+
+	measure 'Leg Room Service rating' = CALCULATE(AVERAGE(Passengers[Leg Room Service]), KEEPFILTERS(Passengers[Leg Room Service] > 0))
+		formatString: 0.00
+		displayFolder: Service ratings
+		lineageTag: 70aa2583-5928-4d1f-ab26-0943b8444600
+
+	measure 'Cleanliness rating' = CALCULATE(AVERAGE(Passengers[Cleanliness]), KEEPFILTERS(Passengers[Cleanliness] > 0))
+		formatString: 0.00
+		displayFolder: Service ratings
+		lineageTag: 9593b050-37dd-4c68-90e9-dc826ed66d76
+
+	measure 'Food and Drink rating' = CALCULATE(AVERAGE(Passengers[Food and Drink]), KEEPFILTERS(Passengers[Food and Drink] > 0))
+		formatString: 0.00
+		displayFolder: Service ratings
+		lineageTag: e852fd96-485b-4ab5-ad4f-0b3786330856
+
+	measure 'In-flight Service rating' = CALCULATE(AVERAGE(Passengers[In-flight Service]), KEEPFILTERS(Passengers[In-flight Service] > 0))
+		formatString: 0.00
+		displayFolder: Service ratings
+		lineageTag: 91b4ad98-a517-4638-98fd-5afb4cd07efe
+
+	measure 'In-flight Wifi Service rating' = CALCULATE(AVERAGE(Passengers[In-flight Wifi Service]), KEEPFILTERS(Passengers[In-flight Wifi Service] > 0))
+		formatString: 0.00
+		displayFolder: Service ratings
+		lineageTag: 0f9ad458-6315-4c50-9c03-ec8204abb03b
+
+	measure 'In-flight Entertainment rating' = CALCULATE(AVERAGE(Passengers[In-flight Entertainment]), KEEPFILTERS(Passengers[In-flight Entertainment] > 0))
+		formatString: 0.00
+		displayFolder: Service ratings
+		lineageTag: 94ed21c5-bdf9-4edb-8ecb-f0b244118c86
+
+	measure 'Baggage Handling rating' = CALCULATE(AVERAGE(Passengers[Baggage Handling]), KEEPFILTERS(Passengers[Baggage Handling] > 0))
+		formatString: 0.00
+		displayFolder: Service ratings
+		lineageTag: e092161f-e41a-4ba1-adeb-cb7bf57a91f2
+
+	measure 'Selected service rating' = SWITCH(SELECTEDVALUE(Services[Service]), "Departure and Arrival Time Convenience", [Departure and Arrival Time Convenience rating], "Ease of Online Booking", [Ease of Online Booking rating], "Check-in Service", [Check-in Service rating], "Online Boarding", [Online Boarding rating], "Gate Location", [Gate Location rating], "On-board Service", [On-board Service rating], "Seat Comfort", [Seat Comfort rating], "Leg Room Service", [Leg Room Service rating], "Cleanliness", [Cleanliness rating], "Food and Drink", [Food and Drink rating], "In-flight Service", [In-flight Service rating], "In-flight Wifi Service", [In-flight Wifi Service rating], "In-flight Entertainment", [In-flight Entertainment rating], "Baggage Handling", [Baggage Handling rating], BLANK())
+		formatString: 0.00
+		displayFolder: Service ratings
+		lineageTag: bed090fa-c4cc-4961-8485-6327fd2ee1a0
+
+	measure 'Selected service gap' = CALCULATE([Selected service rating], REMOVEFILTERS(Passengers[Satisfaction]), Passengers[Satisfaction] = "Satisfied") - CALCULATE([Selected service rating], REMOVEFILTERS(Passengers[Satisfaction]), Passengers[Satisfaction] = "Neutral or Dissatisfied")
+		formatString: 0.00
+		displayFolder: Service ratings
+		lineageTag: b8874fc4-7f2c-4839-b3bc-05328579de96
+
+	measure 'Journey score' = SWITCH(SELECTEDVALUE(Journey[Stage]), "Booking", AVERAGE(Passengers[Booking Score]), "Ground", AVERAGE(Passengers[Ground Score]), "Cabin", AVERAGE(Passengers[Cabin Score]), "Arrival", AVERAGE(Passengers[Arrival Score]), BLANK())
+		formatString: 0.00
+		displayFolder: Journey
+		lineageTag: 2455d99a-a704-49e0-b814-ba65da39748b
+
+	measure 'Booking average' = AVERAGE(Passengers[Booking Score])
+		formatString: 0.00
+		displayFolder: Journey
+		lineageTag: 3f4844ff-6c70-4381-a96c-5baebfe4ff42
+
+	measure 'Ground average' = AVERAGE(Passengers[Ground Score])
+		formatString: 0.00
+		displayFolder: Journey
+		lineageTag: 6611a4ec-ad87-45c9-9c53-0da84e657b3e
+
+	measure 'Cabin average' = AVERAGE(Passengers[Cabin Score])
+		formatString: 0.00
+		displayFolder: Journey
+		lineageTag: 17bd2c19-51cf-4adb-8b70-3038069adf1f
+
+	measure 'Arrival average' = AVERAGE(Passengers[Arrival Score])
+		formatString: 0.00
+		displayFolder: Journey
+		lineageTag: d2cee970-7ecb-4dd0-a3aa-78ac04b0d978
+
+	column ID
+		dataType: int64
+		lineageTag: 52b1e5bf-aeef-4e61-82fc-9795bb99f2ad
+		summarizeBy: none
+		sourceColumn: ID
+
+	column Gender
+		dataType: string
+		lineageTag: 3a956d68-84de-4860-a3be-3651e59cf115
+		summarizeBy: none
+		sourceColumn: Gender
+
+	column Age
+		dataType: int64
+		lineageTag: a7638183-0797-4eaf-a07b-687b9e30ef1c
+		summarizeBy: none
+		sourceColumn: Age
+
+	column 'Customer Type'
+		dataType: string
+		lineageTag: 90c10de9-9049-4c7f-a3d3-977a79f91fa1
+		summarizeBy: none
+		sourceColumn: Customer Type
+
+	column 'Type of Travel'
+		dataType: string
+		lineageTag: c2868c3a-268f-4d62-8348-276dd130c5c7
+		summarizeBy: none
+		sourceColumn: Type of Travel
+
+	column Class
+		dataType: string
+		lineageTag: 89911c6b-901f-46ba-8b3d-22cb099bd629
+		summarizeBy: none
+		sourceColumn: Class
+		sortByColumn: 'Class Sort'
+
+	column 'Flight Distance'
+		dataType: int64
+		lineageTag: d204f04c-2822-4200-a760-ee627190fddd
+		summarizeBy: none
+		sourceColumn: Flight Distance
+
+	column 'Departure Delay'
+		dataType: int64
+		lineageTag: 6498f211-4185-4a5b-8dd5-9e35a415d916
+		summarizeBy: none
+		sourceColumn: Departure Delay
+
+	column 'Arrival Delay'
+		dataType: double
+		lineageTag: 691c6c84-b347-47be-9bca-16d3bf5d45dc
+		summarizeBy: none
+		sourceColumn: Arrival Delay
+
+	column 'Departure and Arrival Time Convenience'
+		dataType: int64
+		lineageTag: b1a5bf3d-e087-4ac0-b473-d2f11ec31841
+		summarizeBy: none
+		sourceColumn: Departure and Arrival Time Convenience
+
+	column 'Ease of Online Booking'
+		dataType: int64
+		lineageTag: 9ce109a6-8aeb-42f5-8a85-41170b4a1b37
+		summarizeBy: none
+		sourceColumn: Ease of Online Booking
+
+	column 'Check-in Service'
+		dataType: int64
+		lineageTag: af5faaec-9fa3-4ec4-b8b4-093283170d2d
+		summarizeBy: none
+		sourceColumn: Check-in Service
+
+	column 'Online Boarding'
+		dataType: int64
+		lineageTag: c71f7cc9-8cc3-4b71-ba56-e094aef846ef
+		summarizeBy: none
+		sourceColumn: Online Boarding
+
+	column 'Gate Location'
+		dataType: int64
+		lineageTag: 99ffd4b0-1dfe-4bc1-b094-3ae471956e38
+		summarizeBy: none
+		sourceColumn: Gate Location
+
+	column 'On-board Service'
+		dataType: int64
+		lineageTag: 7f1e1c31-9a0b-4696-981a-6875ea9d7832
+		summarizeBy: none
+		sourceColumn: On-board Service
+
+	column 'Seat Comfort'
+		dataType: int64
+		lineageTag: 6a5dcb96-cd0d-4652-9a6e-aef2f3b548d8
+		summarizeBy: none
+		sourceColumn: Seat Comfort
+
+	column 'Leg Room Service'
+		dataType: int64
+		lineageTag: 636b171c-a719-4cd7-ab37-f3dd0a3c9676
+		summarizeBy: none
+		sourceColumn: Leg Room Service
+
+	column Cleanliness
+		dataType: int64
+		lineageTag: 9a9ebbea-15ef-411a-a811-33e326a34470
+		summarizeBy: none
+		sourceColumn: Cleanliness
+
+	column 'Food and Drink'
+		dataType: int64
+		lineageTag: 69a06a4b-06aa-4b1e-ab37-28771e7fbae1
+		summarizeBy: none
+		sourceColumn: Food and Drink
+
+	column 'In-flight Service'
+		dataType: int64
+		lineageTag: a122b14c-7195-406c-8318-0c116e864836
+		summarizeBy: none
+		sourceColumn: In-flight Service
+
+	column 'In-flight Wifi Service'
+		dataType: int64
+		lineageTag: 647931fe-763b-4c86-adbf-44d5d7533e2a
+		summarizeBy: none
+		sourceColumn: In-flight Wifi Service
+
+	column 'In-flight Entertainment'
+		dataType: int64
+		lineageTag: 14b24bc7-646a-4e01-b64a-fc277e6744ab
+		summarizeBy: none
+		sourceColumn: In-flight Entertainment
+
+	column 'Baggage Handling'
+		dataType: int64
+		lineageTag: 9ade1a3e-6251-4330-8a1c-7ce2beda024c
+		summarizeBy: none
+		sourceColumn: Baggage Handling
+
+	column Satisfaction
+		dataType: string
+		lineageTag: 31f60bd9-ffb6-44f2-b9c7-e86ff9d08505
+		summarizeBy: none
+		sourceColumn: Satisfaction
+
+	column 'Age Band'
+		dataType: string
+		lineageTag: b8b1f7d8-9a1b-4844-837d-10eb6e17a12e
+		summarizeBy: none
+		sourceColumn: Age Band
+		sortByColumn: 'Age Band Sort'
+
+	column 'Distance Band'
+		dataType: string
+		lineageTag: 2d6668c8-464d-4b7b-8e2e-529b52b366d9
+		summarizeBy: none
+		sourceColumn: Distance Band
+		sortByColumn: 'Distance Band Sort'
+
+	column 'Arrival Band'
+		dataType: string
+		lineageTag: 0eb73b99-279e-4499-9f91-2fc880ad2ec8
+		summarizeBy: none
+		sourceColumn: Arrival Band
+		sortByColumn: 'Arrival Band Sort'
+
+	column 'Departure Band'
+		dataType: string
+		lineageTag: 6c711ea8-1553-4164-8f54-c2db9e0463e7
+		summarizeBy: none
+		sourceColumn: Departure Band
+		sortByColumn: 'Departure Band Sort'
+
+	column 'Age Band Sort'
+		dataType: int64
+		isHidden
+		lineageTag: 165d9d47-490d-4ccb-a169-75f29cded8b5
+		summarizeBy: none
+		sourceColumn: Age Band Sort
+
+	column 'Distance Band Sort'
+		dataType: int64
+		isHidden
+		lineageTag: cd3d49ce-1e81-43f1-811d-e7c1357a4913
+		summarizeBy: none
+		sourceColumn: Distance Band Sort
+
+	column 'Arrival Band Sort'
+		dataType: int64
+		isHidden
+		lineageTag: 62472749-f308-4a87-b00b-b34fe2529857
+		summarizeBy: none
+		sourceColumn: Arrival Band Sort
+
+	column 'Departure Band Sort'
+		dataType: int64
+		isHidden
+		lineageTag: e9d5c082-de46-45ef-9dc7-7159b746d422
+		summarizeBy: none
+		sourceColumn: Departure Band Sort
+
+	column 'Satisfied Flag'
+		dataType: int64
+		isHidden
+		lineageTag: 0b678b47-7d8a-4571-9fcd-78f4639db835
+		summarizeBy: none
+		sourceColumn: Satisfied Flag
+
+	column 'Service Score'
+		dataType: double
+		lineageTag: e46a0f50-8586-487d-9677-4dd94bb0921a
+		summarizeBy: none
+		sourceColumn: Service Score
+
+	column 'Service Score Inclusive'
+		dataType: double
+		lineageTag: b4678cc5-f6f4-44a8-b8a7-c70acbab8a5d
+		summarizeBy: none
+		sourceColumn: Service Score Inclusive
+
+	column 'Booking Score'
+		dataType: double
+		lineageTag: 7a06a5a2-917a-45a0-af65-c6657e8cdbee
+		summarizeBy: none
+		sourceColumn: Booking Score
+
+	column 'Ground Score'
+		dataType: double
+		lineageTag: 2d88fe77-af5f-4996-9a7b-1f00f0cda6e9
+		summarizeBy: none
+		sourceColumn: Ground Score
+
+	column 'Cabin Score'
+		dataType: double
+		lineageTag: 7c6702ea-8439-44ef-81a8-69cb647f1001
+		summarizeBy: none
+		sourceColumn: Cabin Score
+
+	column 'Arrival Score'
+		dataType: double
+		lineageTag: b64a0a25-fb9b-4463-b116-099a743adb50
+		summarizeBy: none
+		sourceColumn: Arrival Score
+
+	column 'Class Sort'
+		dataType: int64
+		isHidden
+		lineageTag: 39e0ddb8-3522-4ee9-890b-2d022c77986a
+		summarizeBy: none
+		sourceColumn: Class Sort
+
+	column 'Delay comparison'
+		dataType: string
+		lineageTag: 8231164f-c389-47fc-80d2-2b6fa11b99a2
+		summarizeBy: none
+		sourceColumn: Delay comparison
+		sortByColumn: 'Delay comparison sort'
+
+	column 'Delay comparison sort'
+		dataType: int64
+		isHidden
+		lineageTag: 1d48cdb7-de8e-482c-a369-951a9fc88415
+		summarizeBy: none
+		sourceColumn: Delay comparison sort
+
+	column Segment
+		dataType: string
+		lineageTag: 9dea29f3-06ad-4ed3-af12-4d7f69bce9ac
+		summarizeBy: none
+		sourceColumn: Segment
+		sortByColumn: 'Segment sort'
+
+	column 'Segment sort'
+		dataType: int64
+		isHidden
+		lineageTag: 4b46eb0d-4af7-469c-80e4-5b4c6082f01d
+		summarizeBy: none
+		sourceColumn: Segment sort
+
+	partition Passengers = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\data\raw\airline_passenger_satisfaction.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"ID", Int64.Type}, {"Gender", type text}, {"Age", Int64.Type}, {"Customer Type", type text}, {"Type of Travel", type text}, {"Class", type text}, {"Flight Distance", Int64.Type}, {"Departure Delay", Int64.Type}, {"Arrival Delay", type number}, {"Departure and Arrival Time Convenience", Int64.Type}, {"Ease of Online Booking", Int64.Type}, {"Check-in Service", Int64.Type}, {"Online Boarding", Int64.Type}, {"Gate Location", Int64.Type}, {"On-board Service", Int64.Type}, {"Seat Comfort", Int64.Type}, {"Leg Room Service", Int64.Type}, {"Cleanliness", Int64.Type}, {"Food and Drink", Int64.Type}, {"In-flight Service", Int64.Type}, {"In-flight Wifi Service", Int64.Type}, {"In-flight Entertainment", Int64.Type}, {"Baggage Handling", Int64.Type}, {"Satisfaction", type text}}, "en-US"),
+					Step3 = Table.AddColumn(Typed, "Age Band", each if [Age] = null then "Unknown" else if [Age] <= 20 then "≤20" else if [Age] <= 30 then "21–30" else if [Age] <= 40 then "31–40" else if [Age] <= 50 then "41–50" else "51+", type text),
+					Step4 = Table.AddColumn(Step3, "Age Band Sort", each List.PositionOf({"≤20", "21–30", "31–40", "41–50", "51+"}, [Age Band]), Int64.Type),
+					Step5 = Table.AddColumn(Step4, "Distance Band", each if [Flight Distance] = null then "Unknown" else if [Flight Distance] <= 1000 then "≤1000" else if [Flight Distance] <= 3000 then "1001–3000" else "3001+", type text),
+					Step6 = Table.AddColumn(Step5, "Distance Band Sort", each List.PositionOf({"≤1000", "1001–3000", "3001+"}, [Distance Band]), Int64.Type),
+					Step7 = Table.AddColumn(Step6, "Arrival Band", each if [Arrival Delay] = null then "Unknown" else if [Arrival Delay] <= 0 then "0" else if [Arrival Delay] <= 15 then "1–15" else if [Arrival Delay] <= 30 then "16–30" else if [Arrival Delay] <= 60 then "31–60" else "61+", type text),
+					Step8 = Table.AddColumn(Step7, "Arrival Band Sort", each List.PositionOf({"0", "1–15", "16–30", "31–60", "61+", "Unknown"}, [Arrival Band]), Int64.Type),
+					Step9 = Table.AddColumn(Step8, "Departure Band", each if [Departure Delay] = null then "Unknown" else if [Departure Delay] <= 0 then "0" else if [Departure Delay] <= 15 then "1–15" else if [Departure Delay] <= 30 then "16–30" else if [Departure Delay] <= 60 then "31–60" else "61+", type text),
+					Step10 = Table.AddColumn(Step9, "Departure Band Sort", each List.PositionOf({"0", "1–15", "16–30", "31–60", "61+", "Unknown"}, [Departure Band]), Int64.Type),
+					Step11 = Table.AddColumn(Step10, "Satisfied Flag", each if [Satisfaction] = "Satisfied" then 1 else 0, Int64.Type),
+					Step12 = Table.AddColumn(Step11, "Service Score", each try List.Average(List.Select({[#"Departure and Arrival Time Convenience"], [#"Ease of Online Booking"], [#"Check-in Service"], [#"Online Boarding"], [#"Gate Location"], [#"On-board Service"], [#"Seat Comfort"], [#"Leg Room Service"], [#"Cleanliness"], [#"Food and Drink"], [#"In-flight Service"], [#"In-flight Wifi Service"], [#"In-flight Entertainment"], [#"Baggage Handling"]}, each _ > 0)) otherwise null, type number),
+					Step13 = Table.AddColumn(Step12, "Service Score Inclusive", each try List.Average({[#"Departure and Arrival Time Convenience"], [#"Ease of Online Booking"], [#"Check-in Service"], [#"Online Boarding"], [#"Gate Location"], [#"On-board Service"], [#"Seat Comfort"], [#"Leg Room Service"], [#"Cleanliness"], [#"Food and Drink"], [#"In-flight Service"], [#"In-flight Wifi Service"], [#"In-flight Entertainment"], [#"Baggage Handling"]}) otherwise null, type number),
+					Step14 = Table.AddColumn(Step13, "Booking Score", each try List.Average(List.Select({[#"Departure and Arrival Time Convenience"], [#"Ease of Online Booking"]}, each _ > 0)) otherwise null, type number),
+					Step15 = Table.AddColumn(Step14, "Ground Score", each try List.Average(List.Select({[#"Check-in Service"], [#"Gate Location"], [#"Online Boarding"]}, each _ > 0)) otherwise null, type number),
+					Step16 = Table.AddColumn(Step15, "Cabin Score", each try List.Average(List.Select({[#"On-board Service"], [#"Seat Comfort"], [#"Leg Room Service"], [#"Cleanliness"], [#"Food and Drink"], [#"In-flight Service"], [#"In-flight Wifi Service"], [#"In-flight Entertainment"]}, each _ > 0)) otherwise null, type number),
+					Step17 = Table.AddColumn(Step16, "Arrival Score", each try List.Average(List.Select({[#"Baggage Handling"]}, each _ > 0)) otherwise null, type number),
+					Step18 = Table.AddColumn(Step17, "Class Sort", each List.PositionOf({"Economy", "Economy Plus", "Business"}, [Class]), Int64.Type),
+					Step19 = Table.AddColumn(Step18, "Delay comparison", each if [Arrival Delay] = null or [Departure Delay] = null then "Unknown" else if [Departure Delay] > [Arrival Delay] then "Reduced" else if [Departure Delay] = [Arrival Delay] then "Unchanged" else "Increased", type text),
+					Step20 = Table.AddColumn(Step19, "Delay comparison sort", each List.PositionOf({"Reduced", "Unchanged", "Increased", "Unknown"}, [Delay comparison]), Int64.Type),
+					Step21 = Table.AddColumn(Step20, "Segment", each [Class] & " / " & [Customer Type], type text),
+					Step22 = Table.AddColumn(Step21, "Segment sort", each [Class Sort] * 2 + (if [Customer Type] = "First-time" then 0 else 1), Int64.Type)
+				in
+					Step22
+

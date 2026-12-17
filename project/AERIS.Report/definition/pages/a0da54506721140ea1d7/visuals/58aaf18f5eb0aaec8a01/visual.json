@@ -1,0 +1,317 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "58aaf18f5eb0aaec8a01",
+  "position": {
+    "x": 184.46701882703508,
+    "y": 297.08898821617225,
+    "z": 6000,
+    "height": 300,
+    "width": 1716,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V3 Satisfied boarding"
+                }
+              },
+              "queryRef": "Passengers.V3 Satisfied boarding",
+              "nativeQueryRef": "V3 Satisfied boarding"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V3 Other boarding"
+                }
+              },
+              "queryRef": "Passengers.V3 Other boarding",
+              "nativeQueryRef": "V3 Other boarding"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V3 boarding gap"
+                }
+              },
+              "queryRef": "Passengers.V3 boarding gap",
+              "nativeQueryRef": "V3 boarding gap"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V3 cabin business travel gap"
+                }
+              },
+              "queryRef": "Passengers.V3 cabin business travel gap",
+              "nativeQueryRef": "V3 cabin business travel gap"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V3 cabin personal travel gap"
+                }
+              },
+              "queryRef": "Passengers.V3 cabin personal travel gap",
+              "nativeQueryRef": "V3 cabin personal travel gap"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Zero-delay satisfaction"
+                }
+              },
+              "queryRef": "Passengers.Zero-delay satisfaction",
+              "nativeQueryRef": "Zero-delay satisfaction"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Long-delay satisfaction"
+                }
+              },
+              "queryRef": "Passengers.Long-delay satisfaction",
+              "nativeQueryRef": "Long-delay satisfaction"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V3 long delay count"
+                }
+              },
+              "queryRef": "Passengers.V3 long delay count",
+              "nativeQueryRef": "V3 long delay count"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Delay satisfaction gap"
+                }
+              },
+              "queryRef": "Passengers.Delay satisfaction gap",
+              "nativeQueryRef": "Delay satisfaction gap"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Passengers"
+                }
+              },
+              "queryRef": "Passengers.Passengers",
+              "nativeQueryRef": "Passengers"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\":\"https://vega.github.io/schema/vega/v5.json\",\"description\":\"AERIS V5E / investigations\",\"autosize\":{\"type\":\"fit\",\"contains\":\"padding\",\"resize\":true},\"padding\":0,\"data\":[{\"name\":\"dataset\"},{\"name\":\"populated\",\"source\":\"dataset\",\"transform\":[{\"type\":\"filter\",\"expr\":\"isValid(datum.Passengers) && datum.Passengers > 0\"}]}],\"marks\":[{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/1716\"},\"y\":{\"signal\":\"(25)*height/300\"},\"text\":{\"value\":\"Executive investigation agenda\"},\"fontSize\":{\"signal\":\"29*min(width/1716,height/300)\"},\"font\":{\"value\":\"Georgia\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/1716\"},\"y\":{\"signal\":\"(53)*height/300\"},\"text\":{\"signal\":\"length(data(\\\"populated\\\"))===0 ? \\\"No observations for this selection\\\" : \\\"Evidence-led questions · not a validated intervention-priority score\\\"\"},\"fontSize\":{\"signal\":\"17*min(width/1716,height/300)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/1716\"},\"y\":{\"signal\":\"(88)*height/300\"},\"text\":{\"value\":\"01 / Digital boarding\"},\"fontSize\":{\"signal\":\"23*min(width/1716,height/300)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#E0C38D\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/1716\"},\"y\":{\"signal\":\"(130)*height/300\"},\"text\":{\"signal\":\"isValid((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V3 boarding gap\\\"]) ? data(\\\"dataset\\\")[0][\\\"V3 boarding gap\\\"] : null)) ? format((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V3 boarding gap\\\"]) ? data(\\\"dataset\\\")[0][\\\"V3 boarding gap\\\"] : null),\\\"+.2f\\\")+\\\" pts\\\" : ''—''\"},\"fontSize\":{\"signal\":\"40*min(width/1716,height/300)\"},\"font\":{\"value\":\"Georgia\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/1716\"},\"y\":{\"signal\":\"(161)*height/300\"},\"text\":{\"value\":\"Outcome rating difference\"},\"fontSize\":{\"signal\":\"17*min(width/1716,height/300)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/1716\"},\"y\":{\"signal\":\"(198)*height/300\"},\"text\":{\"value\":\"Satisfied\"},\"fontSize\":{\"signal\":\"16*min(width/1716,height/300)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/1716\"},\"y\":{\"signal\":\"(226)*height/300\"},\"text\":{\"signal\":\"isValid((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V3 Satisfied boarding\\\"]) ? data(\\\"dataset\\\")[0][\\\"V3 Satisfied boarding\\\"] : null)) ? format((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V3 Satisfied boarding\\\"]) ? data(\\\"dataset\\\")[0][\\\"V3 Satisfied boarding\\\"] : null),\\\".2f\\\")+\\\" / 5\\\" : ''—''\"},\"fontSize\":{\"signal\":\"26*min(width/1716,height/300)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(286)*width/1716\"},\"y\":{\"signal\":\"(198)*height/300\"},\"text\":{\"value\":\"Other\"},\"fontSize\":{\"signal\":\"16*min(width/1716,height/300)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(286)*width/1716\"},\"y\":{\"signal\":\"(226)*height/300\"},\"text\":{\"signal\":\"isValid((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V3 Other boarding\\\"]) ? data(\\\"dataset\\\")[0][\\\"V3 Other boarding\\\"] : null)) ? format((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V3 Other boarding\\\"]) ? data(\\\"dataset\\\")[0][\\\"V3 Other boarding\\\"] : null),\\\".2f\\\")+\\\" / 5\\\" : ''—''\"},\"fontSize\":{\"signal\":\"26*min(width/1716,height/300)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/1716\"},\"y\":{\"signal\":\"(250)*height/300\"},\"x2\":{\"signal\":\"(542)*width/1716\"},\"y2\":{\"signal\":\"(250)*height/300\"},\"stroke\":{\"value\":\"#304B60\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/1716\"},\"y\":{\"signal\":\"(275)*height/300\"},\"text\":{\"value\":\"Investigate digital boarding usability.\"},\"fontSize\":{\"signal\":\"18*min(width/1716,height/300)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(566)*width/1716\"},\"y\":{\"signal\":\"(75)*height/300\"},\"x2\":{\"signal\":\"(566)*width/1716\"},\"y2\":{\"signal\":\"(284)*height/300\"},\"stroke\":{\"value\":\"#304B60\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(587)*width/1716\"},\"y\":{\"signal\":\"(88)*height/300\"},\"text\":{\"value\":\"02 / Cabin disparity\"},\"fontSize\":{\"signal\":\"23*min(width/1716,height/300)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#E0C38D\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(587)*width/1716\"},\"y\":{\"signal\":\"(130)*height/300\"},\"text\":{\"signal\":\"isValid((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V3 cabin business travel gap\\\"]) ? data(\\\"dataset\\\")[0][\\\"V3 cabin business travel gap\\\"] : null)) ? format((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V3 cabin business travel gap\\\"]) ? data(\\\"dataset\\\")[0][\\\"V3 cabin business travel gap\\\"] : null),\\\"+.1f\\\")+\\\" pp\\\" : ''—''\"},\"fontSize\":{\"signal\":\"40*min(width/1716,height/300)\"},\"font\":{\"value\":\"Georgia\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(587)*width/1716\"},\"y\":{\"signal\":\"(161)*height/300\"},\"text\":{\"value\":\"Business travel cabin gap\"},\"fontSize\":{\"signal\":\"17*min(width/1716,height/300)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(587)*width/1716\"},\"y\":{\"signal\":\"(198)*height/300\"},\"text\":{\"value\":\"Business travel\"},\"fontSize\":{\"signal\":\"16*min(width/1716,height/300)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(587)*width/1716\"},\"y\":{\"signal\":\"(226)*height/300\"},\"text\":{\"signal\":\"isValid((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V3 cabin business travel gap\\\"]) ? data(\\\"dataset\\\")[0][\\\"V3 cabin business travel gap\\\"] : null)) ? format((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V3 cabin business travel gap\\\"]) ? data(\\\"dataset\\\")[0][\\\"V3 cabin business travel gap\\\"] : null),\\\"+.1f\\\")+\\\" pp\\\" : ''—''\"},\"fontSize\":{\"signal\":\"26*min(width/1716,height/300)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(851)*width/1716\"},\"y\":{\"signal\":\"(198)*height/300\"},\"text\":{\"value\":\"Personal travel\"},\"fontSize\":{\"signal\":\"16*min(width/1716,height/300)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(851)*width/1716\"},\"y\":{\"signal\":\"(226)*height/300\"},\"text\":{\"signal\":\"isValid((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V3 cabin personal travel gap\\\"]) ? data(\\\"dataset\\\")[0][\\\"V3 cabin personal travel gap\\\"] : null)) ? format((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V3 cabin personal travel gap\\\"]) ? data(\\\"dataset\\\")[0][\\\"V3 cabin personal travel gap\\\"] : null),\\\"+.1f\\\")+\\\" pp\\\" : ''—''\"},\"fontSize\":{\"signal\":\"26*min(width/1716,height/300)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(587)*width/1716\"},\"y\":{\"signal\":\"(250)*height/300\"},\"x2\":{\"signal\":\"(1107)*width/1716\"},\"y2\":{\"signal\":\"(250)*height/300\"},\"stroke\":{\"value\":\"#304B60\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(587)*width/1716\"},\"y\":{\"signal\":\"(275)*height/300\"},\"text\":{\"value\":\"Compare passengers within purpose.\"},\"fontSize\":{\"signal\":\"18*min(width/1716,height/300)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(1131)*width/1716\"},\"y\":{\"signal\":\"(75)*height/300\"},\"x2\":{\"signal\":\"(1131)*width/1716\"},\"y2\":{\"signal\":\"(284)*height/300\"},\"stroke\":{\"value\":\"#304B60\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(1152)*width/1716\"},\"y\":{\"signal\":\"(88)*height/300\"},\"text\":{\"value\":\"03 / Delay exposure\"},\"fontSize\":{\"signal\":\"23*min(width/1716,height/300)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#E0C38D\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(1152)*width/1716\"},\"y\":{\"signal\":\"(130)*height/300\"},\"text\":{\"signal\":\"isValid((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"Delay satisfaction gap\\\"]) ? data(\\\"dataset\\\")[0][\\\"Delay satisfaction gap\\\"] : null)) ? format((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"Delay satisfaction gap\\\"]) ? data(\\\"dataset\\\")[0][\\\"Delay satisfaction gap\\\"] : null),\\\"+.1f\\\")+\\\" pp\\\" : ''—''\"},\"fontSize\":{\"signal\":\"40*min(width/1716,height/300)\"},\"font\":{\"value\":\"Georgia\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(1152)*width/1716\"},\"y\":{\"signal\":\"(161)*height/300\"},\"text\":{\"value\":\"Zero versus 61+ min gap\"},\"fontSize\":{\"signal\":\"17*min(width/1716,height/300)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(1152)*width/1716\"},\"y\":{\"signal\":\"(198)*height/300\"},\"text\":{\"value\":\"Zero delay\"},\"fontSize\":{\"signal\":\"16*min(width/1716,height/300)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(1152)*width/1716\"},\"y\":{\"signal\":\"(226)*height/300\"},\"text\":{\"signal\":\"isValid((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"Zero-delay satisfaction\\\"]) ? data(\\\"dataset\\\")[0][\\\"Zero-delay satisfaction\\\"] : null)) ? format((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"Zero-delay satisfaction\\\"]) ? data(\\\"dataset\\\")[0][\\\"Zero-delay satisfaction\\\"] : null),\\\".1%\\\")+\\\"\\\" : ''—''\"},\"fontSize\":{\"signal\":\"26*min(width/1716,height/300)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(1416)*width/1716\"},\"y\":{\"signal\":\"(198)*height/300\"},\"text\":{\"value\":\"61+ min\"},\"fontSize\":{\"signal\":\"16*min(width/1716,height/300)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(1416)*width/1716\"},\"y\":{\"signal\":\"(226)*height/300\"},\"text\":{\"signal\":\"isValid((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"Long-delay satisfaction\\\"]) ? data(\\\"dataset\\\")[0][\\\"Long-delay satisfaction\\\"] : null)) ? format((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"Long-delay satisfaction\\\"]) ? data(\\\"dataset\\\")[0][\\\"Long-delay satisfaction\\\"] : null),\\\".1%\\\")+\\\"\\\" : ''—''\"},\"fontSize\":{\"signal\":\"26*min(width/1716,height/300)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(1152)*width/1716\"},\"y\":{\"signal\":\"(250)*height/300\"},\"x2\":{\"signal\":\"(1672)*width/1716\"},\"y2\":{\"signal\":\"(250)*height/300\"},\"stroke\":{\"value\":\"#304B60\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(1152)*width/1716\"},\"y\":{\"signal\":\"(275)*height/300\"},\"text\":{\"value\":\"Investigate communication and assistance.\"},\"fontSize\":{\"signal\":\"18*min(width/1716,height/300)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}}]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "renderMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'svg'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "selectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'simple'"
+                }
+              }
+            },
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'6.4.0'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stateManagement": [
+        {
+          "properties": {
+            "viewportHeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "290D"
+                }
+              }
+            },
+            "viewportWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "1706D"
+                }
+              }
+            },
+            "supportFieldConfiguration": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"V3 Satisfied boarding\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V3 Other boarding\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V3 boarding gap\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V3 cabin business travel gap\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V3 cabin personal travel gap\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Zero-delay satisfaction\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Long-delay satisfaction\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V3 long delay count\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Delay satisfaction gap\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Passengers\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false}}'"
+                }
+              }
+            },
+            "denebMetaVersion": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2'"
+                }
+              }
+            },
+            "consolidateFieldParameters": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "developer": [
+        {
+          "properties": {
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2.0.1.0'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,21 @@
+table Journey
+	lineageTag: 2d04b076-a49d-429a-a80b-7a8545dd9cfd
+
+	column Stage
+		dataType: string
+		lineageTag: 40877b76-5362-494f-aa64-4053c04e0c7a
+		summarizeBy: none
+		sourceColumn: Stage
+		sortByColumn: Ordinal
+
+	column Ordinal
+		dataType: int64
+		isHidden
+		lineageTag: 0fcccf6a-6d3d-4379-9737-d93dd164cde5
+		summarizeBy: none
+		sourceColumn: Ordinal
+
+	partition Journey = m
+		mode: import
+		source = #table(type table [Stage=text, Ordinal=Int64.Type], {{"Booking", 0}, {"Ground", 1}, {"Cabin", 2}, {"Arrival", 3}})
+

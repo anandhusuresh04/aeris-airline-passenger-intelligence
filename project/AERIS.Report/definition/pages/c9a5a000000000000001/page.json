@@ -1,0 +1,118 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/1.0.0/schema.json",
+  "name": "c9a5a000000000000001",
+  "displayName": "01 | Executive Overview",
+  "displayOption": "FitToPage",
+  "width": 1920,
+  "height": 1120,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#081421'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          },
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'executive_environment_navigation.png'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "executive_environment_navigation.png"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Fit'"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "6164e64ff1645f0cfb83",
+      "target": "bc270379df5dc852d9e4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "6164e64ff1645f0cfb83",
+      "target": "e031872fe0328fdbd525",
+      "type": "NoFilter"
+    },
+    {
+      "source": "6164e64ff1645f0cfb83",
+      "target": "eed82223f2a3b61087e5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "6164e64ff1645f0cfb83",
+      "target": "a64d48160d02cd9ba914",
+      "type": "NoFilter"
+    },
+    {
+      "source": "6164e64ff1645f0cfb83",
+      "target": "d6cca3a5ee67821eebd8",
+      "type": "NoFilter"
+    },
+    {
+      "source": "6164e64ff1645f0cfb83",
+      "target": "773301e3b9fad914f943",
+      "type": "NoFilter"
+    },
+    {
+      "source": "6164e64ff1645f0cfb83",
+      "target": "90450868b42bd270f244",
+      "type": "NoFilter"
+    },
+    {
+      "source": "6164e64ff1645f0cfb83",
+      "target": "a4cf4e1548ddfa0b3c9a",
+      "type": "NoFilter"
+    },
+    {
+      "source": "6164e64ff1645f0cfb83",
+      "target": "63b9e931d85c1c547afd",
+      "type": "NoFilter"
+    },
+    {
+      "source": "6164e64ff1645f0cfb83",
+      "target": "d69c637f6ff7346855fd",
+      "type": "NoFilter"
+    },
+    {
+      "source": "6164e64ff1645f0cfb83",
+      "target": "5f6ba297240136038ade",
+      "type": "DataFilter"
+    }
+  ]
+}

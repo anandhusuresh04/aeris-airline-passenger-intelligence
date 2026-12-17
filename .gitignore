@@ -1,0 +1,31 @@
+# Power BI Desktop local state and caches (never source controlled)
+**/.pbi/
+**/cache.abf
+**/localSettings.json
+**/.localSettings.json
+**/UserSettings.json
+*.tmp
+*.bak
+*.log
+# Original survey: origin repository does not provide an explicit redistribution license
+**/airline_passenger_satisfaction.csv
+**/data/raw/**
+# Local audit, recovery and ZIP artifacts are not public source
+Page03_Backup_*.json
+Page05_Backup_*/
+Page05_Fix2_Backup_*/
+**/*encoding-backup
+AERIS_Release_Audit/
+AERIS_Revised_Release_Audits/
+AERIS_Approved_Release_Baselines/
+*_Backup_*/
+*.pbix
+*.zip
+# Environment / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/
+node_modules/
+.env
+.env.*

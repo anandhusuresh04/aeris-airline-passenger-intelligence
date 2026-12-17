@@ -1,0 +1,28 @@
+table Services
+	lineageTag: 39c1e96f-6d8c-495e-a5f2-d61ac3961440
+
+	column Service
+		dataType: string
+		lineageTag: 26bdbf6b-a9f7-46bd-8566-05b0237b898e
+		summarizeBy: none
+		sourceColumn: Service
+		sortByColumn: Ordinal
+
+	column Ordinal
+		dataType: int64
+		isHidden
+		lineageTag: 21ed22c9-4a35-4b15-9b3b-88d5f4c20a96
+		summarizeBy: none
+		sourceColumn: Ordinal
+
+	column 'Service Label'
+		dataType: string
+		lineageTag: 0f277726-39b8-4942-8828-f7200b9d6733
+		summarizeBy: none
+		sourceColumn: Service Label
+		sortByColumn: Ordinal
+
+	partition Services = m
+		mode: import
+		source = Table.AddColumn(#table(type table [Service=text, Ordinal=Int64.Type], {{"Departure and Arrival Time Convenience", 0}, {"Ease of Online Booking", 1}, {"Check-in Service", 2}, {"Online Boarding", 3}, {"Gate Location", 4}, {"On-board Service", 5}, {"Seat Comfort", 6}, {"Leg Room Service", 7}, {"Cleanliness", 8}, {"Food and Drink", 9}, {"In-flight Service", 10}, {"In-flight Wifi Service", 11}, {"In-flight Entertainment", 12}, {"Baggage Handling", 13}}), "Service Label", each {"Schedule convenience", "Online booking", "Check-in", "Online boarding", "Gate location", "On-board service", "Seat comfort", "Legroom", "Cleanliness", "Food and drink", "In-flight service", "In-flight Wi-Fi", "Entertainment", "Baggage handling"}{[Ordinal]}, type text)
+

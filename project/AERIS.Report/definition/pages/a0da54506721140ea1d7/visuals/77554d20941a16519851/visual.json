@@ -1,0 +1,219 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "77554d20941a16519851",
+  "position": {
+    "x": 1300,
+    "y": 638,
+    "width": 600,
+    "height": 450,
+    "z": 8000,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V3 long delay count"
+                }
+              },
+              "queryRef": "Passengers.V3 long delay count",
+              "nativeQueryRef": "V3 long delay count"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Passengers"
+                }
+              },
+              "queryRef": "Passengers.Passengers",
+              "nativeQueryRef": "Passengers"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Missing arrival records"
+                }
+              },
+              "queryRef": "Passengers.Missing arrival records",
+              "nativeQueryRef": "Missing arrival records"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\":\"https://vega.github.io/schema/vega/v5.json\",\"description\":\"AERIS V5E / decision_boundaries\",\"autosize\":{\"type\":\"fit\",\"contains\":\"padding\",\"resize\":true},\"padding\":0,\"data\":[{\"name\":\"dataset\"},{\"name\":\"populated\",\"source\":\"dataset\",\"transform\":[{\"type\":\"filter\",\"expr\":\"isValid(datum.Passengers) && datum.Passengers > 0\"}]}],\"marks\":[{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(0)*width/600\"},\"y\":{\"signal\":\"(0)*height/450\"},\"width\":{\"signal\":\"(598)*width/600\"},\"height\":{\"signal\":\"(448)*height/450\"},\"fill\":{\"value\":\"#10263A\"},\"cornerRadius\":{\"value\":12},\"stroke\":{\"value\":\"#304B60\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/600\"},\"y\":{\"signal\":\"(25)*height/450\"},\"text\":{\"value\":\"Evidence & decision boundaries\"},\"fontSize\":{\"signal\":\"29*min(width/600,height/450)\"},\"font\":{\"value\":\"Georgia\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/600\"},\"y\":{\"signal\":\"(53)*height/450\"},\"text\":{\"signal\":\"length(data(\\\"populated\\\"))===0 ? \\\"No observations for this selection\\\" : \\\"How to use this report responsibly\\\"\"},\"fontSize\":{\"signal\":\"17*min(width/600,height/450)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/600\"},\"y\":{\"signal\":\"(88)*height/450\"},\"text\":{\"value\":\"SURVEY SCOPE\"},\"fontSize\":{\"signal\":\"17*min(width/600,height/450)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#E0C38D\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/600\"},\"y\":{\"signal\":\"(113)*height/450\"},\"text\":{\"value\":\"No verified airline, routes, dates or financial data.\"},\"fontSize\":{\"signal\":\"17*min(width/600,height/450)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/600\"},\"y\":{\"signal\":\"(135)*height/450\"},\"text\":{\"value\":\"Exposure is not revenue or flight volume.\"},\"fontSize\":{\"signal\":\"17*min(width/600,height/450)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/600\"},\"y\":{\"signal\":\"(164)*height/450\"},\"text\":{\"value\":\"MEASUREMENT\"},\"fontSize\":{\"signal\":\"17*min(width/600,height/450)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#E0C38D\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/600\"},\"y\":{\"signal\":\"(189)*height/450\"},\"text\":{\"value\":\"Ratings 1–5 primary; zero meaning unresolved.\"},\"fontSize\":{\"signal\":\"17*min(width/600,height/450)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/600\"},\"y\":{\"signal\":\"(211)*height/450\"},\"text\":{\"value\":\"Returning status does not measure retention.\"},\"fontSize\":{\"signal\":\"17*min(width/600,height/450)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/600\"},\"y\":{\"signal\":\"(240)*height/450\"},\"text\":{\"value\":\"INTERPRETATION\"},\"fontSize\":{\"signal\":\"17*min(width/600,height/450)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#E0C38D\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/600\"},\"y\":{\"signal\":\"(265)*height/450\"},\"text\":{\"value\":\"Associations are not causal intervention effects.\"},\"fontSize\":{\"signal\":\"17*min(width/600,height/450)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/600\"},\"y\":{\"signal\":\"(287)*height/450\"},\"text\":{\"value\":\"Compare segments; consider small sample sizes.\"},\"fontSize\":{\"signal\":\"17*min(width/600,height/450)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/600\"},\"y\":{\"signal\":\"(316)*height/450\"},\"text\":{\"value\":\"NEXT EVIDENCE\"},\"fontSize\":{\"signal\":\"17*min(width/600,height/450)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#E0C38D\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/600\"},\"y\":{\"signal\":\"(341)*height/450\"},\"text\":{\"value\":\"Collect flight-level and service-process context.\"},\"fontSize\":{\"signal\":\"17*min(width/600,height/450)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/600\"},\"y\":{\"signal\":\"(363)*height/450\"},\"text\":{\"value\":\"Validate interventions with controlled evidence.\"},\"fontSize\":{\"signal\":\"17*min(width/600,height/450)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/600\"},\"y\":{\"signal\":\"(388)*height/450\"},\"x2\":{\"signal\":\"(576)*width/600\"},\"y2\":{\"signal\":\"(388)*height/450\"},\"stroke\":{\"value\":\"#304B60\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/600\"},\"y\":{\"signal\":\"(414)*height/450\"},\"text\":{\"value\":\"61+ min arrival records\"},\"fontSize\":{\"signal\":\"17*min(width/600,height/450)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(576)*width/600\"},\"y\":{\"signal\":\"(414)*height/450\"},\"text\":{\"signal\":\"isValid((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V3 long delay count\\\"]) ? data(\\\"dataset\\\")[0][\\\"V3 long delay count\\\"] : null)) ? format((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"V3 long delay count\\\"]) ? data(\\\"dataset\\\")[0][\\\"V3 long delay count\\\"] : null),\\\",.0f\\\")+\\\"\\\" : ''—''\"},\"fontSize\":{\"signal\":\"25*min(width/600,height/450)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(22)*width/600\"},\"y\":{\"signal\":\"(439)*height/450\"},\"text\":{\"value\":\"Unknown arrival observations\"},\"fontSize\":{\"signal\":\"16*min(width/600,height/450)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B5C6D4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(576)*width/600\"},\"y\":{\"signal\":\"(439)*height/450\"},\"text\":{\"signal\":\"isValid((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"Missing arrival records\\\"]) ? data(\\\"dataset\\\")[0][\\\"Missing arrival records\\\"] : null)) ? format((length(data(\\\"dataset\\\"))>0 && isValid(data(\\\"dataset\\\")[0][\\\"Missing arrival records\\\"]) ? data(\\\"dataset\\\")[0][\\\"Missing arrival records\\\"] : null),\\\",.0f\\\")+\\\"\\\" : ''—''\"},\"fontSize\":{\"signal\":\"20*min(width/600,height/450)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"bold\"},\"fill\":{\"value\":\"#F5EFE3\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}}}]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "renderMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'svg'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "selectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'simple'"
+                }
+              }
+            },
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'6.4.0'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stateManagement": [
+        {
+          "properties": {
+            "viewportHeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "440D"
+                }
+              }
+            },
+            "viewportWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "590D"
+                }
+              }
+            },
+            "supportFieldConfiguration": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"V3 long delay count\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Passengers\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Missing arrival records\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false}}'"
+                }
+              }
+            },
+            "denebMetaVersion": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2'"
+                }
+              }
+            },
+            "consolidateFieldParameters": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "developer": [
+        {
+          "properties": {
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2.0.1.0'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

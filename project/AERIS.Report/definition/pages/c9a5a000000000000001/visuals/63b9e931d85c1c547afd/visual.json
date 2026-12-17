@@ -1,0 +1,401 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "63b9e931d85c1c547afd",
+  "position": {
+    "x": 1041.4285714285716,
+    "y": 691.42857142857144,
+    "z": 10000,
+    "height": 192,
+    "width": 858,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5C arrival 0 rate"
+                }
+              },
+              "queryRef": "Passengers.V5C arrival 0 rate",
+              "nativeQueryRef": "V5C arrival 0 rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5C arrival 0 count"
+                }
+              },
+              "queryRef": "Passengers.V5C arrival 0 count",
+              "nativeQueryRef": "V5C arrival 0 count"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5C arrival 0 display"
+                }
+              },
+              "queryRef": "Passengers.V5C arrival 0 display",
+              "nativeQueryRef": "V5C arrival 0 display"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5C arrival 1 rate"
+                }
+              },
+              "queryRef": "Passengers.V5C arrival 1 rate",
+              "nativeQueryRef": "V5C arrival 1 rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5C arrival 1 count"
+                }
+              },
+              "queryRef": "Passengers.V5C arrival 1 count",
+              "nativeQueryRef": "V5C arrival 1 count"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5C arrival 1 display"
+                }
+              },
+              "queryRef": "Passengers.V5C arrival 1 display",
+              "nativeQueryRef": "V5C arrival 1 display"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5C arrival 2 rate"
+                }
+              },
+              "queryRef": "Passengers.V5C arrival 2 rate",
+              "nativeQueryRef": "V5C arrival 2 rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5C arrival 2 count"
+                }
+              },
+              "queryRef": "Passengers.V5C arrival 2 count",
+              "nativeQueryRef": "V5C arrival 2 count"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5C arrival 2 display"
+                }
+              },
+              "queryRef": "Passengers.V5C arrival 2 display",
+              "nativeQueryRef": "V5C arrival 2 display"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5C arrival 3 rate"
+                }
+              },
+              "queryRef": "Passengers.V5C arrival 3 rate",
+              "nativeQueryRef": "V5C arrival 3 rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5C arrival 3 count"
+                }
+              },
+              "queryRef": "Passengers.V5C arrival 3 count",
+              "nativeQueryRef": "V5C arrival 3 count"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5C arrival 3 display"
+                }
+              },
+              "queryRef": "Passengers.V5C arrival 3 display",
+              "nativeQueryRef": "V5C arrival 3 display"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5C arrival 4 rate"
+                }
+              },
+              "queryRef": "Passengers.V5C arrival 4 rate",
+              "nativeQueryRef": "V5C arrival 4 rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5C arrival 4 count"
+                }
+              },
+              "queryRef": "Passengers.V5C arrival 4 count",
+              "nativeQueryRef": "V5C arrival 4 count"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5C arrival 4 display"
+                }
+              },
+              "queryRef": "Passengers.V5C arrival 4 display",
+              "nativeQueryRef": "V5C arrival 4 display"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Missing arrival records"
+                }
+              },
+              "queryRef": "Passengers.Missing arrival records",
+              "nativeQueryRef": "Missing arrival records"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\":\"https://vega.github.io/schema/vega/v5.json\",\"autosize\":{\"type\":\"fit\",\"contains\":\"padding\",\"resize\":true},\"padding\":0,\"data\":[{\"name\":\"dataset\"}],\"marks\":[{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.023310023\"},\"y\":{\"signal\":\"height*0.119791667\"},\"text\":{\"value\":\"Arrival delay & satisfaction\"},\"fontSize\":{\"signal\":\"27*min(width/858,height/192)\"},\"font\":{\"value\":\"Georgia\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F6EFE4\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.023310023\"},\"y\":{\"signal\":\"height*0.250000000\"},\"text\":{\"value\":\"Known arrival bands · common 0–100% scale\"},\"fontSize\":{\"signal\":\"16*min(width/858,height/192)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.110722611\"},\"y\":{\"signal\":\"height*0.416666667\"},\"text\":{\"value\":\"0 min\"},\"fontSize\":{\"signal\":\"18*min(width/858,height/192)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.110722611\"},\"y\":{\"signal\":\"height*0.578125000\"},\"text\":{\"signal\":\"length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"V5C arrival 0 rate\\\"]) ? format(data(''dataset'')[0][\\\"V5C arrival 0 rate\\\"],\\\".1%\\\")+\\\"\\\" : ''—''\"},\"fontSize\":{\"signal\":\"33*min(width/858,height/192)\"},\"font\":{\"value\":\"Georgia\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F6EFE4\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.025641026\"},\"y\":{\"signal\":\"height*0.718750000\"},\"width\":{\"signal\":\"width*0.170163170\"},\"height\":{\"signal\":\"height*0.052083333\"},\"fill\":{\"value\":\"#2C465A\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.025641026\"},\"y\":{\"signal\":\"height*0.718750000\"},\"width\":{\"signal\":\"(length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"V5C arrival 0 rate\\\"]) ? data(''dataset'')[0][\\\"V5C arrival 0 rate\\\"]*146 : 0)*width/858\"},\"height\":{\"signal\":\"height*0.052083333\"},\"fill\":{\"value\":\"#E0C38D\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.110722611\"},\"y\":{\"signal\":\"height*0.703125000\"},\"x2\":{\"signal\":\"width*0.110722611\"},\"y2\":{\"signal\":\"height*0.786458333\"},\"stroke\":{\"value\":\"#89A2B4\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.110722611\"},\"y\":{\"signal\":\"height*0.895833333\"},\"text\":{\"signal\":\"length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"V5C arrival 0 count\\\"]) ? data(''dataset'')[0][\\\"V5C arrival 0 display\\\"]+'' records'' : ''—''\"},\"fontSize\":{\"signal\":\"16*min(width/858,height/192)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.304195804\"},\"y\":{\"signal\":\"height*0.416666667\"},\"text\":{\"value\":\"1–15 min\"},\"fontSize\":{\"signal\":\"18*min(width/858,height/192)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.304195804\"},\"y\":{\"signal\":\"height*0.578125000\"},\"text\":{\"signal\":\"length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"V5C arrival 1 rate\\\"]) ? format(data(''dataset'')[0][\\\"V5C arrival 1 rate\\\"],\\\".1%\\\")+\\\"\\\" : ''—''\"},\"fontSize\":{\"signal\":\"33*min(width/858,height/192)\"},\"font\":{\"value\":\"Georgia\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F6EFE4\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.219114219\"},\"y\":{\"signal\":\"height*0.718750000\"},\"width\":{\"signal\":\"width*0.170163170\"},\"height\":{\"signal\":\"height*0.052083333\"},\"fill\":{\"value\":\"#2C465A\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.219114219\"},\"y\":{\"signal\":\"height*0.718750000\"},\"width\":{\"signal\":\"(length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"V5C arrival 1 rate\\\"]) ? data(''dataset'')[0][\\\"V5C arrival 1 rate\\\"]*146 : 0)*width/858\"},\"height\":{\"signal\":\"height*0.052083333\"},\"fill\":{\"value\":\"#E0C38D\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.304195804\"},\"y\":{\"signal\":\"height*0.703125000\"},\"x2\":{\"signal\":\"width*0.304195804\"},\"y2\":{\"signal\":\"height*0.786458333\"},\"stroke\":{\"value\":\"#89A2B4\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.304195804\"},\"y\":{\"signal\":\"height*0.895833333\"},\"text\":{\"signal\":\"length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"V5C arrival 1 count\\\"]) ? data(''dataset'')[0][\\\"V5C arrival 1 display\\\"]+'' records'' : ''—''\"},\"fontSize\":{\"signal\":\"16*min(width/858,height/192)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.497668998\"},\"y\":{\"signal\":\"height*0.416666667\"},\"text\":{\"value\":\"16–30 min\"},\"fontSize\":{\"signal\":\"18*min(width/858,height/192)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.497668998\"},\"y\":{\"signal\":\"height*0.578125000\"},\"text\":{\"signal\":\"length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"V5C arrival 2 rate\\\"]) ? format(data(''dataset'')[0][\\\"V5C arrival 2 rate\\\"],\\\".1%\\\")+\\\"\\\" : ''—''\"},\"fontSize\":{\"signal\":\"33*min(width/858,height/192)\"},\"font\":{\"value\":\"Georgia\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F6EFE4\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.412587413\"},\"y\":{\"signal\":\"height*0.718750000\"},\"width\":{\"signal\":\"width*0.170163170\"},\"height\":{\"signal\":\"height*0.052083333\"},\"fill\":{\"value\":\"#2C465A\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.412587413\"},\"y\":{\"signal\":\"height*0.718750000\"},\"width\":{\"signal\":\"(length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"V5C arrival 2 rate\\\"]) ? data(''dataset'')[0][\\\"V5C arrival 2 rate\\\"]*146 : 0)*width/858\"},\"height\":{\"signal\":\"height*0.052083333\"},\"fill\":{\"value\":\"#E0C38D\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.497668998\"},\"y\":{\"signal\":\"height*0.703125000\"},\"x2\":{\"signal\":\"width*0.497668998\"},\"y2\":{\"signal\":\"height*0.786458333\"},\"stroke\":{\"value\":\"#89A2B4\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.497668998\"},\"y\":{\"signal\":\"height*0.895833333\"},\"text\":{\"signal\":\"length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"V5C arrival 2 count\\\"]) ? data(''dataset'')[0][\\\"V5C arrival 2 display\\\"]+'' records'' : ''—''\"},\"fontSize\":{\"signal\":\"16*min(width/858,height/192)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.691142191\"},\"y\":{\"signal\":\"height*0.416666667\"},\"text\":{\"value\":\"31–60 min\"},\"fontSize\":{\"signal\":\"18*min(width/858,height/192)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.691142191\"},\"y\":{\"signal\":\"height*0.578125000\"},\"text\":{\"signal\":\"length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"V5C arrival 3 rate\\\"]) ? format(data(''dataset'')[0][\\\"V5C arrival 3 rate\\\"],\\\".1%\\\")+\\\"\\\" : ''—''\"},\"fontSize\":{\"signal\":\"33*min(width/858,height/192)\"},\"font\":{\"value\":\"Georgia\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F6EFE4\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.606060606\"},\"y\":{\"signal\":\"height*0.718750000\"},\"width\":{\"signal\":\"width*0.170163170\"},\"height\":{\"signal\":\"height*0.052083333\"},\"fill\":{\"value\":\"#2C465A\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.606060606\"},\"y\":{\"signal\":\"height*0.718750000\"},\"width\":{\"signal\":\"(length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"V5C arrival 3 rate\\\"]) ? data(''dataset'')[0][\\\"V5C arrival 3 rate\\\"]*146 : 0)*width/858\"},\"height\":{\"signal\":\"height*0.052083333\"},\"fill\":{\"value\":\"#E0C38D\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.691142191\"},\"y\":{\"signal\":\"height*0.703125000\"},\"x2\":{\"signal\":\"width*0.691142191\"},\"y2\":{\"signal\":\"height*0.786458333\"},\"stroke\":{\"value\":\"#89A2B4\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.691142191\"},\"y\":{\"signal\":\"height*0.895833333\"},\"text\":{\"signal\":\"length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"V5C arrival 3 count\\\"]) ? data(''dataset'')[0][\\\"V5C arrival 3 display\\\"]+'' records'' : ''—''\"},\"fontSize\":{\"signal\":\"16*min(width/858,height/192)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.884615385\"},\"y\":{\"signal\":\"height*0.416666667\"},\"text\":{\"value\":\"61+ min\"},\"fontSize\":{\"signal\":\"18*min(width/858,height/192)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.884615385\"},\"y\":{\"signal\":\"height*0.578125000\"},\"text\":{\"signal\":\"length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"V5C arrival 4 rate\\\"]) ? format(data(''dataset'')[0][\\\"V5C arrival 4 rate\\\"],\\\".1%\\\")+\\\"\\\" : ''—''\"},\"fontSize\":{\"signal\":\"33*min(width/858,height/192)\"},\"font\":{\"value\":\"Georgia\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#F6EFE4\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.799533800\"},\"y\":{\"signal\":\"height*0.718750000\"},\"width\":{\"signal\":\"width*0.170163170\"},\"height\":{\"signal\":\"height*0.052083333\"},\"fill\":{\"value\":\"#2C465A\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.799533800\"},\"y\":{\"signal\":\"height*0.718750000\"},\"width\":{\"signal\":\"(length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"V5C arrival 4 rate\\\"]) ? data(''dataset'')[0][\\\"V5C arrival 4 rate\\\"]*146 : 0)*width/858\"},\"height\":{\"signal\":\"height*0.052083333\"},\"fill\":{\"value\":\"#E0C38D\"},\"cornerRadius\":{\"value\":4}}}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.884615385\"},\"y\":{\"signal\":\"height*0.703125000\"},\"x2\":{\"signal\":\"width*0.884615385\"},\"y2\":{\"signal\":\"height*0.786458333\"},\"stroke\":{\"value\":\"#89A2B4\"},\"strokeWidth\":{\"value\":1}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.884615385\"},\"y\":{\"signal\":\"height*0.895833333\"},\"text\":{\"signal\":\"length(data(''dataset''))>0 && isValid(data(''dataset'')[0][\\\"V5C arrival 4 count\\\"]) ? data(''dataset'')[0][\\\"V5C arrival 4 display\\\"]+'' records'' : ''—''\"},\"fontSize\":{\"signal\":\"16*min(width/858,height/192)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontWeight\":{\"value\":\"normal\"},\"fill\":{\"value\":\"#B1C4D2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}}}]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "renderMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'svg'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "selectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'simple'"
+                }
+              }
+            },
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'6.4.0'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stateManagement": [
+        {
+          "properties": {
+            "viewportHeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "182D"
+                }
+              }
+            },
+            "viewportWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "848D"
+                }
+              }
+            },
+            "supportFieldConfiguration": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"V5C arrival 0 rate\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5C arrival 0 count\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5C arrival 0 display\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5C arrival 1 rate\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5C arrival 1 count\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5C arrival 1 display\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5C arrival 2 rate\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5C arrival 2 count\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5C arrival 2 display\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5C arrival 3 rate\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5C arrival 3 count\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5C arrival 3 display\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5C arrival 4 rate\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5C arrival 4 count\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5C arrival 4 display\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Missing arrival records\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false}}'"
+                }
+              }
+            },
+            "denebMetaVersion": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2'"
+                }
+              }
+            },
+            "consolidateFieldParameters": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "developer": [
+        {
+          "properties": {
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2.0.1.0'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

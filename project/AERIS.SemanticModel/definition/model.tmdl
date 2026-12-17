@@ -1,0 +1,18 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Passengers","Services","Journey","DelayBands","MixGroups","DataRoot"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Passengers
+ref table Services
+ref table Journey
+ref table DelayBands
+ref table MixGroups
+

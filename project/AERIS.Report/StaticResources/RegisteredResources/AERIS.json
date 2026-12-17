@@ -1,0 +1,107 @@
+{
+  "name": "AERIS V4 | Aviation Editorial",
+  "dataColors": [
+    "#DCC18C",
+    "#84AECF",
+    "#A1B6C5",
+    "#A89167",
+    "#C4D1E3",
+    "#8A9DB2"
+  ],
+  "background": "#081827",
+  "foreground": "#F7F1E6",
+  "tableAccent": "#E3C58F",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": false,
+            "transparency": 100
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "title": [
+          {
+            "fontSize": 15,
+            "fontFamily": "Segoe UI Semibold",
+            "fontColor": {
+              "solid": {
+                "color": "#F7F1E6"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#F7F1E6"
+              }
+            },
+            "textSize": 12
+          }
+        ],
+        "items": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#F7F1E6"
+              }
+            },
+            "textSize": 13
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "categoryLabels": [
+          {
+            "show": false
+          }
+        ],
+        "labels": [
+          {
+            "labelDisplayUnits": 1,
+            "color": {
+              "solid": {
+                "color": "#F7F1E6"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "textClasses": {
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 12,
+      "color": "#F7F1E6"
+    },
+    "callout": {
+      "fontFace": "Georgia",
+      "fontSize": 26,
+      "color": "#F7F1E6"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 15,
+      "color": "#F7F1E6"
+    },
+    "header": {
+      "fontFace": "Segoe UI",
+      "fontSize": 13,
+      "color": "#F7F1E6"
+    }
+  }
+}

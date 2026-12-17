@@ -1,0 +1,345 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "56c5081c35f59e2a830e",
+  "position": {
+    "x": 184,
+    "y": 322,
+    "width": 1240,
+    "height": 766,
+    "z": 6000,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Services"
+                    }
+                  },
+                  "Property": "Service Label"
+                }
+              },
+              "queryRef": "Services.Service Label",
+              "nativeQueryRef": "Service Label"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Atlas Economy"
+                }
+              },
+              "queryRef": "Passengers.Atlas Economy",
+              "nativeQueryRef": "Atlas Economy"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Atlas Economy Plus"
+                }
+              },
+              "queryRef": "Passengers.Atlas Economy Plus",
+              "nativeQueryRef": "Atlas Economy Plus"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Atlas Business"
+                }
+              },
+              "queryRef": "Passengers.Atlas Business",
+              "nativeQueryRef": "Atlas Business"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Selected service rating"
+                }
+              },
+              "queryRef": "Passengers.Selected service rating",
+              "nativeQueryRef": "Selected service rating"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Satisfied rating"
+                }
+              },
+              "queryRef": "Passengers.Satisfied rating",
+              "nativeQueryRef": "Satisfied rating"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Other outcome rating"
+                }
+              },
+              "queryRef": "Passengers.Other outcome rating",
+              "nativeQueryRef": "Other outcome rating"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Rating gap (pts)"
+                }
+              },
+              "queryRef": "Passengers.Rating gap (pts)",
+              "nativeQueryRef": "Rating gap (pts)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5E valid ratings"
+                }
+              },
+              "queryRef": "Passengers.V5E valid ratings",
+              "nativeQueryRef": "V5E valid ratings"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5E valid ratings satisfied"
+                }
+              },
+              "queryRef": "Passengers.V5E valid ratings satisfied",
+              "nativeQueryRef": "V5E valid ratings satisfied"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "V5E valid ratings other"
+                }
+              },
+              "queryRef": "Passengers.V5E valid ratings other",
+              "nativeQueryRef": "V5E valid ratings other"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Passengers"
+                    }
+                  },
+                  "Property": "Passengers"
+                }
+              },
+              "queryRef": "Passengers.Passengers",
+              "nativeQueryRef": "Passengers"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\":\"https://vega.github.io/schema/vega/v5.json\",\"description\":\"AERIS V5E compact service atlas hotfix; based on Desktop-demonstrated V5-A shared row geometry\",\"autosize\":{\"type\":\"fit\",\"contains\":\"padding\",\"resize\":true},\"padding\":0,\"background\":\"#102337\",\"data\":[{\"name\":\"dataset\"},{\"name\":\"rowScaffold\",\"values\":[{\"label\":\"Schedule convenience\"},{\"label\":\"Online booking\"},{\"label\":\"Check-in\"},{\"label\":\"Online boarding\"},{\"label\":\"Gate location\"},{\"label\":\"On-board service\"},{\"label\":\"Seat comfort\"},{\"label\":\"Legroom\"},{\"label\":\"Cleanliness\"},{\"label\":\"Food and drink\"},{\"label\":\"In-flight service\"},{\"label\":\"In-flight Wi-Fi\"},{\"label\":\"Entertainment\"},{\"label\":\"Baggage handling\"}]},{\"name\":\"ticks\",\"values\":[{\"v\":-4},{\"v\":-2},{\"v\":0},{\"v\":2},{\"v\":4}]},{\"name\":\"legend\",\"values\":[{\"v\":1.0},{\"v\":1.05},{\"v\":1.1},{\"v\":1.15},{\"v\":1.2},{\"v\":1.25},{\"v\":1.3},{\"v\":1.35},{\"v\":1.4},{\"v\":1.45},{\"v\":1.5},{\"v\":1.55},{\"v\":1.6},{\"v\":1.65},{\"v\":1.7},{\"v\":1.75},{\"v\":1.8},{\"v\":1.85},{\"v\":1.9},{\"v\":1.95},{\"v\":2.0},{\"v\":2.05},{\"v\":2.1},{\"v\":2.15},{\"v\":2.2},{\"v\":2.25},{\"v\":2.3},{\"v\":2.35},{\"v\":2.4},{\"v\":2.45},{\"v\":2.5},{\"v\":2.55},{\"v\":2.6},{\"v\":2.65},{\"v\":2.7},{\"v\":2.75},{\"v\":2.8},{\"v\":2.85},{\"v\":2.9},{\"v\":2.95},{\"v\":3.0},{\"v\":3.05},{\"v\":3.1},{\"v\":3.15},{\"v\":3.2},{\"v\":3.25},{\"v\":3.3},{\"v\":3.35},{\"v\":3.4},{\"v\":3.45},{\"v\":3.5},{\"v\":3.55},{\"v\":3.6},{\"v\":3.65},{\"v\":3.7},{\"v\":3.75},{\"v\":3.8},{\"v\":3.85},{\"v\":3.9},{\"v\":3.95},{\"v\":4.0},{\"v\":4.05},{\"v\":4.1},{\"v\":4.15},{\"v\":4.2},{\"v\":4.25},{\"v\":4.3},{\"v\":4.35},{\"v\":4.4},{\"v\":4.45},{\"v\":4.5},{\"v\":4.55},{\"v\":4.6},{\"v\":4.65},{\"v\":4.7},{\"v\":4.75},{\"v\":4.8},{\"v\":4.85},{\"v\":4.9},{\"v\":4.95}]}],\"signals\":[{\"name\":\"rowTop\",\"update\":\"112\"},{\"name\":\"rowBottom\",\"update\":\"max(rowTop+140,height-62)\"},{\"name\":\"ratingStart\",\"update\":\"width*0.205\"},{\"name\":\"ratingStep\",\"update\":\"width*0.081\"},{\"name\":\"gapStart\",\"update\":\"width*0.715\"},{\"name\":\"gapEnd\",\"update\":\"width*0.903\"}],\"scales\":[{\"name\":\"row\",\"type\":\"band\",\"domain\":[\"Schedule convenience\",\"Online booking\",\"Check-in\",\"Online boarding\",\"Gate location\",\"On-board service\",\"Seat comfort\",\"Legroom\",\"Cleanliness\",\"Food and drink\",\"In-flight service\",\"In-flight Wi-Fi\",\"Entertainment\",\"Baggage handling\"],\"range\":{\"signal\":\"[rowTop,rowBottom]\"},\"paddingInner\":0.15,\"paddingOuter\":0.05},{\"name\":\"rating\",\"type\":\"linear\",\"domain\":[1,2.5,3,3.5,5],\"range\":[\"#274158\",\"#4F83A4\",\"#91A9B7\",\"#C4B48D\",\"#E7C78C\"],\"clamp\":true},{\"name\":\"gap\",\"type\":\"linear\",\"domain\":[-4,4],\"range\":{\"signal\":\"[gapStart,gapEnd]\"},\"zero\":true,\"nice\":false}],\"marks\":[{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"value\":24},\"y\":{\"value\":26},\"text\":{\"value\":\"Integrated service intelligence atlas\"},\"font\":{\"value\":\"Georgia\"},\"fontSize\":{\"value\":30},\"fill\":{\"value\":\"#F5EEE2\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"normal\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"value\":24},\"y\":{\"value\":58},\"text\":{\"value\":\"14 attributes · cabin and outcome means (1–5) · signed outcome differences\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":17},\"fill\":{\"value\":\"#AFC1D0\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"normal\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"value\":24},\"y\":{\"value\":92},\"text\":{\"value\":\"SERVICE ATTRIBUTE\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":17},\"fill\":{\"value\":\"#E3C58D\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"bold\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*0.5\"},\"y\":{\"value\":92},\"text\":{\"value\":\"Economy\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":16},\"fill\":{\"value\":\"#E3C58D\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"bold\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*1.5\"},\"y\":{\"value\":92},\"text\":{\"value\":\"Eco Plus\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":16},\"fill\":{\"value\":\"#E3C58D\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"bold\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*2.5\"},\"y\":{\"value\":92},\"text\":{\"value\":\"Business\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":16},\"fill\":{\"value\":\"#E3C58D\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"bold\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*3.5\"},\"y\":{\"value\":92},\"text\":{\"value\":\"Overall\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":16},\"fill\":{\"value\":\"#E3C58D\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"bold\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*4.5\"},\"y\":{\"value\":92},\"text\":{\"value\":\"Satisfied\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":16},\"fill\":{\"value\":\"#E3C58D\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"bold\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*5.5\"},\"y\":{\"value\":92},\"text\":{\"value\":\"Other\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":16},\"fill\":{\"value\":\"#E3C58D\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"bold\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"(gapStart+gapEnd)/2\"},\"y\":{\"value\":76},\"text\":{\"value\":\"OUTCOME GAP\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":17},\"fill\":{\"value\":\"#E3C58D\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"bold\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width-24\"},\"y\":{\"value\":92},\"text\":{\"value\":\"Δ pts\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":16},\"fill\":{\"value\":\"#E3C58D\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"normal\"}}}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"value\":16},\"x2\":{\"signal\":\"width-16\"},\"y\":{\"scale\":\"row\",\"field\":\"label\"},\"height\":{\"signal\":\"bandwidth(''row'')\"},\"fill\":{\"value\":\"#183247\"},\"cornerRadius\":{\"value\":4}}},\"from\":{\"data\":\"rowScaffold\"}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"value\":24},\"y\":{\"signal\":\"scale(''row'',datum.label)+bandwidth(''row'')/2\"},\"text\":{\"field\":\"label\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":18},\"fill\":{\"value\":\"#F5EEE2\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"normal\"}}},\"from\":{\"data\":\"rowScaffold\"}},{\"type\":\"rule\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"scale\":\"gap\",\"field\":\"v\"},\"y\":{\"signal\":\"rowTop-3\"},\"y2\":{\"signal\":\"rowBottom\"},\"stroke\":{\"value\":\"#7892A5\"},\"strokeOpacity\":{\"signal\":\"datum.v==0?0.75:0.16\"}}},\"from\":{\"data\":\"ticks\"}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"scale(''gap'',datum.v)\"},\"y\":{\"value\":98},\"text\":{\"signal\":\"datum.v==0?''0'':format(datum.v,''+d'')\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":13},\"fill\":{\"value\":\"#AFC1D0\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"normal\"}}},\"from\":{\"data\":\"ticks\"}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*0+ratingStep/2\"},\"y\":{\"signal\":\"scale(''row'',datum.label)+bandwidth(''row'')/2\"},\"text\":{\"value\":\"—\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":18},\"fill\":{\"value\":\"#AFC1D0\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"normal\"}}},\"from\":{\"data\":\"rowScaffold\"}},{\"type\":\"rect\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*0+3\"},\"x2\":{\"signal\":\"ratingStart+ratingStep*0+ratingStep-3\"},\"y\":{\"signal\":\"scale(''row'',datum[''Service Label''])\"},\"height\":{\"signal\":\"bandwidth(''row'')\"},\"cornerRadius\":{\"value\":4},\"fill\":{\"signal\":\"isValid(datum[''Atlas Economy''])?scale(''rating'',datum[''Atlas Economy'']):''#183247''\"},\"stroke\":{\"signal\":\"datum.__selected__ === ''on'' ? ''#F1D9A5'' : ''#183247''\"},\"strokeWidth\":{\"value\":2},\"tooltip\":{\"signal\":\"{''Service'':datum[''Service Label''],''Economy'':datum[''Atlas Economy''],''Economy Plus'':datum[''Atlas Economy Plus''],''Business'':datum[''Atlas Business''],''Overall'':datum[''Selected service rating''],''Satisfied'':datum[''Satisfied rating''],''Neutral / dissatisfied'':datum[''Other outcome rating''],''Gap (pts)'':datum[''Rating gap (pts)''],''Valid ratings'':datum[''V5E valid ratings''],''Satisfied valid ratings'':datum[''V5E valid ratings satisfied''],''Other valid ratings'':datum[''V5E valid ratings other''],''Passenger records'':datum.Passengers}\"}}},\"from\":{\"data\":\"dataset\"},\"name\":\"cell0\"},{\"type\":\"text\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*0+ratingStep/2\"},\"y\":{\"signal\":\"scale(''row'',datum[''Service Label''])+bandwidth(''row'')/2\"},\"text\":{\"signal\":\"isValid(datum[''Atlas Economy''])?format(datum[''Atlas Economy''],''.2f''):''—''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":19},\"fill\":{\"signal\":\"isValid(datum[''Atlas Economy'']) && datum[''Atlas Economy'']>=2.7?''#081421'':''#F5EEE2''\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"bold\"},\"tooltip\":{\"signal\":\"{''Service'':datum[''Service Label''],''Economy'':datum[''Atlas Economy''],''Economy Plus'':datum[''Atlas Economy Plus''],''Business'':datum[''Atlas Business''],''Overall'':datum[''Selected service rating''],''Satisfied'':datum[''Satisfied rating''],''Neutral / dissatisfied'':datum[''Other outcome rating''],''Gap (pts)'':datum[''Rating gap (pts)''],''Valid ratings'':datum[''V5E valid ratings''],''Satisfied valid ratings'':datum[''V5E valid ratings satisfied''],''Other valid ratings'':datum[''V5E valid ratings other''],''Passenger records'':datum.Passengers}\"}}},\"from\":{\"data\":\"dataset\"}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*1+ratingStep/2\"},\"y\":{\"signal\":\"scale(''row'',datum.label)+bandwidth(''row'')/2\"},\"text\":{\"value\":\"—\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":18},\"fill\":{\"value\":\"#AFC1D0\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"normal\"}}},\"from\":{\"data\":\"rowScaffold\"}},{\"type\":\"rect\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*1+3\"},\"x2\":{\"signal\":\"ratingStart+ratingStep*1+ratingStep-3\"},\"y\":{\"signal\":\"scale(''row'',datum[''Service Label''])\"},\"height\":{\"signal\":\"bandwidth(''row'')\"},\"cornerRadius\":{\"value\":4},\"fill\":{\"signal\":\"isValid(datum[''Atlas Economy Plus''])?scale(''rating'',datum[''Atlas Economy Plus'']):''#183247''\"},\"stroke\":{\"signal\":\"datum.__selected__ === ''on'' ? ''#F1D9A5'' : ''#183247''\"},\"strokeWidth\":{\"value\":2},\"tooltip\":{\"signal\":\"{''Service'':datum[''Service Label''],''Economy'':datum[''Atlas Economy''],''Economy Plus'':datum[''Atlas Economy Plus''],''Business'':datum[''Atlas Business''],''Overall'':datum[''Selected service rating''],''Satisfied'':datum[''Satisfied rating''],''Neutral / dissatisfied'':datum[''Other outcome rating''],''Gap (pts)'':datum[''Rating gap (pts)''],''Valid ratings'':datum[''V5E valid ratings''],''Satisfied valid ratings'':datum[''V5E valid ratings satisfied''],''Other valid ratings'':datum[''V5E valid ratings other''],''Passenger records'':datum.Passengers}\"}}},\"from\":{\"data\":\"dataset\"},\"name\":\"cell1\"},{\"type\":\"text\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*1+ratingStep/2\"},\"y\":{\"signal\":\"scale(''row'',datum[''Service Label''])+bandwidth(''row'')/2\"},\"text\":{\"signal\":\"isValid(datum[''Atlas Economy Plus''])?format(datum[''Atlas Economy Plus''],''.2f''):''—''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":19},\"fill\":{\"signal\":\"isValid(datum[''Atlas Economy Plus'']) && datum[''Atlas Economy Plus'']>=2.7?''#081421'':''#F5EEE2''\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"bold\"},\"tooltip\":{\"signal\":\"{''Service'':datum[''Service Label''],''Economy'':datum[''Atlas Economy''],''Economy Plus'':datum[''Atlas Economy Plus''],''Business'':datum[''Atlas Business''],''Overall'':datum[''Selected service rating''],''Satisfied'':datum[''Satisfied rating''],''Neutral / dissatisfied'':datum[''Other outcome rating''],''Gap (pts)'':datum[''Rating gap (pts)''],''Valid ratings'':datum[''V5E valid ratings''],''Satisfied valid ratings'':datum[''V5E valid ratings satisfied''],''Other valid ratings'':datum[''V5E valid ratings other''],''Passenger records'':datum.Passengers}\"}}},\"from\":{\"data\":\"dataset\"}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*2+ratingStep/2\"},\"y\":{\"signal\":\"scale(''row'',datum.label)+bandwidth(''row'')/2\"},\"text\":{\"value\":\"—\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":18},\"fill\":{\"value\":\"#AFC1D0\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"normal\"}}},\"from\":{\"data\":\"rowScaffold\"}},{\"type\":\"rect\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*2+3\"},\"x2\":{\"signal\":\"ratingStart+ratingStep*2+ratingStep-3\"},\"y\":{\"signal\":\"scale(''row'',datum[''Service Label''])\"},\"height\":{\"signal\":\"bandwidth(''row'')\"},\"cornerRadius\":{\"value\":4},\"fill\":{\"signal\":\"isValid(datum[''Atlas Business''])?scale(''rating'',datum[''Atlas Business'']):''#183247''\"},\"stroke\":{\"signal\":\"datum.__selected__ === ''on'' ? ''#F1D9A5'' : ''#183247''\"},\"strokeWidth\":{\"value\":2},\"tooltip\":{\"signal\":\"{''Service'':datum[''Service Label''],''Economy'':datum[''Atlas Economy''],''Economy Plus'':datum[''Atlas Economy Plus''],''Business'':datum[''Atlas Business''],''Overall'':datum[''Selected service rating''],''Satisfied'':datum[''Satisfied rating''],''Neutral / dissatisfied'':datum[''Other outcome rating''],''Gap (pts)'':datum[''Rating gap (pts)''],''Valid ratings'':datum[''V5E valid ratings''],''Satisfied valid ratings'':datum[''V5E valid ratings satisfied''],''Other valid ratings'':datum[''V5E valid ratings other''],''Passenger records'':datum.Passengers}\"}}},\"from\":{\"data\":\"dataset\"},\"name\":\"cell2\"},{\"type\":\"text\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*2+ratingStep/2\"},\"y\":{\"signal\":\"scale(''row'',datum[''Service Label''])+bandwidth(''row'')/2\"},\"text\":{\"signal\":\"isValid(datum[''Atlas Business''])?format(datum[''Atlas Business''],''.2f''):''—''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":19},\"fill\":{\"signal\":\"isValid(datum[''Atlas Business'']) && datum[''Atlas Business'']>=2.7?''#081421'':''#F5EEE2''\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"bold\"},\"tooltip\":{\"signal\":\"{''Service'':datum[''Service Label''],''Economy'':datum[''Atlas Economy''],''Economy Plus'':datum[''Atlas Economy Plus''],''Business'':datum[''Atlas Business''],''Overall'':datum[''Selected service rating''],''Satisfied'':datum[''Satisfied rating''],''Neutral / dissatisfied'':datum[''Other outcome rating''],''Gap (pts)'':datum[''Rating gap (pts)''],''Valid ratings'':datum[''V5E valid ratings''],''Satisfied valid ratings'':datum[''V5E valid ratings satisfied''],''Other valid ratings'':datum[''V5E valid ratings other''],''Passenger records'':datum.Passengers}\"}}},\"from\":{\"data\":\"dataset\"}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*3+ratingStep/2\"},\"y\":{\"signal\":\"scale(''row'',datum.label)+bandwidth(''row'')/2\"},\"text\":{\"value\":\"—\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":18},\"fill\":{\"value\":\"#AFC1D0\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"normal\"}}},\"from\":{\"data\":\"rowScaffold\"}},{\"type\":\"rect\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*3+3\"},\"x2\":{\"signal\":\"ratingStart+ratingStep*3+ratingStep-3\"},\"y\":{\"signal\":\"scale(''row'',datum[''Service Label''])\"},\"height\":{\"signal\":\"bandwidth(''row'')\"},\"cornerRadius\":{\"value\":4},\"fill\":{\"signal\":\"isValid(datum[''Selected service rating''])?scale(''rating'',datum[''Selected service rating'']):''#183247''\"},\"stroke\":{\"signal\":\"datum.__selected__ === ''on'' ? ''#F1D9A5'' : ''#183247''\"},\"strokeWidth\":{\"value\":2},\"tooltip\":{\"signal\":\"{''Service'':datum[''Service Label''],''Economy'':datum[''Atlas Economy''],''Economy Plus'':datum[''Atlas Economy Plus''],''Business'':datum[''Atlas Business''],''Overall'':datum[''Selected service rating''],''Satisfied'':datum[''Satisfied rating''],''Neutral / dissatisfied'':datum[''Other outcome rating''],''Gap (pts)'':datum[''Rating gap (pts)''],''Valid ratings'':datum[''V5E valid ratings''],''Satisfied valid ratings'':datum[''V5E valid ratings satisfied''],''Other valid ratings'':datum[''V5E valid ratings other''],''Passenger records'':datum.Passengers}\"}}},\"from\":{\"data\":\"dataset\"},\"name\":\"cell3\"},{\"type\":\"text\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*3+ratingStep/2\"},\"y\":{\"signal\":\"scale(''row'',datum[''Service Label''])+bandwidth(''row'')/2\"},\"text\":{\"signal\":\"isValid(datum[''Selected service rating''])?format(datum[''Selected service rating''],''.2f''):''—''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":19},\"fill\":{\"signal\":\"isValid(datum[''Selected service rating'']) && datum[''Selected service rating'']>=2.7?''#081421'':''#F5EEE2''\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"bold\"},\"tooltip\":{\"signal\":\"{''Service'':datum[''Service Label''],''Economy'':datum[''Atlas Economy''],''Economy Plus'':datum[''Atlas Economy Plus''],''Business'':datum[''Atlas Business''],''Overall'':datum[''Selected service rating''],''Satisfied'':datum[''Satisfied rating''],''Neutral / dissatisfied'':datum[''Other outcome rating''],''Gap (pts)'':datum[''Rating gap (pts)''],''Valid ratings'':datum[''V5E valid ratings''],''Satisfied valid ratings'':datum[''V5E valid ratings satisfied''],''Other valid ratings'':datum[''V5E valid ratings other''],''Passenger records'':datum.Passengers}\"}}},\"from\":{\"data\":\"dataset\"}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*4+ratingStep/2\"},\"y\":{\"signal\":\"scale(''row'',datum.label)+bandwidth(''row'')/2\"},\"text\":{\"value\":\"—\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":18},\"fill\":{\"value\":\"#AFC1D0\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"normal\"}}},\"from\":{\"data\":\"rowScaffold\"}},{\"type\":\"rect\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*4+3\"},\"x2\":{\"signal\":\"ratingStart+ratingStep*4+ratingStep-3\"},\"y\":{\"signal\":\"scale(''row'',datum[''Service Label''])\"},\"height\":{\"signal\":\"bandwidth(''row'')\"},\"cornerRadius\":{\"value\":4},\"fill\":{\"signal\":\"isValid(datum[''Satisfied rating''])?scale(''rating'',datum[''Satisfied rating'']):''#183247''\"},\"stroke\":{\"signal\":\"datum.__selected__ === ''on'' ? ''#F1D9A5'' : ''#183247''\"},\"strokeWidth\":{\"value\":2},\"tooltip\":{\"signal\":\"{''Service'':datum[''Service Label''],''Economy'':datum[''Atlas Economy''],''Economy Plus'':datum[''Atlas Economy Plus''],''Business'':datum[''Atlas Business''],''Overall'':datum[''Selected service rating''],''Satisfied'':datum[''Satisfied rating''],''Neutral / dissatisfied'':datum[''Other outcome rating''],''Gap (pts)'':datum[''Rating gap (pts)''],''Valid ratings'':datum[''V5E valid ratings''],''Satisfied valid ratings'':datum[''V5E valid ratings satisfied''],''Other valid ratings'':datum[''V5E valid ratings other''],''Passenger records'':datum.Passengers}\"}}},\"from\":{\"data\":\"dataset\"},\"name\":\"cell4\"},{\"type\":\"text\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*4+ratingStep/2\"},\"y\":{\"signal\":\"scale(''row'',datum[''Service Label''])+bandwidth(''row'')/2\"},\"text\":{\"signal\":\"isValid(datum[''Satisfied rating''])?format(datum[''Satisfied rating''],''.2f''):''—''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":19},\"fill\":{\"signal\":\"isValid(datum[''Satisfied rating'']) && datum[''Satisfied rating'']>=2.7?''#081421'':''#F5EEE2''\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"bold\"},\"tooltip\":{\"signal\":\"{''Service'':datum[''Service Label''],''Economy'':datum[''Atlas Economy''],''Economy Plus'':datum[''Atlas Economy Plus''],''Business'':datum[''Atlas Business''],''Overall'':datum[''Selected service rating''],''Satisfied'':datum[''Satisfied rating''],''Neutral / dissatisfied'':datum[''Other outcome rating''],''Gap (pts)'':datum[''Rating gap (pts)''],''Valid ratings'':datum[''V5E valid ratings''],''Satisfied valid ratings'':datum[''V5E valid ratings satisfied''],''Other valid ratings'':datum[''V5E valid ratings other''],''Passenger records'':datum.Passengers}\"}}},\"from\":{\"data\":\"dataset\"}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*5+ratingStep/2\"},\"y\":{\"signal\":\"scale(''row'',datum.label)+bandwidth(''row'')/2\"},\"text\":{\"value\":\"—\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":18},\"fill\":{\"value\":\"#AFC1D0\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"normal\"}}},\"from\":{\"data\":\"rowScaffold\"}},{\"type\":\"rect\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*5+3\"},\"x2\":{\"signal\":\"ratingStart+ratingStep*5+ratingStep-3\"},\"y\":{\"signal\":\"scale(''row'',datum[''Service Label''])\"},\"height\":{\"signal\":\"bandwidth(''row'')\"},\"cornerRadius\":{\"value\":4},\"fill\":{\"signal\":\"isValid(datum[''Other outcome rating''])?scale(''rating'',datum[''Other outcome rating'']):''#183247''\"},\"stroke\":{\"signal\":\"datum.__selected__ === ''on'' ? ''#F1D9A5'' : ''#183247''\"},\"strokeWidth\":{\"value\":2},\"tooltip\":{\"signal\":\"{''Service'':datum[''Service Label''],''Economy'':datum[''Atlas Economy''],''Economy Plus'':datum[''Atlas Economy Plus''],''Business'':datum[''Atlas Business''],''Overall'':datum[''Selected service rating''],''Satisfied'':datum[''Satisfied rating''],''Neutral / dissatisfied'':datum[''Other outcome rating''],''Gap (pts)'':datum[''Rating gap (pts)''],''Valid ratings'':datum[''V5E valid ratings''],''Satisfied valid ratings'':datum[''V5E valid ratings satisfied''],''Other valid ratings'':datum[''V5E valid ratings other''],''Passenger records'':datum.Passengers}\"}}},\"from\":{\"data\":\"dataset\"},\"name\":\"cell5\"},{\"type\":\"text\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"ratingStart+ratingStep*5+ratingStep/2\"},\"y\":{\"signal\":\"scale(''row'',datum[''Service Label''])+bandwidth(''row'')/2\"},\"text\":{\"signal\":\"isValid(datum[''Other outcome rating''])?format(datum[''Other outcome rating''],''.2f''):''—''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":19},\"fill\":{\"signal\":\"isValid(datum[''Other outcome rating'']) && datum[''Other outcome rating'']>=2.7?''#081421'':''#F5EEE2''\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"bold\"},\"tooltip\":{\"signal\":\"{''Service'':datum[''Service Label''],''Economy'':datum[''Atlas Economy''],''Economy Plus'':datum[''Atlas Economy Plus''],''Business'':datum[''Atlas Business''],''Overall'':datum[''Selected service rating''],''Satisfied'':datum[''Satisfied rating''],''Neutral / dissatisfied'':datum[''Other outcome rating''],''Gap (pts)'':datum[''Rating gap (pts)''],''Valid ratings'':datum[''V5E valid ratings''],''Satisfied valid ratings'':datum[''V5E valid ratings satisfied''],''Other valid ratings'':datum[''V5E valid ratings other''],''Passenger records'':datum.Passengers}\"}}},\"from\":{\"data\":\"dataset\"}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width-24\"},\"y\":{\"signal\":\"scale(''row'',datum.label)+bandwidth(''row'')/2\"},\"text\":{\"value\":\"—\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":18},\"fill\":{\"value\":\"#AFC1D0\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"normal\"}}},\"from\":{\"data\":\"rowScaffold\"}},{\"type\":\"rule\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"scale(''gap'',0)\"},\"x2\":{\"signal\":\"scale(''gap'',isValid(datum[''Rating gap (pts)''])?datum[''Rating gap (pts)'']:0)\"},\"y\":{\"signal\":\"scale(''row'',datum[''Service Label''])+bandwidth(''row'')/2\"},\"y2\":{\"signal\":\"scale(''row'',datum[''Service Label''])+bandwidth(''row'')/2\"},\"stroke\":{\"signal\":\"datum[''Rating gap (pts)'']>=0?''#E3C58D'':''#85ADCB''\"},\"strokeWidth\":{\"value\":3},\"opacity\":{\"signal\":\"isValid(datum[''Rating gap (pts)''])?1:0\"},\"tooltip\":{\"signal\":\"{''Service'':datum[''Service Label''],''Economy'':datum[''Atlas Economy''],''Economy Plus'':datum[''Atlas Economy Plus''],''Business'':datum[''Atlas Business''],''Overall'':datum[''Selected service rating''],''Satisfied'':datum[''Satisfied rating''],''Neutral / dissatisfied'':datum[''Other outcome rating''],''Gap (pts)'':datum[''Rating gap (pts)''],''Valid ratings'':datum[''V5E valid ratings''],''Satisfied valid ratings'':datum[''V5E valid ratings satisfied''],''Other valid ratings'':datum[''V5E valid ratings other''],''Passenger records'':datum.Passengers}\"}}},\"from\":{\"data\":\"dataset\"}},{\"type\":\"symbol\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"scale(''gap'',isValid(datum[''Rating gap (pts)''])?datum[''Rating gap (pts)'']:0)\"},\"y\":{\"signal\":\"scale(''row'',datum[''Service Label''])+bandwidth(''row'')/2\"},\"size\":{\"value\":100},\"fill\":{\"signal\":\"datum[''Rating gap (pts)'']>=0?''#E3C58D'':''#85ADCB''\"},\"opacity\":{\"signal\":\"isValid(datum[''Rating gap (pts)''])?1:0\"},\"tooltip\":{\"signal\":\"{''Service'':datum[''Service Label''],''Economy'':datum[''Atlas Economy''],''Economy Plus'':datum[''Atlas Economy Plus''],''Business'':datum[''Atlas Business''],''Overall'':datum[''Selected service rating''],''Satisfied'':datum[''Satisfied rating''],''Neutral / dissatisfied'':datum[''Other outcome rating''],''Gap (pts)'':datum[''Rating gap (pts)''],''Valid ratings'':datum[''V5E valid ratings''],''Satisfied valid ratings'':datum[''V5E valid ratings satisfied''],''Other valid ratings'':datum[''V5E valid ratings other''],''Passenger records'':datum.Passengers}\"}}},\"from\":{\"data\":\"dataset\"}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width*0.915\"},\"x2\":{\"signal\":\"width-18\"},\"y\":{\"signal\":\"scale(''row'',datum[''Service Label''])+bandwidth(''row'')/2-bandwidth(''row'')/2\"},\"height\":{\"signal\":\"bandwidth(''row'')\"},\"fill\":{\"value\":\"#183247\"}}},\"from\":{\"data\":\"dataset\"}},{\"type\":\"text\",\"interactive\":true,\"encode\":{\"update\":{\"x\":{\"signal\":\"width-24\"},\"y\":{\"signal\":\"scale(''row'',datum[''Service Label''])+bandwidth(''row'')/2\"},\"text\":{\"signal\":\"isValid(datum[''Rating gap (pts)''])?format(datum[''Rating gap (pts)''],''+.2f''):''—''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":20},\"fill\":{\"value\":\"#F5EEE2\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"bold\"},\"tooltip\":{\"signal\":\"{''Service'':datum[''Service Label''],''Economy'':datum[''Atlas Economy''],''Economy Plus'':datum[''Atlas Economy Plus''],''Business'':datum[''Atlas Business''],''Overall'':datum[''Selected service rating''],''Satisfied'':datum[''Satisfied rating''],''Neutral / dissatisfied'':datum[''Other outcome rating''],''Gap (pts)'':datum[''Rating gap (pts)''],''Valid ratings'':datum[''V5E valid ratings''],''Satisfied valid ratings'':datum[''V5E valid ratings satisfied''],''Other valid ratings'':datum[''V5E valid ratings other''],''Passenger records'':datum.Passengers}\"}}},\"from\":{\"data\":\"dataset\"}},{\"type\":\"rect\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"24+(datum.v-1)*45\"},\"width\":{\"value\":3},\"y\":{\"signal\":\"height-37\"},\"height\":{\"value\":12},\"fill\":{\"scale\":\"rating\",\"field\":\"v\"}}},\"from\":{\"data\":\"legend\"}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"value\":24},\"y\":{\"signal\":\"height-12\"},\"text\":{\"value\":\"1\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":14},\"fill\":{\"value\":\"#AFC1D0\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"normal\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"value\":204},\"y\":{\"signal\":\"height-12\"},\"text\":{\"value\":\"5\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":14},\"fill\":{\"value\":\"#AFC1D0\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"normal\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"value\":238},\"y\":{\"signal\":\"height-28\"},\"text\":{\"value\":\"Rating scale · — unavailable\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":16},\"fill\":{\"value\":\"#AFC1D0\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"normal\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width-24\"},\"y\":{\"signal\":\"height-28\"},\"text\":{\"value\":\"Select a service · association ≠ causation\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":16},\"fill\":{\"value\":\"#AFC1D0\"},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"normal\"}}}},{\"type\":\"text\",\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"width/2\"},\"y\":{\"signal\":\"height-50\"},\"text\":{\"signal\":\"length(data(''dataset''))==0?''No observations for this selection'':''''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":14},\"fill\":{\"value\":\"#E3C58D\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"fontWeight\":{\"value\":\"normal\"}}}}]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "renderMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'svg'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "selectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'simple'"
+                }
+              }
+            },
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'6.4.0'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stateManagement": [
+        {
+          "properties": {
+            "viewportHeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "756D"
+                }
+              }
+            },
+            "viewportWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "1230D"
+                }
+              }
+            },
+            "supportFieldConfiguration": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"Service Label\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":false,\"formatted\":false,\"names\":false},\"Atlas Economy\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Atlas Economy Plus\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Atlas Business\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Selected service rating\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Satisfied rating\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Other outcome rating\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Rating gap (pts)\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5E valid ratings\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5E valid ratings satisfied\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"V5E valid ratings other\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"Passengers\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false}}'"
+                }
+              }
+            },
+            "denebMetaVersion": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2'"
+                }
+              }
+            },
+            "consolidateFieldParameters": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "developer": [
+        {
+          "properties": {
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2.0.1.0'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
