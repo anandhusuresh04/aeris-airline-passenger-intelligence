@@ -52,7 +52,7 @@ Each image below is a **genuine, user-supplied Power BI Desktop capture**, cropp
 <a id="chapter-03"></a>
 ### 03 · Service Quality Intelligence — open the black box
 
-![Actual Power BI Desktop capture showing the fourteen-attribute Service Intelligence Atlas and Evidence Inspector](assets/screenshots/03-service-quality-intelligence.png)
+![Actual Power BI Desktop capture showing the fourteen-attribute Service Intelligence Atlas and Evidence Inspector](assets/screenshots/03-service-quality.png)
 
 **Question.** Which individual service attributes merit investigation, and how do ratings differ by cabin and satisfaction outcome? The custom fourteen-row atlas integrates cabin means, outcome means and signed gaps. A connected **Evidence Inspector** helps interrogate a selected attribute rather than treating the ranking as an automatic priority score.
 
